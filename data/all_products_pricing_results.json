@@ -1,0 +1,2143 @@
+{
+  "timestamp": "2025-07-21",
+  "total_products_tested": 16,
+  "successful": 16,
+  "results": [
+    {
+      "product": "Katalog",
+      "hesap_id": "1",
+      "success": true,
+      "total": 12575.0,
+      "components": {
+        "icsayfa_kagit": 151.0,
+        "icsayfa_baski": 2369.0,
+        "5renktutari": 690.0,
+        "icsayfaverniktutari": 129.38,
+        "kapak_kagit": 231.0,
+        "kapak_baski": 2369.0,
+        "kapak_ic_baski": 2369.0,
+        "kapak_5renk": 258.75,
+        "kapak_selefon": 419.75,
+        "kapak_lak": 2530.0,
+        "iplik_dikis": 143.75,
+        "forma_kirim": 51.75,
+        "tel_dikis": 862.5,
+        "nakit_tutar": 12575.0,
+        "kkarti_tutar": 13832.5,
+        "genel_tutar": 12575.0,
+        "kkarti": 13832.5
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "1",
+        "kapak": "1",
+        "kapakkagitcinsi": "1",
+        "kapakkagitgramaj": "90",
+        "kapakicbaski": "1",
+        "kapak5renk": "1",
+        "kapakselefon": "1",
+        "kapaklak": "1",
+        "icsayfaadet": "4",
+        "icsayfacinsi": "1",
+        "icsayfagramaji": "90",
+        "besrenk": "1",
+        "icsayfavernik": "1",
+        "icsayfaselefon": "1",
+        "katalogcilt": "1",
+        "iplikdikis": "1"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 250,
+          "total": 12038.0,
+          "components": {
+            "icsayfa_kagit": 76.0,
+            "icsayfa_baski": 2369.0,
+            "5renktutari": 690.0,
+            "icsayfaverniktutari": 64.69,
+            "kapak_kagit": 116.0,
+            "kapak_baski": 2369.0,
+            "kapak_ic_baski": 2369.0,
+            "kapak_5renk": 258.75,
+            "kapak_selefon": 209.88,
+            "kapak_lak": 2530.0,
+            "iplik_dikis": 71.88,
+            "forma_kirim": 51.75,
+            "tel_dikis": 862.5,
+            "nakit_tutar": 12038.0,
+            "kkarti_tutar": 13241.8,
+            "genel_tutar": 12038.0,
+            "kkarti": 13241.8
+          }
+        },
+        {
+          "quantity": 500,
+          "total": 12575.0,
+          "components": {
+            "icsayfa_kagit": 151.0,
+            "icsayfa_baski": 2369.0,
+            "5renktutari": 690.0,
+            "icsayfaverniktutari": 129.38,
+            "kapak_kagit": 231.0,
+            "kapak_baski": 2369.0,
+            "kapak_ic_baski": 2369.0,
+            "kapak_5renk": 258.75,
+            "kapak_selefon": 419.75,
+            "kapak_lak": 2530.0,
+            "iplik_dikis": 143.75,
+            "forma_kirim": 51.75,
+            "tel_dikis": 862.5,
+            "nakit_tutar": 12575.0,
+            "kkarti_tutar": 13832.5,
+            "genel_tutar": 12575.0,
+            "kkarti": 13832.5
+          }
+        },
+        {
+          "quantity": 750,
+          "total": 13570.0,
+          "components": {
+            "icsayfa_kagit": 227.0,
+            "icsayfa_baski": 2369.0,
+            "5renktutari": 690.0,
+            "icsayfaverniktutari": 194.06,
+            "kapak_kagit": 347.0,
+            "kapak_baski": 2369.0,
+            "kapak_ic_baski": 2369.0,
+            "kapak_5renk": 258.75,
+            "kapak_selefon": 629.63,
+            "kapak_lak": 2530.0,
+            "iplik_dikis": 215.63,
+            "forma_kirim": 77.63,
+            "tel_dikis": 1293.75,
+            "nakit_tutar": 13570.0,
+            "kkarti_tutar": 14927.0,
+            "genel_tutar": 13570.0,
+            "kkarti": 14927.0
+          }
+        },
+        {
+          "quantity": 100000,
+          "total": 672780.0,
+          "components": {
+            "icsayfa_kagit": 30174.0,
+            "icsayfa_baski": 2369.0,
+            "icsayfabaskitirajtutari": 31878.0,
+            "5renktutari": 690.0,
+            "icsayfaverniktutari": 23575.0,
+            "kapak_kagit": 46188.0,
+            "kapak_baski": 2369.0,
+            "kapak_ic_baski": 2369.0,
+            "kapakbaskitirajtutari": 68310.0,
+            "kapakicbaskitirajtutari": 68310.0,
+            "kapak_5renk": 17336.25,
+            "kapak_selefon": 41975.0,
+            "kapak_lak": 196075.0,
+            "iplik_dikis": 17250.0,
+            "forma_kirim": 8912.5,
+            "tel_dikis": 115000.0,
+            "nakit_tutar": 672780.0,
+            "kkarti_tutar": 740058.0,
+            "genel_tutar": 672780.0,
+            "kkarti": 740058.0
+          }
+        },
+        {
+          "quantity": 150000,
+          "total": 1003635.0,
+          "components": {
+            "icsayfa_kagit": 45260.0,
+            "icsayfa_baski": 2369.0,
+            "icsayfabaskitirajtutari": 47978.0,
+            "5renktutari": 690.0,
+            "icsayfaverniktutari": 35362.5,
+            "kapak_kagit": 69282.0,
+            "kapak_baski": 2369.0,
+            "kapak_ic_baski": 2369.0,
+            "kapakbaskitirajtutari": 102810.0,
+            "kapakicbaskitirajtutari": 102810.0,
+            "kapak_5renk": 25961.25,
+            "kapak_selefon": 62962.5,
+            "kapak_lak": 293825.0,
+            "iplik_dikis": 23718.75,
+            "forma_kirim": 13368.75,
+            "tel_dikis": 172500.0,
+            "nakit_tutar": 1003635.0,
+            "kkarti_tutar": 1103998.5,
+            "genel_tutar": 1003635.0,
+            "kkarti": 1103998.5
+          }
+        },
+        {
+          "quantity": 200000,
+          "total": 1335928.0,
+          "components": {
+            "icsayfa_kagit": 60347.0,
+            "icsayfa_baski": 2369.0,
+            "icsayfabaskitirajtutari": 64078.0,
+            "5renktutari": 690.0,
+            "icsayfaverniktutari": 47150.0,
+            "kapak_kagit": 92376.0,
+            "kapak_baski": 2369.0,
+            "kapak_ic_baski": 2369.0,
+            "kapakbaskitirajtutari": 137310.0,
+            "kapakicbaskitirajtutari": 137310.0,
+            "kapak_5renk": 34586.25,
+            "kapak_selefon": 83950.0,
+            "kapak_lak": 391575.0,
+            "iplik_dikis": 31625.0,
+            "forma_kirim": 17825.0,
+            "tel_dikis": 230000.0,
+            "nakit_tutar": 1335928.0,
+            "kkarti_tutar": 1469520.8,
+            "genel_tutar": 1335928.0,
+            "kkarti": 1469520.8
+          }
+        }
+      ]
+    },
+    {
+      "product": "Insert",
+      "hesap_id": "3",
+      "success": true,
+      "total": 4490.0,
+      "components": {
+        "icsayfa_kagit": 151.0,
+        "icsayfa_baski": 2369.0,
+        "5renktutari": 690.0,
+        "icsayfaverniktutari": 129.38,
+        "kirim": 1150.0,
+        "nakit_tutar": 4490.0,
+        "kkarti_tutar": 4939.0,
+        "genel_tutar": 4490.0,
+        "kkarti": 4939.0
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "1",
+        "icsayfaadet": "4",
+        "icsayfacinsi": "1",
+        "icsayfagramaji": "90",
+        "besrenk": "1",
+        "icsayfavernik": "1",
+        "katalogcilt": "4"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 500,
+          "total": 4490.0,
+          "components": {
+            "icsayfa_kagit": 151.0,
+            "icsayfa_baski": 2369.0,
+            "5renktutari": 690.0,
+            "icsayfaverniktutari": 129.38,
+            "kirim": 1150.0,
+            "nakit_tutar": 4490.0,
+            "kkarti_tutar": 4939.0,
+            "genel_tutar": 4490.0,
+            "kkarti": 4939.0
+          }
+        },
+        {
+          "quantity": 1000,
+          "total": 5276.0,
+          "components": {
+            "icsayfa_kagit": 302.0,
+            "icsayfa_baski": 2369.0,
+            "5renktutari": 690.0,
+            "icsayfaverniktutari": 258.75,
+            "kirim": 1656.0,
+            "nakit_tutar": 5276.0,
+            "kkarti_tutar": 5803.6,
+            "genel_tutar": 5276.0,
+            "kkarti": 5803.6
+          }
+        },
+        {
+          "quantity": 1500,
+          "total": 6499.0,
+          "components": {
+            "icsayfa_kagit": 453.0,
+            "icsayfa_baski": 2369.0,
+            "icsayfabaskitirajtutari": 184.0,
+            "5renktutari": 690.0,
+            "icsayfaverniktutari": 388.13,
+            "kirim": 2415.0,
+            "nakit_tutar": 6499.0,
+            "kkarti_tutar": 7148.9,
+            "genel_tutar": 6499.0,
+            "kkarti": 7148.9
+          }
+        },
+        {
+          "quantity": 40000,
+          "total": 94605.0,
+          "components": {
+            "icsayfa_kagit": 12070.0,
+            "icsayfa_baski": 2369.0,
+            "icsayfabaskitirajtutari": 13006.5,
+            "5renktutari": 690.0,
+            "icsayfaverniktutari": 9430.0,
+            "kirim": 57040.0,
+            "nakit_tutar": 94605.0,
+            "kkarti_tutar": 104065.5,
+            "genel_tutar": 94605.0,
+            "kkarti": 104065.5
+          }
+        },
+        {
+          "quantity": 70000,
+          "total": 162721.0,
+          "components": {
+            "icsayfa_kagit": 21122.0,
+            "icsayfa_baski": 2369.0,
+            "icsayfabaskitirajtutari": 22218.0,
+            "5renktutari": 690.0,
+            "icsayfaverniktutari": 16502.5,
+            "kirim": 99820.0,
+            "nakit_tutar": 162721.0,
+            "kkarti_tutar": 178993.1,
+            "genel_tutar": 162721.0,
+            "kkarti": 178993.1
+          }
+        },
+        {
+          "quantity": 100000,
+          "total": 231286.0,
+          "components": {
+            "icsayfa_kagit": 30174.0,
+            "icsayfa_baski": 2369.0,
+            "icsayfabaskitirajtutari": 31878.0,
+            "5renktutari": 690.0,
+            "icsayfaverniktutari": 23575.0,
+            "kirim": 142600.0,
+            "nakit_tutar": 231286.0,
+            "kkarti_tutar": 254414.6,
+            "genel_tutar": 231286.0,
+            "kkarti": 254414.6
+          }
+        }
+      ]
+    },
+    {
+      "product": "Afiş",
+      "hesap_id": "4",
+      "success": true,
+      "total": 4521.0,
+      "components": {
+        "kagittutari": 151.0,
+        "baski_tutari": 3220.0,
+        "mucellit_tutari": 1150.0,
+        "nakit_tutar": 4521.0,
+        "kkarti_tutar": 4973.1,
+        "genel_tutar": 4521.0,
+        "kkarti": 4973.1
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "6",
+        "baskitipi": "1",
+        "kagitcinsi": "1",
+        "kagitgramaj": "90",
+        "selefon": "0",
+        "uygulama": "0",
+        "cilttipi": "0"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 500,
+          "total": 4521.0,
+          "components": {
+            "kagittutari": 151.0,
+            "baski_tutari": 3220.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 4521.0,
+            "kkarti_tutar": 4973.1,
+            "genel_tutar": 4521.0,
+            "kkarti": 4973.1
+          }
+        },
+        {
+          "quantity": 1000,
+          "total": 4672.0,
+          "components": {
+            "kagittutari": 302.0,
+            "baski_tutari": 3220.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 4672.0,
+            "kkarti_tutar": 5139.2,
+            "genel_tutar": 4672.0,
+            "kkarti": 5139.2
+          }
+        },
+        {
+          "quantity": 1500,
+          "total": 4823.0,
+          "components": {
+            "kagittutari": 453.0,
+            "baski_tutari": 3220.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 4823.0,
+            "kkarti_tutar": 5305.3,
+            "genel_tutar": 4823.0,
+            "kkarti": 5305.3
+          }
+        },
+        {
+          "quantity": 255000,
+          "total": 152325.0,
+          "components": {
+            "kagittutari": 76942.0,
+            "baski_tutari": 2760.0,
+            "baskitirajtutari": 43297.5,
+            "mucellit_tutari": 29325.0,
+            "nakit_tutar": 152325.0,
+            "kkarti_tutar": 167557.5,
+            "genel_tutar": 152325.0,
+            "kkarti": 167557.5
+          }
+        },
+        {
+          "quantity": 630000,
+          "total": 371127.0,
+          "components": {
+            "kagittutari": 190092.0,
+            "baski_tutari": 2760.0,
+            "baskitirajtutari": 105825.3,
+            "mucellit_tutari": 72450.0,
+            "nakit_tutar": 371127.0,
+            "kkarti_tutar": 408239.7,
+            "genel_tutar": 371127.0,
+            "kkarti": 408239.7
+          }
+        },
+        {
+          "quantity": 1000000,
+          "total": 587867.0,
+          "components": {
+            "kagittutari": 301733.0,
+            "baski_tutari": 2760.0,
+            "baskitirajtutari": 168373.8,
+            "mucellit_tutari": 115000.0,
+            "nakit_tutar": 587867.0,
+            "kkarti_tutar": 646653.7,
+            "genel_tutar": 587867.0,
+            "kkarti": 646653.7
+          }
+        }
+      ]
+    },
+    {
+      "product": "Broşür",
+      "hesap_id": "5",
+      "success": true,
+      "total": 4389.0,
+      "components": {
+        "kagittutari": 19.0,
+        "baski_tutari": 3220.0,
+        "mucellit_tutari": 1150.0,
+        "nakit_tutar": 4389.0,
+        "kkarti_tutar": 4827.9,
+        "genel_tutar": 4389.0,
+        "kkarti": 4827.9
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "1",
+        "baskitipi": "1",
+        "kagitcinsi": "1",
+        "kagitgramaj": "90",
+        "selefon": "0",
+        "uygulama": "0",
+        "cilttipi": "0"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 500,
+          "total": 4389.0,
+          "components": {
+            "kagittutari": 19.0,
+            "baski_tutari": 3220.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 4389.0,
+            "kkarti_tutar": 4827.9,
+            "genel_tutar": 4389.0,
+            "kkarti": 4827.9
+          }
+        },
+        {
+          "quantity": 1000,
+          "total": 4408.0,
+          "components": {
+            "kagittutari": 38.0,
+            "baski_tutari": 3220.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 4408.0,
+            "kkarti_tutar": 4848.8,
+            "genel_tutar": 4408.0,
+            "kkarti": 4848.8
+          }
+        },
+        {
+          "quantity": 1500,
+          "total": 4427.0,
+          "components": {
+            "kagittutari": 57.0,
+            "baski_tutari": 3220.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 4427.0,
+            "kkarti_tutar": 4869.7,
+            "genel_tutar": 4427.0,
+            "kkarti": 4869.7
+          }
+        },
+        {
+          "quantity": 255000,
+          "total": 46672.0,
+          "components": {
+            "kagittutari": 9618.0,
+            "baski_tutari": 2760.0,
+            "baskitirajtutari": 4968.72,
+            "mucellit_tutari": 29325.0,
+            "nakit_tutar": 46672.0,
+            "kkarti_tutar": 51339.2,
+            "genel_tutar": 46672.0,
+            "kkarti": 51339.2
+          }
+        },
+        {
+          "quantity": 630000,
+          "total": 112038.0,
+          "components": {
+            "kagittutari": 23762.0,
+            "baski_tutari": 2760.0,
+            "baskitirajtutari": 13066.3,
+            "mucellit_tutari": 72450.0,
+            "nakit_tutar": 112038.0,
+            "kkarti_tutar": 123241.8,
+            "genel_tutar": 112038.0,
+            "kkarti": 123241.8
+          }
+        },
+        {
+          "quantity": 1000000,
+          "total": 176350.0,
+          "components": {
+            "kagittutari": 37717.0,
+            "baski_tutari": 2760.0,
+            "baskitirajtutari": 20872.5,
+            "mucellit_tutari": 115000.0,
+            "nakit_tutar": 176350.0,
+            "kkarti_tutar": 193985.0,
+            "genel_tutar": 176350.0,
+            "kkarti": 193985.0
+          }
+        }
+      ]
+    },
+    {
+      "product": "Cepli Teklif Dosya",
+      "hesap_id": "8",
+      "success": true,
+      "total": 6023.0,
+      "components": {
+        "kagittutari": 1652.62,
+        "baski_tutari": 3220.0,
+        "mucellit_tutari": 1150.0,
+        "nakit_tutar": 6023.0,
+        "kkarti_tutar": 6625.3,
+        "genel_tutar": 6023.0,
+        "kkarti": 6625.3
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "1",
+        "telcesidi": "1",
+        "cepcesidi": "1",
+        "baskitipi": "1",
+        "kagitcinsi": "1",
+        "kagitgramaj": "200",
+        "disbesrenkbaski": "1",
+        "selefon": "0",
+        "uygulama": "0",
+        "varakyaldiz": "0",
+        "varakyaldizturu": "1",
+        "varakyaldizsecenek": "1",
+        "gofre": "0",
+        "gofresecenek": "1",
+        "ozelkesim": "0",
+        "cdtutacagi": "0"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 500,
+          "total": 6023.0,
+          "components": {
+            "kagittutari": 1652.62,
+            "baski_tutari": 3220.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 6023.0,
+            "kkarti_tutar": 6625.3,
+            "genel_tutar": 6023.0,
+            "kkarti": 6625.3
+          }
+        },
+        {
+          "quantity": 1000,
+          "total": 7676.0,
+          "components": {
+            "kagittutari": 3305.24,
+            "baski_tutari": 3220.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 7676.0,
+            "kkarti_tutar": 8443.6,
+            "genel_tutar": 7676.0,
+            "kkarti": 8443.6
+          }
+        },
+        {
+          "quantity": 1500,
+          "total": 9869.0,
+          "components": {
+            "kagittutari": 4957.86,
+            "baski_tutari": 3220.0,
+            "baskitirajtutari": 368.0,
+            "mucellit_tutari": 1322.5,
+            "nakit_tutar": 9869.0,
+            "kkarti_tutar": 10855.9,
+            "genel_tutar": 9869.0,
+            "kkarti": 10855.9
+          }
+        },
+        {
+          "quantity": 40000,
+          "total": 174024.0,
+          "components": {
+            "kagittutari": 132209.71,
+            "baski_tutari": 3220.0,
+            "baskitirajtutari": 10764.0,
+            "mucellit_tutari": 27830.0,
+            "nakit_tutar": 174024.0,
+            "kkarti_tutar": 191426.4,
+            "genel_tutar": 174024.0,
+            "kkarti": 191426.4
+          }
+        },
+        {
+          "quantity": 70000,
+          "total": 302161.0,
+          "components": {
+            "kagittutari": 231367.0,
+            "baski_tutari": 3220.0,
+            "baskitirajtutari": 19044.0,
+            "mucellit_tutari": 48530.0,
+            "nakit_tutar": 302161.0,
+            "kkarti_tutar": 332377.1,
+            "genel_tutar": 302161.0,
+            "kkarti": 332377.1
+          }
+        },
+        {
+          "quantity": 100000,
+          "total": 430299.0,
+          "components": {
+            "kagittutari": 330524.28,
+            "baski_tutari": 3220.0,
+            "baskitirajtutari": 27324.0,
+            "mucellit_tutari": 69230.0,
+            "nakit_tutar": 430299.0,
+            "kkarti_tutar": 473328.9,
+            "genel_tutar": 430299.0,
+            "kkarti": 473328.9
+          }
+        }
+      ]
+    },
+    {
+      "product": "Bloknot",
+      "hesap_id": "9",
+      "success": true,
+      "total": 2555.0,
+      "components": {
+        "kagittutari": 140.0,
+        "baski_tutari": 1265.0,
+        "mucellit_tutari": 1150.0,
+        "nakit_tutar": 2555.0,
+        "kkarti_tutar": 2810.5,
+        "genel_tutar": 2555.0,
+        "kkarti": 2810.5
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "9",
+        "yapraksayisi": "20",
+        "kagitcinsi": "1",
+        "kagitgramaj": "60",
+        "baskirengi": "1",
+        "baskitipi": "1",
+        "cilttipi": "0"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 500,
+          "total": 2555.0,
+          "components": {
+            "kagittutari": 140.0,
+            "baski_tutari": 1265.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 2555.0,
+            "kkarti_tutar": 2810.5,
+            "genel_tutar": 2555.0,
+            "kkarti": 2810.5
+          }
+        },
+        {
+          "quantity": 750,
+          "total": 2625.0,
+          "components": {
+            "kagittutari": 210.0,
+            "baski_tutari": 1265.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 2625.0,
+            "kkarti_tutar": 2887.5,
+            "genel_tutar": 2625.0,
+            "kkarti": 2887.5
+          }
+        },
+        {
+          "quantity": 1000,
+          "total": 2695.0,
+          "components": {
+            "kagittutari": 280.0,
+            "baski_tutari": 1265.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 2695.0,
+            "kkarti_tutar": 2964.5,
+            "genel_tutar": 2695.0,
+            "kkarti": 2964.5
+          }
+        },
+        {
+          "quantity": 250000,
+          "total": 85422.0,
+          "components": {
+            "kagittutari": 69969.0,
+            "baski_tutari": 1265.0,
+            "baskitirajtutari": 13037.98,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 85422.0,
+            "kkarti_tutar": 93964.2,
+            "genel_tutar": 85422.0,
+            "kkarti": 93964.2
+          }
+        },
+        {
+          "quantity": 625000,
+          "total": 209962.0,
+          "components": {
+            "kagittutari": 174922.0,
+            "baski_tutari": 1265.0,
+            "baskitirajtutari": 32625.07,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 209962.0,
+            "kkarti_tutar": 230958.2,
+            "genel_tutar": 209962.0,
+            "kkarti": 230958.2
+          }
+        },
+        {
+          "quantity": 1000000,
+          "total": 334232.0,
+          "components": {
+            "kagittutari": 279875.0,
+            "baski_tutari": 1265.0,
+            "baskitirajtutari": 51942.63,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 334232.0,
+            "kkarti_tutar": 367655.2,
+            "genel_tutar": 334232.0,
+            "kkarti": 367655.2
+          }
+        }
+      ]
+    },
+    {
+      "product": "Kapaklı Bloknot",
+      "hesap_id": "10",
+      "success": true,
+      "total": 13411.0,
+      "components": {
+        "kagittutari": 277.0,
+        "baski_tutari": 1265.0,
+        "kapak_kagit": 111.0,
+        "kapak_baski": 3220.0,
+        "kapak_ic_baski": 3220.0,
+        "kapak_5renk": 258.75,
+        "kapak_selefon": 1150.0,
+        "kapak_lak": 2300.0,
+        "bicaktutari": 460.0,
+        "mucellit_tutari": 1150.0,
+        "nakit_tutar": 13411.0,
+        "kkarti_tutar": 14752.1,
+        "genel_tutar": 13411.0,
+        "kkarti": 14752.1
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "1",
+        "kapak": "2",
+        "kapakkagit": "1",
+        "kapakgramaj": "270",
+        "kapak5renk": "1",
+        "kapakicbaski": "1",
+        "kapakselefon": "1",
+        "kapaklak": "1",
+        "yapraksayisi": "20",
+        "kagitcinsi": "1",
+        "kagitgramaj": "60",
+        "baskirengi": "1",
+        "baskitipi": "1",
+        "cilttipi": "0"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 250,
+          "total": 13218.0,
+          "components": {
+            "kagittutari": 139.0,
+            "baski_tutari": 1265.0,
+            "kapak_kagit": 56.0,
+            "kapak_baski": 3220.0,
+            "kapak_ic_baski": 3220.0,
+            "kapak_5renk": 258.75,
+            "kapak_selefon": 1150.0,
+            "kapak_lak": 2300.0,
+            "bicaktutari": 460.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 13218.0,
+            "kkarti_tutar": 14539.8,
+            "genel_tutar": 13218.0,
+            "kkarti": 14539.8
+          }
+        },
+        {
+          "quantity": 500,
+          "total": 13411.0,
+          "components": {
+            "kagittutari": 277.0,
+            "baski_tutari": 1265.0,
+            "kapak_kagit": 111.0,
+            "kapak_baski": 3220.0,
+            "kapak_ic_baski": 3220.0,
+            "kapak_5renk": 258.75,
+            "kapak_selefon": 1150.0,
+            "kapak_lak": 2300.0,
+            "bicaktutari": 460.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 13411.0,
+            "kkarti_tutar": 14752.1,
+            "genel_tutar": 13411.0,
+            "kkarti": 14752.1
+          }
+        },
+        {
+          "quantity": 750,
+          "total": 13605.0,
+          "components": {
+            "kagittutari": 415.0,
+            "baski_tutari": 1265.0,
+            "kapak_kagit": 167.0,
+            "kapak_baski": 3220.0,
+            "kapak_ic_baski": 3220.0,
+            "kapak_5renk": 258.75,
+            "kapak_selefon": 1150.0,
+            "kapak_lak": 2300.0,
+            "bicaktutari": 460.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 13605.0,
+            "kkarti_tutar": 14965.5,
+            "genel_tutar": 13605.0,
+            "kkarti": 14965.5
+          }
+        },
+        {
+          "quantity": 50000,
+          "total": 73782.0,
+          "components": {
+            "kagittutari": 27631.0,
+            "baski_tutari": 1265.0,
+            "baskitirajtutari": 3714.5,
+            "kapak_kagit": 11086.0,
+            "kapak_baski": 3220.0,
+            "kapakbaskitirajtutari": 1380.0,
+            "kapak_ic_baski": 3220.0,
+            "kapakicbaskitirajtutari": 1380.0,
+            "kapak_5renk": 8711.25,
+            "kapak_selefon": 4528.13,
+            "kapak_lak": 6037.5,
+            "bicaktutari": 460.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 73782.0,
+            "kkarti_tutar": 81160.2,
+            "genel_tutar": 73782.0,
+            "kkarti": 81160.2
+          }
+        },
+        {
+          "quantity": 75000,
+          "total": 106370.0,
+          "components": {
+            "kagittutari": 41446.0,
+            "baski_tutari": 1265.0,
+            "baskitirajtutari": 5336.0,
+            "kapak_kagit": 16628.0,
+            "kapak_baski": 3220.0,
+            "kapakbaskitirajtutari": 2530.0,
+            "kapak_ic_baski": 3220.0,
+            "kapakicbaskitirajtutari": 2530.0,
+            "kapak_5renk": 13023.75,
+            "kapak_selefon": 6792.19,
+            "kapak_lak": 8768.75,
+            "bicaktutari": 460.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 106370.0,
+            "kkarti_tutar": 117007.0,
+            "genel_tutar": 106370.0,
+            "kkarti": 117007.0
+          }
+        },
+        {
+          "quantity": 100000,
+          "total": 138727.0,
+          "components": {
+            "kagittutari": 55262.0,
+            "baski_tutari": 1265.0,
+            "baskitirajtutari": 6727.5,
+            "kapak_kagit": 22171.0,
+            "kapak_baski": 3220.0,
+            "kapakbaskitirajtutari": 3680.0,
+            "kapak_ic_baski": 3220.0,
+            "kapakicbaskitirajtutari": 3680.0,
+            "kapak_5renk": 17336.25,
+            "kapak_selefon": 9056.25,
+            "kapak_lak": 11500.0,
+            "bicaktutari": 460.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 138727.0,
+            "kkarti_tutar": 152599.7,
+            "genel_tutar": 138727.0,
+            "kkarti": 152599.7
+          }
+        }
+      ]
+    },
+    {
+      "product": "Kitap",
+      "hesap_id": "14",
+      "success": true,
+      "total": 10991.0,
+      "components": {
+        "icsayfa_kagit": 146.0,
+        "icsayfa_baski": 310.5,
+        "icsayfaverniktutari": 258.75,
+        "kapak_kagit": 220.0,
+        "kapak_baski": 2369.0,
+        "kapak_ic_baski": 2369.0,
+        "kapak_5renk": 258.75,
+        "kapak_selefon": 557.75,
+        "kapak_lak": 2530.0,
+        "iplik_dikis": 143.75,
+        "forma_kirim": 103.5,
+        "tel_dikis": 1725.0,
+        "nakit_tutar": 10991.0,
+        "kkarti_tutar": 12090.1,
+        "genel_tutar": 10991.0,
+        "kkarti": 12090.1
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "13",
+        "kapak": "1",
+        "kapakkagitcinsi": "4",
+        "kapakkagitgramaj": "170",
+        "kapakicbaski": "1",
+        "kapak5renk": "1",
+        "kapakselefon": "1",
+        "kapaklak": "1",
+        "icsayfaadet": "8",
+        "icsayfacinsi": "8",
+        "icsayfagramaji": "60",
+        "baskirengi": "1",
+        "icsayfavernik": "1",
+        "icsayfaselefon": "1",
+        "katalogcilt": "1",
+        "iplikdikis": "1"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 250,
+          "total": 10329.0,
+          "components": {
+            "icsayfa_kagit": 73.0,
+            "icsayfa_baski": 310.5,
+            "icsayfaverniktutari": 129.38,
+            "kapak_kagit": 110.0,
+            "kapak_baski": 2369.0,
+            "kapak_ic_baski": 2369.0,
+            "kapak_5renk": 258.75,
+            "kapak_selefon": 278.88,
+            "kapak_lak": 2530.0,
+            "iplik_dikis": 71.88,
+            "forma_kirim": 103.5,
+            "tel_dikis": 1725.0,
+            "nakit_tutar": 10329.0,
+            "kkarti_tutar": 11361.9,
+            "genel_tutar": 10329.0,
+            "kkarti": 11361.9
+          }
+        },
+        {
+          "quantity": 500,
+          "total": 10991.0,
+          "components": {
+            "icsayfa_kagit": 146.0,
+            "icsayfa_baski": 310.5,
+            "icsayfaverniktutari": 258.75,
+            "kapak_kagit": 220.0,
+            "kapak_baski": 2369.0,
+            "kapak_ic_baski": 2369.0,
+            "kapak_5renk": 258.75,
+            "kapak_selefon": 557.75,
+            "kapak_lak": 2530.0,
+            "iplik_dikis": 143.75,
+            "forma_kirim": 103.5,
+            "tel_dikis": 1725.0,
+            "nakit_tutar": 10991.0,
+            "kkarti_tutar": 12090.1,
+            "genel_tutar": 10991.0,
+            "kkarti": 12090.1
+          }
+        },
+        {
+          "quantity": 750,
+          "total": 12568.0,
+          "components": {
+            "icsayfa_kagit": 218.0,
+            "icsayfa_baski": 310.5,
+            "icsayfaverniktutari": 388.13,
+            "kapak_kagit": 330.0,
+            "kapak_baski": 2369.0,
+            "kapak_ic_baski": 2369.0,
+            "kapak_5renk": 258.75,
+            "kapak_selefon": 836.63,
+            "kapak_lak": 2530.0,
+            "iplik_dikis": 215.63,
+            "forma_kirim": 155.25,
+            "tel_dikis": 2587.5,
+            "nakit_tutar": 12568.0,
+            "kkarti_tutar": 13824.8,
+            "genel_tutar": 12568.0,
+            "kkarti": 13824.8
+          }
+        },
+        {
+          "quantity": 100000,
+          "total": 860055.0,
+          "components": {
+            "icsayfa_kagit": 29036.0,
+            "icsayfa_baski": 310.5,
+            "icsayfabaskitirajtutari": 8254.13,
+            "icsayfaverniktutari": 47150.0,
+            "kapak_kagit": 43911.0,
+            "kapak_baski": 2369.0,
+            "kapak_ic_baski": 2369.0,
+            "kapakbaskitirajtutari": 68310.0,
+            "kapakicbaskitirajtutari": 68310.0,
+            "kapak_5renk": 17336.25,
+            "kapak_selefon": 111550.0,
+            "kapak_lak": 196075.0,
+            "iplik_dikis": 17250.0,
+            "forma_kirim": 17825.0,
+            "tel_dikis": 230000.0,
+            "nakit_tutar": 860055.0,
+            "kkarti_tutar": 946060.5,
+            "genel_tutar": 860055.0,
+            "kkarti": 946060.5
+          }
+        },
+        {
+          "quantity": 150000,
+          "total": 1285803.0,
+          "components": {
+            "icsayfa_kagit": 43553.0,
+            "icsayfa_baski": 310.5,
+            "icsayfabaskitirajtutari": 12422.88,
+            "icsayfaverniktutari": 70725.0,
+            "kapak_kagit": 65867.0,
+            "kapak_baski": 2369.0,
+            "kapak_ic_baski": 2369.0,
+            "kapakbaskitirajtutari": 102810.0,
+            "kapakicbaskitirajtutari": 102810.0,
+            "kapak_5renk": 25961.25,
+            "kapak_selefon": 167325.0,
+            "kapak_lak": 293825.0,
+            "iplik_dikis": 23718.75,
+            "forma_kirim": 26737.5,
+            "tel_dikis": 345000.0,
+            "nakit_tutar": 1285803.0,
+            "kkarti_tutar": 1414383.3,
+            "genel_tutar": 1285803.0,
+            "kkarti": 1414383.3
+          }
+        },
+        {
+          "quantity": 200000,
+          "total": 1712988.0,
+          "components": {
+            "icsayfa_kagit": 58071.0,
+            "icsayfa_baski": 310.5,
+            "icsayfabaskitirajtutari": 16591.63,
+            "icsayfaverniktutari": 94300.0,
+            "kapak_kagit": 87822.0,
+            "kapak_baski": 2369.0,
+            "kapak_ic_baski": 2369.0,
+            "kapakbaskitirajtutari": 137310.0,
+            "kapakicbaskitirajtutari": 137310.0,
+            "kapak_5renk": 34586.25,
+            "kapak_selefon": 223100.0,
+            "kapak_lak": 391575.0,
+            "iplik_dikis": 31625.0,
+            "forma_kirim": 35650.0,
+            "tel_dikis": 460000.0,
+            "nakit_tutar": 1712988.0,
+            "kkarti_tutar": 1884286.8,
+            "genel_tutar": 1712988.0,
+            "kkarti": 1884286.8
+          }
+        }
+      ]
+    },
+    {
+      "product": "Etiket",
+      "hesap_id": "17",
+      "success": true,
+      "total": 10187.0,
+      "components": {
+        "kagittutari": 5152.0,
+        "baski_tutari": 1035.0,
+        "giyotinduzkesimtutari": 1150.0,
+        "yarimkesimtutari": 2850.0,
+        "nakit_tutar": 10187.0,
+        "kkarti_tutar": 11205.7,
+        "genel_tutar": 10187.0,
+        "kkarti": 11205.7
+      },
+      "params": {
+        "adet": "10000",
+        "abaten": "10",
+        "ebatboy": "10",
+        "turu": "1",
+        "kagitcinsi": "1",
+        "kagitgramaj": "200",
+        "baskirengi": "1",
+        "selefon": "0",
+        "uygulama": "0",
+        "kesim": "1",
+        "yarimkesim": "1"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 10000,
+          "total": 10187.0,
+          "components": {
+            "kagittutari": 5152.0,
+            "baski_tutari": 1035.0,
+            "giyotinduzkesimtutari": 1150.0,
+            "yarimkesimtutari": 2850.0,
+            "nakit_tutar": 10187.0,
+            "kkarti_tutar": 11205.7,
+            "genel_tutar": 10187.0,
+            "kkarti": 11205.7
+          }
+        },
+        {
+          "quantity": 10500,
+          "total": 10570.0,
+          "components": {
+            "kagittutari": 5410.0,
+            "baski_tutari": 1035.0,
+            "giyotinduzkesimtutari": 1150.0,
+            "yarimkesimtutari": 2975.0,
+            "nakit_tutar": 10570.0,
+            "kkarti_tutar": 11627.0,
+            "genel_tutar": 10570.0,
+            "kkarti": 11627.0
+          }
+        },
+        {
+          "quantity": 11000,
+          "total": 10952.0,
+          "components": {
+            "kagittutari": 5667.0,
+            "baski_tutari": 1035.0,
+            "giyotinduzkesimtutari": 1150.0,
+            "yarimkesimtutari": 3100.0,
+            "nakit_tutar": 10952.0,
+            "kkarti_tutar": 12047.2,
+            "genel_tutar": 10952.0,
+            "kkarti": 12047.2
+          }
+        },
+        {
+          "quantity": 300000,
+          "total": 239112.0,
+          "components": {
+            "kagittutari": 154553.0,
+            "baski_tutari": 1006.25,
+            "baskitirajtutari": 2049.88,
+            "giyotinduzkesimtutari": 6152.5,
+            "yarimkesimtutari": 75350.0,
+            "nakit_tutar": 239112.0,
+            "kkarti_tutar": 263023.2,
+            "genel_tutar": 239112.0,
+            "kkarti": 263023.2
+          }
+        },
+        {
+          "quantity": 650000,
+          "total": 516081.0,
+          "components": {
+            "kagittutari": 334865.0,
+            "baski_tutari": 1006.25,
+            "baskitirajtutari": 4499.38,
+            "giyotinduzkesimtutari": 12860.83,
+            "yarimkesimtutari": 162850.0,
+            "nakit_tutar": 516081.0,
+            "kkarti_tutar": 567689.1,
+            "genel_tutar": 516081.0,
+            "kkarti": 567689.1
+          }
+        },
+        {
+          "quantity": 1000000,
+          "total": 793117.0,
+          "components": {
+            "kagittutari": 515177.0,
+            "baski_tutari": 1006.25,
+            "baskitirajtutari": 7015.0,
+            "giyotinduzkesimtutari": 19569.17,
+            "yarimkesimtutari": 250350.0,
+            "nakit_tutar": 793117.0,
+            "kkarti_tutar": 872428.7,
+            "genel_tutar": 793117.0,
+            "kkarti": 872428.7
+          }
+        }
+      ]
+    },
+    {
+      "product": "Antetli",
+      "hesap_id": "19",
+      "success": true,
+      "total": 4155.0,
+      "components": {
+        "kagittutari": 15.0,
+        "baski_tutari": 2990.0,
+        "mucellit_tutari": 1150.0,
+        "nakit_tutar": 4155.0,
+        "kkarti_tutar": 4570.5,
+        "genel_tutar": 4155.0,
+        "kkarti": 4570.5
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "1",
+        "kagitcinsi": "3",
+        "kagitgramaj": "60"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 500,
+          "total": 4155.0,
+          "components": {
+            "kagittutari": 15.0,
+            "baski_tutari": 2990.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 4155.0,
+            "kkarti_tutar": 4570.5,
+            "genel_tutar": 4155.0,
+            "kkarti": 4570.5
+          }
+        },
+        {
+          "quantity": 1000,
+          "total": 4169.0,
+          "components": {
+            "kagittutari": 29.0,
+            "baski_tutari": 2990.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 4169.0,
+            "kkarti_tutar": 4585.9,
+            "genel_tutar": 4169.0,
+            "kkarti": 4585.9
+          }
+        },
+        {
+          "quantity": 1500,
+          "total": 4184.0,
+          "components": {
+            "kagittutari": 44.0,
+            "baski_tutari": 2990.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 4184.0,
+            "kkarti_tutar": 4602.4,
+            "genel_tutar": 4184.0,
+            "kkarti": 4602.4
+          }
+        },
+        {
+          "quantity": 255000,
+          "total": 50226.0,
+          "components": {
+            "kagittutari": 7351.0,
+            "baski_tutari": 3105.0,
+            "baskitirajtutari": 10444.3,
+            "mucellit_tutari": 29325.0,
+            "nakit_tutar": 50226.0,
+            "kkarti_tutar": 55248.6,
+            "genel_tutar": 50226.0,
+            "kkarti": 55248.6
+          }
+        },
+        {
+          "quantity": 630000,
+          "total": 120195.0,
+          "components": {
+            "kagittutari": 18162.0,
+            "baski_tutari": 3105.0,
+            "baskitirajtutari": 26478.75,
+            "mucellit_tutari": 72450.0,
+            "nakit_tutar": 120195.0,
+            "kkarti_tutar": 132214.5,
+            "genel_tutar": 120195.0,
+            "kkarti": 132214.5
+          }
+        },
+        {
+          "quantity": 1000000,
+          "total": 188519.0,
+          "components": {
+            "kagittutari": 28828.0,
+            "baski_tutari": 3105.0,
+            "baskitirajtutari": 41586.3,
+            "mucellit_tutari": 115000.0,
+            "nakit_tutar": 188519.0,
+            "kkarti_tutar": 207370.9,
+            "genel_tutar": 188519.0,
+            "kkarti": 207370.9
+          }
+        }
+      ]
+    },
+    {
+      "product": "Karton Çanta",
+      "hesap_id": "20",
+      "success": true,
+      "total": 7979.0,
+      "components": {
+        "kagittutari": 959.0,
+        "1yuzeybaskitutari": 780.0,
+        "2yuzeybaskitutari": 780.0,
+        "cantaiptutari": 975.0,
+        "kesimtutari": 1300.0,
+        "altkartontutari": 650.0,
+        "yapistirmatutari": 2275.0,
+        "mucellit_tutari": 260.0,
+        "nakit_tutar": 7979.0,
+        "kkarti_tutar": 8776.9,
+        "genel_tutar": 7979.0,
+        "kkarti": 8776.9
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "0013",
+        "baskirengi": "1",
+        "baskirengi2": "1",
+        "kagitcinsi": "4",
+        "kagitgramaj": "190",
+        "selefon": "0",
+        "uygulama": "0"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 250,
+          "total": 5745.0,
+          "components": {
+            "kagittutari": 480.0,
+            "1yuzeybaskitutari": 780.0,
+            "2yuzeybaskitutari": 780.0,
+            "cantaiptutari": 487.5,
+            "kesimtutari": 1300.0,
+            "altkartontutari": 650.0,
+            "yapistirmatutari": 1137.5,
+            "mucellit_tutari": 130.0,
+            "nakit_tutar": 5745.0,
+            "kkarti_tutar": 6319.5,
+            "genel_tutar": 5745.0,
+            "kkarti": 6319.5
+          }
+        },
+        {
+          "quantity": 500,
+          "total": 7979.0,
+          "components": {
+            "kagittutari": 959.0,
+            "1yuzeybaskitutari": 780.0,
+            "2yuzeybaskitutari": 780.0,
+            "cantaiptutari": 975.0,
+            "kesimtutari": 1300.0,
+            "altkartontutari": 650.0,
+            "yapistirmatutari": 2275.0,
+            "mucellit_tutari": 260.0,
+            "nakit_tutar": 7979.0,
+            "kkarti_tutar": 8776.9,
+            "genel_tutar": 7979.0,
+            "kkarti": 8776.9
+          }
+        },
+        {
+          "quantity": 1000,
+          "total": 12448.0,
+          "components": {
+            "kagittutari": 1918.0,
+            "1yuzeybaskitutari": 780.0,
+            "2yuzeybaskitutari": 780.0,
+            "cantaiptutari": 1950.0,
+            "kesimtutari": 1300.0,
+            "altkartontutari": 650.0,
+            "yapistirmatutari": 4550.0,
+            "mucellit_tutari": 520.0,
+            "nakit_tutar": 12448.0,
+            "kkarti_tutar": 13692.8,
+            "genel_tutar": 12448.0,
+            "kkarti": 13692.8
+          }
+        },
+        {
+          "quantity": 250000,
+          "total": 2506684.0,
+          "components": {
+            "kagittutari": 479330.0,
+            "1yuzeybaskitutari": 715.0,
+            "1yuzeybaskitirajtutari": 32240.0,
+            "2yuzeybaskitutari": 715.0,
+            "2yuzeybaskitirajtutari": 23696.4,
+            "cantaiptutari": 487500.0,
+            "kesimtutari": 163150.0,
+            "altkartontutari": 51837.24,
+            "yapistirmatutari": 1137500.0,
+            "mucellit_tutari": 130000.0,
+            "nakit_tutar": 2506684.0,
+            "kkarti_tutar": 2757352.4,
+            "genel_tutar": 2506684.0,
+            "kkarti": 2757352.4
+          }
+        },
+        {
+          "quantity": 625000,
+          "total": 6263456.0,
+          "components": {
+            "kagittutari": 1198325.0,
+            "1yuzeybaskitutari": 715.0,
+            "1yuzeybaskitirajtutari": 80990.0,
+            "2yuzeybaskitutari": 715.0,
+            "2yuzeybaskitirajtutari": 58717.75,
+            "cantaiptutari": 1218750.0,
+            "kesimtutari": 406900.0,
+            "altkartontutari": 129593.1,
+            "yapistirmatutari": 2843750.0,
+            "mucellit_tutari": 325000.0,
+            "nakit_tutar": 6263456.0,
+            "kkarti_tutar": 6889801.6,
+            "genel_tutar": 6263456.0,
+            "kkarti": 6889801.6
+          }
+        },
+        {
+          "quantity": 1000000,
+          "total": 10020551.0,
+          "components": {
+            "kagittutari": 1917320.0,
+            "1yuzeybaskitutari": 715.0,
+            "1yuzeybaskitirajtutari": 129740.0,
+            "2yuzeybaskitutari": 715.0,
+            "2yuzeybaskitirajtutari": 94061.5,
+            "cantaiptutari": 1950000.0,
+            "kesimtutari": 650650.0,
+            "altkartontutari": 207348.96,
+            "yapistirmatutari": 4550000.0,
+            "mucellit_tutari": 520000.0,
+            "nakit_tutar": 10020551.0,
+            "kkarti_tutar": 11022606.1,
+            "genel_tutar": 10020551.0,
+            "kkarti": 11022606.1
+          }
+        }
+      ]
+    },
+    {
+      "product": "Kapı Kolu Askısı",
+      "hesap_id": "21",
+      "success": true,
+      "total": 4375.0,
+      "components": {
+        "kagittutari": 235.0,
+        "baski_tutari": 2990.0,
+        "mucellit_tutari": 1150.0,
+        "nakit_tutar": 4375.0,
+        "kkarti_tutar": 4812.5,
+        "genel_tutar": 4375.0,
+        "kkarti": 4812.5
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "2",
+        "baskitipi": "1",
+        "kagitcinsi": "1",
+        "kagitgramaj": "170",
+        "selefon": "0",
+        "uygulama": "0"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 500,
+          "total": 4375.0,
+          "components": {
+            "kagittutari": 235.0,
+            "baski_tutari": 2990.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 4375.0,
+            "kkarti_tutar": 4812.5,
+            "genel_tutar": 4375.0,
+            "kkarti": 4812.5
+          }
+        },
+        {
+          "quantity": 1000,
+          "total": 4609.0,
+          "components": {
+            "kagittutari": 469.0,
+            "baski_tutari": 2990.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 4609.0,
+            "kkarti_tutar": 5069.9,
+            "genel_tutar": 4609.0,
+            "kkarti": 5069.9
+          }
+        },
+        {
+          "quantity": 1500,
+          "total": 5418.0,
+          "components": {
+            "kagittutari": 703.0,
+            "baski_tutari": 2990.0,
+            "mucellit_tutari": 1725.0,
+            "nakit_tutar": 5418.0,
+            "kkarti_tutar": 5959.8,
+            "genel_tutar": 5418.0,
+            "kkarti": 5959.8
+          }
+        },
+        {
+          "quantity": 255000,
+          "total": 502582.0,
+          "components": {
+            "kagittutari": 119402.0,
+            "baski_tutari": 3105.0,
+            "baskitirajtutari": 28635.0,
+            "mucellit_tutari": 351440.0,
+            "nakit_tutar": 502582.0,
+            "kkarti_tutar": 552840.2,
+            "genel_tutar": 502582.0,
+            "kkarti": 552840.2
+          }
+        },
+        {
+          "quantity": 630000,
+          "total": 1237363.0,
+          "components": {
+            "kagittutari": 294993.0,
+            "baski_tutari": 3105.0,
+            "baskitirajtutari": 70324.8,
+            "mucellit_tutari": 868940.0,
+            "nakit_tutar": 1237363.0,
+            "kkarti_tutar": 1361099.3,
+            "genel_tutar": 1237363.0,
+            "kkarti": 1361099.3
+          }
+        },
+        {
+          "quantity": 1000000,
+          "total": 1962912.0,
+          "components": {
+            "kagittutari": 468243.0,
+            "baski_tutari": 3105.0,
+            "baskitirajtutari": 112023.8,
+            "mucellit_tutari": 1379540.0,
+            "nakit_tutar": 1962912.0,
+            "kkarti_tutar": 2159203.2,
+            "genel_tutar": 1962912.0,
+            "kkarti": 2159203.2
+          }
+        }
+      ]
+    },
+    {
+      "product": "Magnet",
+      "hesap_id": "25",
+      "success": true,
+      "total": 2929.0,
+      "components": {
+        "magnettutari": 2928.08,
+        "nakit_tutar": 2929.0,
+        "kkarti_tutar": 3221.9,
+        "genel_tutar": 2929.0,
+        "kkarti": 3221.9
+      },
+      "params": {
+        "adet": "1000",
+        "abaten": "10",
+        "ebatboy": "10",
+        "kagitcinsi": "4",
+        "kagitgramaj": "270",
+        "baskirengi": "4",
+        "selefon": "0",
+        "sivama": "1"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 1000,
+          "total": 2929.0,
+          "components": {
+            "magnettutari": 2928.08,
+            "nakit_tutar": 2929.0,
+            "kkarti_tutar": 3221.9,
+            "genel_tutar": 2929.0,
+            "kkarti": 3221.9
+          }
+        },
+        {
+          "quantity": 2000,
+          "total": 5857.0,
+          "components": {
+            "magnettutari": 5856.17,
+            "nakit_tutar": 5857.0,
+            "kkarti_tutar": 6442.7,
+            "genel_tutar": 5857.0,
+            "kkarti": 6442.7
+          }
+        },
+        {
+          "quantity": 3000,
+          "total": 8785.0,
+          "components": {
+            "magnettutari": 8784.25,
+            "nakit_tutar": 8785.0,
+            "kkarti_tutar": 9663.5,
+            "genel_tutar": 8785.0,
+            "kkarti": 9663.5
+          }
+        },
+        {
+          "quantity": 501000,
+          "total": 1466971.0,
+          "components": {
+            "magnettutari": 1466970.08,
+            "nakit_tutar": 1466971.0,
+            "kkarti_tutar": 1613668.1,
+            "genel_tutar": 1466971.0,
+            "kkarti": 1613668.1
+          }
+        },
+        {
+          "quantity": 751000,
+          "total": 2198992.0,
+          "components": {
+            "magnettutari": 2198991.08,
+            "nakit_tutar": 2198992.0,
+            "kkarti_tutar": 2418891.2,
+            "genel_tutar": 2198992.0,
+            "kkarti": 2418891.2
+          }
+        },
+        {
+          "quantity": 1000000,
+          "total": 2928085.0,
+          "components": {
+            "magnettutari": 2928084.0,
+            "nakit_tutar": 2928085.0,
+            "kkarti_tutar": 3220893.5,
+            "genel_tutar": 2928085.0,
+            "kkarti": 3220893.5
+          }
+        }
+      ]
+    },
+    {
+      "product": "Küp Bloknot",
+      "hesap_id": "26",
+      "success": true,
+      "total": 15308.0,
+      "components": {
+        "kagittutari": 4024.0,
+        "baski_tutari": 2530.0,
+        "baskitirajtutari": 368.0,
+        "kutukagittutari": 698.0,
+        "kutubaskitutari": 2369.0,
+        "kutu5renktutari": 258.75,
+        "kutulaminasyontutari": 1150.0,
+        "kutulaktutari": 2760.0,
+        "mucellit_tutari": 1150.0,
+        "nakit_tutar": 15308.0,
+        "kkarti_tutar": 16838.8,
+        "genel_tutar": 15308.0,
+        "kkarti": 16838.8
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "2",
+        "kapak": "1",
+        "kapakkagitcinsi": "4",
+        "kapakkagitgramaj": "270",
+        "kapak5renk": "1",
+        "kapakselefon": "1",
+        "kapaklak": "1",
+        "yapraksayisi": "300",
+        "kagitcinsi": "1",
+        "kagitgramaj": "60",
+        "baskirengi": "1",
+        "baskitipi": "1",
+        "katalogcilt": "1"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 250,
+          "total": 12671.0,
+          "components": {
+            "kagittutari": 2012.0,
+            "baski_tutari": 2530.0,
+            "baskitirajtutari": 92.0,
+            "kutukagittutari": 349.0,
+            "kutubaskitutari": 2369.0,
+            "kutu5renktutari": 258.75,
+            "kutulaminasyontutari": 1150.0,
+            "kutulaktutari": 2760.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 12671.0,
+            "kkarti_tutar": 13938.1,
+            "genel_tutar": 12671.0,
+            "kkarti": 13938.1
+          }
+        },
+        {
+          "quantity": 500,
+          "total": 15308.0,
+          "components": {
+            "kagittutari": 4024.0,
+            "baski_tutari": 2530.0,
+            "baskitirajtutari": 368.0,
+            "kutukagittutari": 698.0,
+            "kutubaskitutari": 2369.0,
+            "kutu5renktutari": 258.75,
+            "kutulaminasyontutari": 1150.0,
+            "kutulaktutari": 2760.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 15308.0,
+            "kkarti_tutar": 16838.8,
+            "genel_tutar": 15308.0,
+            "kkarti": 16838.8
+          }
+        },
+        {
+          "quantity": 750,
+          "total": 18249.0,
+          "components": {
+            "kagittutari": 6036.0,
+            "baski_tutari": 2530.0,
+            "baskitirajtutari": 644.0,
+            "kutukagittutari": 1047.0,
+            "kutubaskitutari": 2369.0,
+            "kutu5renktutari": 258.75,
+            "kutulaminasyontutari": 1150.0,
+            "kutulaktutari": 2760.0,
+            "mucellit_tutari": 1455.23,
+            "nakit_tutar": 18249.0,
+            "kkarti_tutar": 20073.9,
+            "genel_tutar": 18249.0,
+            "kkarti": 20073.9
+          }
+        },
+        {
+          "quantity": 49500,
+          "total": 786747.0,
+          "components": {
+            "kagittutari": 398363.0,
+            "baski_tutari": 2530.0,
+            "baskitirajtutari": 49358.0,
+            "kutukagittutari": 69044.0,
+            "kutubaskitutari": 2369.0,
+            "kutubaskitirajtutari": 33465.0,
+            "kutu5renktutari": 8625.0,
+            "kutulaminasyontutari": 41555.25,
+            "kutulaktutari": 108732.5,
+            "mucellit_tutari": 72706.1,
+            "nakit_tutar": 786747.0,
+            "kkarti_tutar": 865421.7,
+            "genel_tutar": 786747.0,
+            "kkarti": 865421.7
+          }
+        },
+        {
+          "quantity": 74500,
+          "total": 1181719.0,
+          "components": {
+            "kagittutari": 599556.0,
+            "baski_tutari": 2530.0,
+            "baskitirajtutari": 74370.5,
+            "kutukagittutari": 103914.0,
+            "kutubaskitutari": 2369.0,
+            "kutubaskitirajtutari": 50715.0,
+            "kutu5renktutari": 12937.5,
+            "kutulaminasyontutari": 62542.75,
+            "kutulaktutari": 163357.5,
+            "mucellit_tutari": 109426.35,
+            "nakit_tutar": 1181719.0,
+            "kkarti_tutar": 1299890.9,
+            "genel_tutar": 1181719.0,
+            "kkarti": 1299890.9
+          }
+        },
+        {
+          "quantity": 99500,
+          "total": 1576690.0,
+          "components": {
+            "kagittutari": 800750.0,
+            "baski_tutari": 2530.0,
+            "baskitirajtutari": 99383.0,
+            "kutukagittutari": 138784.0,
+            "kutubaskitutari": 2369.0,
+            "kutubaskitirajtutari": 67965.0,
+            "kutu5renktutari": 17250.0,
+            "kutulaminasyontutari": 83530.25,
+            "kutulaktutari": 217982.5,
+            "mucellit_tutari": 146146.6,
+            "nakit_tutar": 1576690.0,
+            "kkarti_tutar": 1734359.0,
+            "genel_tutar": 1576690.0,
+            "kkarti": 1734359.0
+          }
+        }
+      ]
+    },
+    {
+      "product": "Spiralli Defter",
+      "hesap_id": "27",
+      "success": true,
+      "total": 14749.0,
+      "components": {
+        "kagittutari": 553.0,
+        "baski_tutari": 1265.0,
+        "kapak_baski": 3220.0,
+        "kapak_5renk": 258.75,
+        "kapak_selefon": 1150.0,
+        "kapak_lak": 2760.0,
+        "spiralteltutari": 639.45,
+        "mucellit_tutari": 4832.55,
+        "nakit_tutar": 14749.0,
+        "kkarti_tutar": 16223.9,
+        "genel_tutar": 14749.0,
+        "kkarti": 16223.9
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "1",
+        "kapak": "1",
+        "kapakkagitcinsi": "1",
+        "kapakkagitgramaj": "170",
+        "kapak5renk": "1",
+        "kapakselefon": "1",
+        "kapaklak": "1",
+        "yapraksayisi": "40",
+        "kagitcinsi": "1",
+        "kagitgramaj": "60",
+        "baskitipi": "1",
+        "baskirengi": "1",
+        "katalogcilt": "1",
+        "spiralrenk": "1"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 250,
+          "total": 12369.0,
+          "components": {
+            "kagittutari": 277.0,
+            "baski_tutari": 1265.0,
+            "kapak_baski": 3220.0,
+            "kapak_5renk": 258.75,
+            "kapak_selefon": 1150.0,
+            "kapak_lak": 2760.0,
+            "spiralteltutari": 413.91,
+            "mucellit_tutari": 2989.57,
+            "nakit_tutar": 12369.0,
+            "kkarti_tutar": 13605.9,
+            "genel_tutar": 12369.0,
+            "kkarti": 13605.9
+          }
+        },
+        {
+          "quantity": 500,
+          "total": 14749.0,
+          "components": {
+            "kagittutari": 553.0,
+            "baski_tutari": 1265.0,
+            "kapak_baski": 3220.0,
+            "kapak_5renk": 258.75,
+            "kapak_selefon": 1150.0,
+            "kapak_lak": 2760.0,
+            "spiralteltutari": 639.45,
+            "mucellit_tutari": 4832.55,
+            "nakit_tutar": 14749.0,
+            "kkarti_tutar": 16223.9,
+            "genel_tutar": 14749.0,
+            "kkarti": 16223.9
+          }
+        },
+        {
+          "quantity": 750,
+          "total": 15290.0,
+          "components": {
+            "kagittutari": 829.0,
+            "baski_tutari": 1265.0,
+            "kapak_baski": 3220.0,
+            "kapak_5renk": 258.75,
+            "kapak_selefon": 1150.0,
+            "kapak_lak": 2760.0,
+            "spiralteltutari": 865.0,
+            "mucellit_tutari": 4837.49,
+            "nakit_tutar": 15290.0,
+            "kkarti_tutar": 16819.0,
+            "genel_tutar": 15290.0,
+            "kkarti": 16819.0
+          }
+        },
+        {
+          "quantity": 39000,
+          "total": 346457.0,
+          "components": {
+            "kagittutari": 43104.0,
+            "baski_tutari": 1265.0,
+            "baskitirajtutari": 5209.5,
+            "kapak_baski": 3220.0,
+            "kapakbaskitirajtutari": 1794.0,
+            "kapak_5renk": 6813.75,
+            "kapak_selefon": 3531.94,
+            "kapak_lak": 85790.0,
+            "spiralteltutari": 35372.81,
+            "mucellit_tutari": 154911.46,
+            "nakit_tutar": 346457.0,
+            "kkarti_tutar": 381102.7,
+            "genel_tutar": 346457.0,
+            "kkarti": 381102.7
+          }
+        },
+        {
+          "quantity": 70000,
+          "total": 591533.0,
+          "components": {
+            "kagittutari": 77366.0,
+            "baski_tutari": 1265.0,
+            "baskitirajtutari": 9171.25,
+            "kapak_baski": 3220.0,
+            "kapakbaskitirajtutari": 3220.0,
+            "kapak_5renk": 12161.25,
+            "kapak_selefon": 6339.38,
+            "kapak_lak": 153525.0,
+            "spiralteltutari": 63339.93,
+            "mucellit_tutari": 252153.85,
+            "nakit_tutar": 591533.0,
+            "kkarti_tutar": 650686.3,
+            "genel_tutar": 591533.0,
+            "kkarti": 650686.3
+          }
+        },
+        {
+          "quantity": 100000,
+          "total": 842662.0,
+          "components": {
+            "kagittutari": 110523.0,
+            "baski_tutari": 1265.0,
+            "baskitirajtutari": 13173.25,
+            "kapak_baski": 3220.0,
+            "kapakbaskitirajtutari": 4600.0,
+            "kapak_5renk": 17336.25,
+            "kapak_selefon": 9056.25,
+            "kapak_lak": 219075.0,
+            "spiralteltutari": 90404.88,
+            "mucellit_tutari": 360050.25,
+            "nakit_tutar": 842662.0,
+            "kkarti_tutar": 926928.2,
+            "genel_tutar": 842662.0,
+            "kkarti": 926928.2
+          }
+        }
+      ]
+    },
+    {
+      "product": "Masa Sümeni",
+      "hesap_id": "29",
+      "success": true,
+      "total": 8351.0,
+      "components": {
+        "kagittutari": 1727.0,
+        "baski_tutari": 1265.0,
+        "baskitirajtutari": 92.0,
+        "kapak_kagit": 437.0,
+        "kapak_baski": 3220.0,
+        "kapak_selefon": 1150.0,
+        "kapak_lak": 2530.0,
+        "mucellit_tutari": 1150.0,
+        "nakit_tutar": 8351.0,
+        "kkarti_tutar": 9186.1,
+        "genel_tutar": 8351.0,
+        "kkarti": 9186.1
+      },
+      "params": {
+        "adet": "500",
+        "ebat": "5",
+        "turu": "1",
+        "kapak": "1",
+        "kapakkagitcinsi": "1",
+        "kapakkagitgramaj": "170",
+        "kapakalt": "1",
+        "kapakselefon": "1",
+        "kapaklak": "1",
+        "yapraksayisi": "20",
+        "kagitcinsi": "1",
+        "kagitgramaj": "60",
+        "baskirengi": "1",
+        "baskitipi": "1",
+        "cilttipi": "0"
+      },
+      "quantity_effects": [
+        {
+          "quantity": 250,
+          "total": 7177.0,
+          "components": {
+            "kagittutari": 864.0,
+            "baski_tutari": 1265.0,
+            "kapak_kagit": 219.0,
+            "kapak_baski": 3220.0,
+            "kapak_selefon": 1150.0,
+            "kapak_lak": 2530.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 7177.0,
+            "kkarti_tutar": 7894.7,
+            "genel_tutar": 7177.0,
+            "kkarti": 7894.7
+          }
+        },
+        {
+          "quantity": 300,
+          "total": 7393.0,
+          "components": {
+            "kagittutari": 1037.0,
+            "baski_tutari": 1265.0,
+            "kapak_kagit": 262.0,
+            "kapak_baski": 3220.0,
+            "kapak_selefon": 1150.0,
+            "kapak_lak": 2530.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 7393.0,
+            "kkarti_tutar": 8132.3,
+            "genel_tutar": 7393.0,
+            "kkarti": 8132.3
+          }
+        },
+        {
+          "quantity": 350,
+          "total": 7610.0,
+          "components": {
+            "kagittutari": 1209.0,
+            "baski_tutari": 1265.0,
+            "kapak_kagit": 306.0,
+            "kapak_baski": 3220.0,
+            "kapak_selefon": 1150.0,
+            "kapak_lak": 2530.0,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 7610.0,
+            "kkarti_tutar": 8371.0,
+            "genel_tutar": 7610.0,
+            "kkarti": 8371.0
+          }
+        },
+        {
+          "quantity": 50100,
+          "total": 403798.0,
+          "components": {
+            "kagittutari": 173037.0,
+            "baski_tutari": 1265.0,
+            "baskitirajtutari": 41723.15,
+            "kapak_kagit": 43709.0,
+            "kapak_baski": 3220.0,
+            "kapakbaskitirajtutari": 33879.0,
+            "kapak_selefon": 10514.74,
+            "kapak_lak": 98520.5,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 403798.0,
+            "kkarti_tutar": 444177.8,
+            "genel_tutar": 403798.0,
+            "kkarti": 444177.8
+          }
+        },
+        {
+          "quantity": 75050,
+          "total": 603913.0,
+          "components": {
+            "kagittutari": 259210.0,
+            "baski_tutari": 1265.0,
+            "baskitirajtutari": 62668.68,
+            "kapak_kagit": 65476.0,
+            "kapak_baski": 3220.0,
+            "kapakbaskitirajtutari": 51094.5,
+            "kapak_selefon": 15751.12,
+            "kapak_lak": 147297.75,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 603913.0,
+            "kkarti_tutar": 664304.3,
+            "genel_tutar": 603913.0,
+            "kkarti": 664304.3
+          }
+        },
+        {
+          "quantity": 99950,
+          "total": 803626.0,
+          "components": {
+            "kagittutari": 345210.0,
+            "baski_tutari": 1265.0,
+            "baskitirajtutari": 83572.23,
+            "kapak_kagit": 87200.0,
+            "kapak_baski": 3220.0,
+            "kapakbaskitirajtutari": 68275.5,
+            "kapak_selefon": 20977.01,
+            "kapak_lak": 195977.25,
+            "mucellit_tutari": 1150.0,
+            "nakit_tutar": 803626.0,
+            "kkarti_tutar": 883988.6,
+            "genel_tutar": 803626.0,
+            "kkarti": 883988.6
+          }
+        }
+      ]
+    }
+  ]
+}

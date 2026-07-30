@@ -1,0 +1,360 @@
+{
+  "page": "Insert Baskı Fiyatları",
+  "url": "https://www.matbafix.com/insert-baski-fiyatlari",
+  "form": {
+    "id": "hesaplama",
+    "method": "POST",
+    "action": null,
+    "onsubmit": "return false;"
+  },
+  "endpoints": {
+    "calculate": "https://www.matbafix.com/hesapla/hesap.php?hesap=3",
+    "order": "https://www.matbafix.com/hesapla/hesap.php?hesap=3&siparis=1"
+  },
+  "field_dependencies": {
+    "trigger_field": "hesaplamaebat",
+    "trigger_event": "change",
+    "action": "$('.hesapinput').removeAttr('disabled');",
+    "initially_disabled_fields": [
+      "hesaplamaadet",
+      "hesaplamaicsayfaadet",
+      "icsayfacinsi",
+      "icsayfagramaji",
+      "5renk",
+      "icsayfavernik",
+      "katalogcilt",
+      "grafiktutari",
+      "grafiktutari2",
+      "extratutari",
+      "extratutari2"
+    ]
+  },
+  "validation": {
+    "responses": {
+      "ebaterror": "Lütfen Ebat Seçiniz",
+      "uyeerror": "Daha Fazla Hesaplama İçin Üye Girişi Yapmanız Gerekmektedir"
+    }
+  },
+  "fields": [
+    {
+      "name": "ebat",
+      "id": "hesaplamaebat",
+      "type": "select",
+      "label": "Ebat",
+      "required": true,
+      "disabled": false,
+      "options": [
+        {"value": "0", "text": "SEÇİNİZ"},
+        {"value": "1", "text": "13,5 x 19,5 (cm)"},
+        {"value": "2", "text": "15 x 21 (cm) - (A5)"},
+        {"value": "3", "text": "17 x 24 (cm)"},
+        {"value": "4", "text": "19,5 x 27 (cm)"},
+        {"value": "5", "text": "21 x 29,7 (cm) - (A4)"},
+        {"value": "7", "text": "21,5 x 31 (cm)"},
+        {"value": "12", "text": "24 x 34 (cm)"},
+        {"value": "11", "text": "30 x 42 (cm) - (A3)"}
+      ]
+    },
+    {
+      "name": "adet",
+      "id": "hesaplamaadet",
+      "type": "select",
+      "label": "Adet",
+      "class": "hesapinput",
+      "disabled": true,
+      "options": [
+        {"value": "500", "text": "500 Adet"},
+        {"value": "1000", "text": "1.000 Adet"},
+        {"value": "1500", "text": "1.500 Adet"},
+        {"value": "2000", "text": "2.000 Adet"},
+        {"value": "2500", "text": "2.500 Adet"},
+        {"value": "3000", "text": "3.000 Adet"},
+        {"value": "3500", "text": "3.500 Adet"},
+        {"value": "4000", "text": "4.000 Adet"},
+        {"value": "4500", "text": "4.500 Adet"},
+        {"value": "5000", "text": "5.000 Adet"},
+        {"value": "5500", "text": "5.500 Adet"},
+        {"value": "6000", "text": "6.000 Adet"},
+        {"value": "6500", "text": "6.500 Adet"},
+        {"value": "7000", "text": "7.000 Adet"},
+        {"value": "7500", "text": "7.500 Adet"},
+        {"value": "8000", "text": "8.000 Adet"},
+        {"value": "8500", "text": "8.500 Adet"},
+        {"value": "9000", "text": "9.000 Adet"},
+        {"value": "9500", "text": "9.500 Adet"},
+        {"value": "10000", "text": "10.000 Adet"},
+        {"value": "10500", "text": "10.500 Adet"},
+        {"value": "11000", "text": "11.000 Adet"},
+        {"value": "11500", "text": "11.500 Adet"},
+        {"value": "12000", "text": "12.000 Adet"},
+        {"value": "12500", "text": "12.500 Adet"},
+        {"value": "13000", "text": "13.000 Adet"},
+        {"value": "13500", "text": "13.500 Adet"},
+        {"value": "14000", "text": "14.000 Adet"},
+        {"value": "14500", "text": "14.500 Adet"},
+        {"value": "15000", "text": "15.000 Adet"},
+        {"value": "15500", "text": "15.500 Adet"},
+        {"value": "16000", "text": "16.000 Adet"},
+        {"value": "16500", "text": "16.500 Adet"},
+        {"value": "17000", "text": "17.000 Adet"},
+        {"value": "17500", "text": "17.500 Adet"},
+        {"value": "18000", "text": "18.000 Adet"},
+        {"value": "18500", "text": "18.500 Adet"},
+        {"value": "19000", "text": "19.000 Adet"},
+        {"value": "19500", "text": "19.500 Adet"},
+        {"value": "20000", "text": "20.000 Adet"},
+        {"value": "21000", "text": "21.000 Adet"},
+        {"value": "22000", "text": "22.000 Adet"},
+        {"value": "23000", "text": "23.000 Adet"},
+        {"value": "24000", "text": "24.000 Adet"},
+        {"value": "25000", "text": "25.000 Adet"},
+        {"value": "26000", "text": "26.000 Adet"},
+        {"value": "27000", "text": "27.000 Adet"},
+        {"value": "28000", "text": "28.000 Adet"},
+        {"value": "29000", "text": "29.000 Adet"},
+        {"value": "30000", "text": "30.000 Adet"},
+        {"value": "31000", "text": "31.000 Adet"},
+        {"value": "32000", "text": "32.000 Adet"},
+        {"value": "33000", "text": "33.000 Adet"},
+        {"value": "34000", "text": "34.000 Adet"},
+        {"value": "35000", "text": "35.000 Adet"},
+        {"value": "36000", "text": "36.000 Adet"},
+        {"value": "37000", "text": "37.000 Adet"},
+        {"value": "38000", "text": "38.000 Adet"},
+        {"value": "39000", "text": "39.000 Adet"},
+        {"value": "40000", "text": "40.000 Adet"},
+        {"value": "41000", "text": "41.000 Adet"},
+        {"value": "42000", "text": "42.000 Adet"},
+        {"value": "43000", "text": "43.000 Adet"},
+        {"value": "44000", "text": "44.000 Adet"},
+        {"value": "45000", "text": "45.000 Adet"},
+        {"value": "46000", "text": "46.000 Adet"},
+        {"value": "47000", "text": "47.000 Adet"},
+        {"value": "48000", "text": "48.000 Adet"},
+        {"value": "49000", "text": "49.000 Adet"},
+        {"value": "50000", "text": "50.000 Adet"},
+        {"value": "51000", "text": "51.000 Adet"},
+        {"value": "52000", "text": "52.000 Adet"},
+        {"value": "53000", "text": "53.000 Adet"},
+        {"value": "54000", "text": "54.000 Adet"},
+        {"value": "55000", "text": "55.000 Adet"},
+        {"value": "56000", "text": "56.000 Adet"},
+        {"value": "57000", "text": "57.000 Adet"},
+        {"value": "58000", "text": "58.000 Adet"},
+        {"value": "59000", "text": "59.000 Adet"},
+        {"value": "60000", "text": "60.000 Adet"},
+        {"value": "61000", "text": "61.000 Adet"},
+        {"value": "62000", "text": "62.000 Adet"},
+        {"value": "63000", "text": "63.000 Adet"},
+        {"value": "64000", "text": "64.000 Adet"},
+        {"value": "65000", "text": "65.000 Adet"},
+        {"value": "66000", "text": "66.000 Adet"},
+        {"value": "67000", "text": "67.000 Adet"},
+        {"value": "68000", "text": "68.000 Adet"},
+        {"value": "69000", "text": "69.000 Adet"},
+        {"value": "70000", "text": "70.000 Adet"},
+        {"value": "71000", "text": "71.000 Adet"},
+        {"value": "72000", "text": "72.000 Adet"},
+        {"value": "73000", "text": "73.000 Adet"},
+        {"value": "74000", "text": "74.000 Adet"},
+        {"value": "75000", "text": "75.000 Adet"},
+        {"value": "76000", "text": "76.000 Adet"},
+        {"value": "77000", "text": "77.000 Adet"},
+        {"value": "78000", "text": "78.000 Adet"},
+        {"value": "79000", "text": "79.000 Adet"},
+        {"value": "80000", "text": "80.000 Adet"},
+        {"value": "81000", "text": "81.000 Adet"},
+        {"value": "82000", "text": "82.000 Adet"},
+        {"value": "83000", "text": "83.000 Adet"},
+        {"value": "84000", "text": "84.000 Adet"},
+        {"value": "85000", "text": "85.000 Adet"},
+        {"value": "86000", "text": "86.000 Adet"},
+        {"value": "87000", "text": "87.000 Adet"},
+        {"value": "88000", "text": "88.000 Adet"},
+        {"value": "89000", "text": "89.000 Adet"},
+        {"value": "90000", "text": "90.000 Adet"},
+        {"value": "91000", "text": "91.000 Adet"},
+        {"value": "92000", "text": "92.000 Adet"},
+        {"value": "93000", "text": "93.000 Adet"},
+        {"value": "94000", "text": "94.000 Adet"},
+        {"value": "95000", "text": "95.000 Adet"},
+        {"value": "96000", "text": "96.000 Adet"},
+        {"value": "97000", "text": "97.000 Adet"},
+        {"value": "98000", "text": "98.000 Adet"},
+        {"value": "99000", "text": "99.000 Adet"},
+        {"value": "100000", "text": "100.000 Adet"}
+      ]
+    },
+    {
+      "name": "icsayfaadet",
+      "id": null,
+      "type": "select",
+      "label": "İç Sayfa Sayısı",
+      "class": "hesapinput hesaplamaicsayfaadet",
+      "disabled": true,
+      "options": [
+        {"value": "4", "text": "4 Sayfa"},
+        {"value": "8", "text": "8 Sayfa"},
+        {"value": "12", "text": "12 Sayfa"},
+        {"value": "16", "text": "16 Sayfa"},
+        {"value": "20", "text": "20 Sayfa"},
+        {"value": "24", "text": "24 Sayfa"},
+        {"value": "28", "text": "28 Sayfa"},
+        {"value": "32", "text": "32 Sayfa"},
+        {"value": "36", "text": "36 Sayfa"},
+        {"value": "40", "text": "40 Sayfa"},
+        {"value": "44", "text": "44 Sayfa"},
+        {"value": "48", "text": "48 Sayfa"}
+      ]
+    },
+    {
+      "name": "icsayfacinsi",
+      "id": "icsayfacinsi",
+      "type": "select",
+      "label": "İç Kağıt Cinsi",
+      "class": "hesapinput",
+      "disabled": true,
+      "options": [
+        {"value": "1", "text": "Parlak Kuşe"},
+        {"value": "2", "text": "Mat Kuşe"},
+        {"value": "3", "text": "1.Hamur"}
+      ]
+    },
+    {
+      "name": "icsayfagramaji",
+      "id": null,
+      "type": "select",
+      "label": "İç Kağıt Gramajı",
+      "class": "hesapinput icsayfagramaji",
+      "disabled": true,
+      "options": [
+        {"value": "90", "text": "90 gr.", "selected": true},
+        {"value": "115", "text": "115 gr."},
+        {"value": "135", "text": "135 gr."},
+        {"value": "150", "text": "150 gr."},
+        {"value": "170", "text": "170 gr."},
+        {"value": "200", "text": "200 gr."},
+        {"value": "250", "text": "250 gr."}
+      ]
+    },
+    {
+      "name": "besrenk",
+      "id": "5renk",
+      "type": "select",
+      "label": "5. Renk (Altın ve Gümüş Yaldız)",
+      "class": "hesapinput",
+      "disabled": true,
+      "options": [
+        {"value": "0", "text": "Yok"},
+        {"value": "1", "text": "Var"}
+      ]
+    },
+    {
+      "name": "icsayfavernik",
+      "id": "icsayfavernik",
+      "type": "select",
+      "label": "İç Sayfa Vernik",
+      "class": "hesapinput",
+      "disabled": true,
+      "options": [
+        {"value": "0", "text": "Yok"},
+        {"value": "1", "text": "Var"}
+      ]
+    },
+    {
+      "name": "katalogcilt",
+      "id": "katalogcilt",
+      "type": "select",
+      "label": "Cilt Tipi",
+      "class": "hesapinput",
+      "disabled": true,
+      "options": [
+        {"value": "4", "text": "Tek Kırım"},
+        {"value": "5", "text": "Çift Kırım"}
+      ]
+    },
+    {
+      "name": "grafiktutari",
+      "id": "grafiktutari",
+      "type": "input",
+      "input_type": "text",
+      "label": "Sayfa Grafik Ücreti",
+      "class": "hesapinput",
+      "placeholder": "Sayfa ₺",
+      "description": "Her sayfa başı grafik bedeli",
+      "disabled": true
+    },
+    {
+      "name": "grafiktutari2",
+      "id": "grafiktutari2",
+      "type": "input",
+      "input_type": "text",
+      "label": "Toplam Grafik Ücreti",
+      "class": "hesapinput",
+      "placeholder": "Toplam ₺",
+      "description": "Toplam grafik bedeli",
+      "disabled": true
+    },
+    {
+      "name": "extratutari",
+      "id": "extratutari",
+      "type": "input",
+      "input_type": "text",
+      "label": "Toplam Kar Ücreti",
+      "class": "hesapinput",
+      "placeholder": "% ₺",
+      "description": "İşten yapacağınız toplam kar",
+      "disabled": true
+    },
+    {
+      "name": "extratutari2",
+      "id": "extratutari2",
+      "type": "input",
+      "input_type": "text",
+      "label": "Yüzde Kar Ücreti",
+      "class": "hesapinput",
+      "placeholder": "Toplam ₺",
+      "description": "İşin kar yüzdesi",
+      "disabled": true
+    }
+  ],
+  "buttons": [
+    {
+      "class": "hesapla-btn",
+      "type": "submit",
+      "text": "HESAPLA",
+      "action": "calculate",
+      "endpoint": "https://www.matbafix.com/hesapla/hesap.php?hesap=3"
+    },
+    {
+      "class": "siparisverbtn",
+      "text": "Sipariş Ver",
+      "action": "order",
+      "endpoint": "https://www.matbafix.com/hesapla/hesap.php?hesap=3&siparis=1",
+      "visible_after": "calculation"
+    }
+  ],
+  "javascript_events": {
+    "calculation_click": {
+      "selector": ".hesapla-btn",
+      "event": "click",
+      "action": "AJAX POST",
+      "data": "$('#hesaplama').serialize()",
+      "success_responses": {
+        "ebaterror": "show error: Lütfen Ebat Seçiniz",
+        "uyeerror": "show warning: Üye Ol veya Giriş Yap",
+        "default": "show price result and display siparisverbtn"
+      }
+    },
+    "field_enable": {
+      "selector": "#hesaplamaebat",
+      "event": "change",
+      "action": "$('.hesapinput').removeAttr('disabled')"
+    },
+    "form_change": {
+      "selector": "input,select",
+      "event": "change",
+      "action": "clear price display"
+    }
+  }
+}

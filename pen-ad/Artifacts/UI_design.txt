@@ -1,0 +1,25 @@
+Website UX/UI
+1.​Visual Strategy
+Conversion-driven B2B e-commerce design focused on pricing, bulk orders, and fast
+decision-making. Prioritizes operational efficiency over branding.
+2.​Color Palette
+Primary colors include red (discounts/urgency), black/dark gray (text), white (background), and
+yellow (promotions). Optimized for contrast and fast scanning.
+3.​Typography
+Functional sans-serif typography. Bold emphasis on prices, medium weight for product names,
+smaller text for specifications. Designed for clarity over aesthetics.
+4.​Page Structure
+Dense marketplace layout including header (search, login), category navigation, promotional
+banners, product grids, price calculator, process steps, and footer.
+5.​Interaction Details
+Price-first UI, calculator-driven purchase flow, repetitive product cards, minimal animations, and
+quick contact options like WhatsApp integration.
+6.​Overall Vibe
+Industrial, practical, and transactional. Designed for efficiency and bulk buyers rather than
+emotional engagement or storytelling.
+Strengths
+Clear pricing, fast navigation, high information density, conversion-focused.
+Weaknesses
+Visually outdated, dense layout, limited branding, minimal modern UX enhancements.
+
+

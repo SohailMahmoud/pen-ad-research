@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"https://www.matbafix.com/baski-hesaplama\")",
+      "Bash(python3 *)",
+      "Bash(curl -s --cookie 'PHPSESSID=7glakgm3d9hkr0g5betenotk83; modal_shown2=yes; user=14526' -H 'User-Agent: Mozilla/5.0' https://www.matbafix.com/antetli-baski-fiyatlari)",
+      "Bash(sort -t: -k1,1n)",
+      "Bash(curl *)",
+      "Bash(python *)",
+      "Bash(pip3 list *)",
+      "Bash(pip3 install *)",
+      "Bash(grep -E \"\\\\.\\(md|txt|json\\)$\")",
+      "Bash(npm start *)",
+      "Bash(npm run *)"
+    ]
+  }
+}

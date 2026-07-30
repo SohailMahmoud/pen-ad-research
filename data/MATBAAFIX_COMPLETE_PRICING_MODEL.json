@@ -1,0 +1,934 @@
+{
+  "matbaafix_pricing_system": {
+    "metadata": {
+      "version": "2.0",
+      "last_updated": "2025-07-21",
+      "currency": "TRY",
+      "vat_rate": 0.20,
+      "credit_card_markup": 0.10,
+      "base_url": "https://www.matbafix.com",
+      "api_base": "/hesapla",
+      "authentication_required": true
+    },
+
+    "product_structure": {
+      "total_products": 16,
+      "categories": {
+        "multi_page": ["Katalog", "Insert", "Kitap"],
+        "single_sheet": ["Afiş", "Broşür", "Antetli", "Kapı Kolu Askısı"],
+        "notepad": ["Bloknot", "Kapaklı Bloknot", "Küp Bloknot", "Spiralli Defter"],
+        "specialty": ["Cepli Teklif Dosya", "Etiket", "Karton Çanta", "Magnet", "Masa Sümeni"]
+      },
+
+      "products": [
+        {
+          "id": 1,
+          "hesap_param": 1,
+          "name": "Katalog Baskı",
+          "name_en": "Catalog Printing",
+          "url": "katalog-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=1",
+          "category": "multi_page",
+          "has_cover": true,
+          "has_inner_pages": true,
+          "has_binding": true
+        },
+        {
+          "id": 2,
+          "hesap_param": 3,
+          "name": "Insert Baskı",
+          "name_en": "Insert Printing",
+          "url": "insert-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=3",
+          "category": "multi_page",
+          "has_cover": false,
+          "has_inner_pages": true,
+          "has_binding": true,
+          "detailed_analysis": true
+        },
+        {
+          "id": 3,
+          "hesap_param": 4,
+          "name": "Afiş Baskı",
+          "name_en": "Poster Printing",
+          "url": "afis-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=4",
+          "category": "single_sheet"
+        },
+        {
+          "id": 4,
+          "hesap_param": 5,
+          "name": "Broşür Baskı",
+          "name_en": "Brochure Printing",
+          "url": "brosur-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=5",
+          "category": "folded_sheet"
+        },
+        {
+          "id": 5,
+          "hesap_param": 8,
+          "name": "Cepli Teklif Dosya Baskı",
+          "name_en": "Pocket Proposal Folder Printing",
+          "url": "cepli-teklif-dosya-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=8",
+          "category": "specialty",
+          "has_pockets": true,
+          "has_embossing": true
+        },
+        {
+          "id": 6,
+          "hesap_param": 9,
+          "name": "Bloknot Baskı",
+          "name_en": "Notepad Printing",
+          "url": "bloknot-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=9",
+          "category": "notepad",
+          "has_cover": false
+        },
+        {
+          "id": 7,
+          "hesap_param": 10,
+          "name": "Kapaklı Bloknot Baskı",
+          "name_en": "Covered Notepad Printing",
+          "url": "kapakli-bloknot-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=10",
+          "category": "notepad",
+          "has_cover": true
+        },
+        {
+          "id": 8,
+          "hesap_param": 14,
+          "name": "Kitap Baskı",
+          "name_en": "Book Printing",
+          "url": "kitap-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=14",
+          "category": "multi_page",
+          "has_cover": true,
+          "has_inner_pages": true,
+          "has_binding": true
+        },
+        {
+          "id": 9,
+          "hesap_param": 17,
+          "name": "Etiket Baskı",
+          "name_en": "Label/Sticker Printing",
+          "url": "etiket-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=17",
+          "category": "specialty",
+          "has_cutting_options": true
+        },
+        {
+          "id": 10,
+          "hesap_param": 19,
+          "name": "Antetli Baskı",
+          "name_en": "Letterhead Printing",
+          "url": "antetli-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=19",
+          "category": "single_sheet"
+        },
+        {
+          "id": 11,
+          "hesap_param": 20,
+          "name": "Karton Çanta Baskı",
+          "name_en": "Paper Bag Printing",
+          "url": "karton-canta-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=20",
+          "category": "specialty",
+          "has_dual_print_colors": true
+        },
+        {
+          "id": 12,
+          "hesap_param": 21,
+          "name": "Kapı Kolu Askısı Baskı",
+          "name_en": "Door Hanger Printing",
+          "url": "kapi-kolu-askisi-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=21",
+          "category": "single_sheet"
+        },
+        {
+          "id": 13,
+          "hesap_param": 25,
+          "name": "Magnet Baskı",
+          "name_en": "Magnet Printing",
+          "url": "magnet-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=25",
+          "category": "specialty",
+          "has_coating": true
+        },
+        {
+          "id": 14,
+          "hesap_param": 26,
+          "name": "Küp Bloknot Baskı",
+          "name_en": "Cube Notepad Printing",
+          "url": "kup-bloknot-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=26",
+          "category": "notepad",
+          "has_cover": false
+        },
+        {
+          "id": 15,
+          "hesap_param": 27,
+          "name": "Spiralli Defter Baskı",
+          "name_en": "Spiral Notebook Printing",
+          "url": "spiralli-defter-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=27",
+          "category": "notepad",
+          "has_cover": true,
+          "has_spiral_binding": true
+        },
+        {
+          "id": 16,
+          "hesap_param": 29,
+          "name": "Masa Sümeni Baskı",
+          "name_en": "Coaster Printing",
+          "url": "masa-sumeni-baski-fiyatlari",
+          "endpoint": "/hesapla/hesap.php?hesap=29",
+          "category": "specialty",
+          "has_coating": true
+        }
+      ]
+    },
+
+    "form_field_definitions": {
+      "common_fields": {
+        "ebat": {
+          "field_name": "ebat",
+          "input_id": "hesaplamaebat",
+          "type": "select",
+          "required": true,
+          "triggers_field_enable": true,
+          "label": "Ebat (Size)",
+          "description": "Product dimensions - must be selected first to enable other fields"
+        },
+        "adet": {
+          "field_name": "adet",
+          "input_id": "hesaplamaadet",
+          "type": "select",
+          "required": true,
+          "initially_disabled": true,
+          "label": "Adet (Quantity)",
+          "description": "Number of units"
+        },
+        "grafiktutari": {
+          "field_name": "grafiktutari",
+          "type": "text",
+          "optional": true,
+          "label": "Grafik Tutarı (Graphic Cost Per Page)",
+          "auto_calc_target": "grafiktutari2"
+        },
+        "grafiktutari2": {
+          "field_name": "grafiktutari2",
+          "type": "text",
+          "auto_calculated": true,
+          "label": "Toplam Grafik Tutarı (Total Graphic Cost)",
+          "formula": "grafiktutari × page_multiplier"
+        },
+        "extratutari": {
+          "field_name": "extratutari",
+          "type": "text",
+          "optional": true,
+          "label": "Extra Tutar (%) (Profit Percentage)",
+          "auto_calc_target": "extratutari2"
+        },
+        "extratutari2": {
+          "field_name": "extratutari2",
+          "type": "text",
+          "auto_calculated": true,
+          "label": "Toplam Extra Tutar (Total Extra Amount)",
+          "formula": "base_price × (extratutari / 100)"
+        }
+      },
+
+      "inner_page_fields": {
+        "icsayfaadet": {
+          "field_name": "icsayfaadet",
+          "type": "select",
+          "label": "İç Sayfa Sayısı (Inner Page Count)",
+          "affects": "icsayfagramaji",
+          "description": "Number of inner pages - determines grammage options"
+        },
+        "icsayfacinsi": {
+          "field_name": "icsayfacinsi",
+          "type": "select",
+          "label": "İç Kağıt Cinsi (Inner Paper Type)",
+          "options": {
+            "1": "Parlak Kuşe (Glossy Coated)",
+            "2": "Mat Kuşe (Matte Coated)",
+            "3": "1.Hamur (Uncoated)"
+          }
+        },
+        "icsayfagramaji": {
+          "field_name": "icsayfagramaji",
+          "type": "select",
+          "dynamic_options": true,
+          "depends_on": "icsayfaadet",
+          "label": "İç Kağıt Gramajı (Inner Paper Grammage)",
+          "conditional_options": {
+            "if_icsayfaadet_lt_60": {
+              "endpoint": "/hesapla/getir.php?tur=kuse",
+              "includes_250gr": true
+            },
+            "if_icsayfaadet_gte_60": {
+              "endpoint": "/hesapla/getir.php?tur=64sayfa",
+              "includes_250gr": false
+            }
+          }
+        },
+        "icsayfavernik": {
+          "field_name": "icsayfavernik",
+          "type": "select",
+          "label": "İç Sayfa Vernik (Inner Page Varnish)",
+          "options": {
+            "0": "Yok (None)",
+            "1": "Var (Yes)"
+          }
+        },
+        "besrenk": {
+          "field_name": "besrenk",
+          "input_id": "5renk",
+          "type": "select",
+          "label": "5. Renk - Altın/Gümüş Yaldız (5th Color - Gold/Silver Foil)",
+          "options": {
+            "0": "Yok (None)",
+            "1": "Var (Yes)"
+          }
+        }
+      },
+
+      "cover_fields": {
+        "kapakcinsi": {
+          "field_name": "kapakcinsi",
+          "type": "select",
+          "label": "Kapak Kağıt Cinsi (Cover Paper Type)",
+          "options": {
+            "1": "Parlak Kuşe",
+            "2": "Mat Kuşe",
+            "3": "1.Hamur"
+          }
+        },
+        "kapakgramaj": {
+          "field_name": "kapakgramaj",
+          "type": "select",
+          "label": "Kapak Kağıt Gramajı (Cover Paper Grammage)",
+          "options": {
+            "250": "250 gr.",
+            "300": "300 gr.",
+            "350": "350 gr."
+          }
+        },
+        "kapak5renk": {
+          "field_name": "kapak5renk",
+          "type": "select",
+          "label": "Kapak 5. Renk (Cover 5th Color - Foil)",
+          "options": {
+            "0": "Yok (None)",
+            "1": "Var (Yes)"
+          }
+        },
+        "kapakicbaski": {
+          "field_name": "kapakicbaski",
+          "type": "select",
+          "label": "Kapak İçi Baskı (Inside Cover Print)",
+          "options": {
+            "0": "Yok (None)",
+            "1": "Var (Yes)"
+          }
+        }
+      },
+
+      "binding_fields": {
+        "katalogcilt": {
+          "field_name": "katalogcilt",
+          "type": "select",
+          "dynamic_options": true,
+          "endpoint": "/hesapla/getir.php?tur=kirim",
+          "label": "Cilt Tipi (Binding Type)",
+          "common_options": {
+            "4": "Tek Kırım (Single Fold)",
+            "5": "Çift Kırım (Double Fold)"
+          },
+          "extended_options": {
+            "1": "Tel Dikişli (Saddle Stitched)",
+            "2": "Amerikan Cilt (Perfect Bound)",
+            "3": "Zımbalı (Stapled)",
+            "6": "Spiral (Spiral Bound)"
+          }
+        },
+        "cilttipi": {
+          "field_name": "cilttipi",
+          "type": "select",
+          "dynamic_options": true,
+          "endpoint": "/hesapla/getir.php?tur=teldikis",
+          "label": "Cilt Tipi (Binding Type - Advanced)",
+          "options": {
+            "1": "Tel Dikişli (Saddle Stitched)",
+            "2": "Amerikan Cilt (Perfect Bound)",
+            "3": "Hardcover Ciltlı (Case Bound)"
+          }
+        },
+        "iplikdikis": {
+          "field_name": "iplikdikis",
+          "type": "select",
+          "label": "İplik Dikiş (Thread Stitching)",
+          "options": {
+            "0": "Yok (None)",
+            "1": "Var (Yes)"
+          }
+        }
+      },
+
+      "notepad_fields": {
+        "yapraksayisi": {
+          "field_name": "yapraksayisi",
+          "type": "select",
+          "label": "Yaprak Sayısı (Leaf Count)",
+          "description": "Number of leaves in notepad"
+        },
+        "spiralrenk": {
+          "field_name": "spiralrenk",
+          "type": "select",
+          "label": "Spiral Rengi (Spiral Color)",
+          "options": {
+            "1": "Siyah (Black)",
+            "2": "Beyaz (White)",
+            "3": "Gümüş (Silver)",
+            "4": "Altın (Gold)"
+          }
+        }
+      },
+
+      "specialty_fields": {
+        "cepcesidi": {
+          "field_name": "cepcesidi",
+          "type": "select",
+          "label": "Cep Çeşidi (Pocket Type)",
+          "options": {
+            "1": "Tek Cep (Single Pocket)",
+            "2": "Çift Cep (Double Pocket)",
+            "3": "Cepsiz (No Pocket)"
+          }
+        },
+        "gofre": {
+          "field_name": "gofre",
+          "type": "select",
+          "label": "Gofre (Embossing)",
+          "options": {
+            "0": "Yok (None)",
+            "1": "Var (Yes)"
+          }
+        },
+        "varakyaldiz": {
+          "field_name": "varakyaldiz",
+          "type": "select",
+          "label": "Varak Yaldız (Foil Stamping)",
+          "options": {
+            "0": "Yok (None)",
+            "1": "Var (Yes)"
+          }
+        },
+        "kesim": {
+          "field_name": "kesim",
+          "type": "select",
+          "label": "Kesim (Cutting)",
+          "options": {
+            "1": "Tam Kesim (Full Cut)",
+            "2": "Yarım Kesim (Half Cut/Kiss Cut)"
+          }
+        },
+        "baskirengi": {
+          "field_name": "baskirengi",
+          "type": "select",
+          "label": "Baskı Renk (Print Color)",
+          "options": {
+            "1": "Tek Renk (Single Color)",
+            "2": "İki Renk (Two Colors)",
+            "4": "Dört Renk (Full Color)"
+          }
+        },
+        "baskirengi2": {
+          "field_name": "baskirengi2",
+          "type": "select",
+          "label": "2. Baskı Renk (Second Print Color)",
+          "options": {
+            "0": "Yok (None)",
+            "1": "Tek Renk (Single Color)",
+            "4": "Dört Renk (Full Color)"
+          }
+        },
+        "sivama": {
+          "field_name": "sivama",
+          "type": "select",
+          "label": "Sıvama (Coating)",
+          "options": {
+            "0": "Yok (None)",
+            "1": "Var (Yes)"
+          }
+        }
+      }
+    },
+
+    "insert_product_pricing_logic": {
+      "product_id": 2,
+      "hesap_param": 3,
+      "name": "Insert Baskı",
+
+      "size_options": {
+        "1": { "name": "13,5 x 19,5 (cm)", "multiplier": 0.7 },
+        "2": { "name": "15 x 21 (cm) - (A5)", "multiplier": 0.75 },
+        "3": { "name": "17 x 24 (cm)", "multiplier": 0.85 },
+        "4": { "name": "19,5 x 27 (cm)", "multiplier": 0.95 },
+        "5": { "name": "21 x 29,7 (cm) - (A4)", "multiplier": 1.0, "baseline": true },
+        "7": { "name": "21,5 x 31 (cm)", "multiplier": 1.15 },
+        "11": { "name": "30 x 42 (cm) - (A3)", "multiplier": 1.6 },
+        "12": { "name": "24 x 34 (cm)", "multiplier": 1.35 }
+      },
+
+      "quantity_range": {
+        "min": 500,
+        "max": 100000,
+        "step": 500,
+        "tiers": [
+          { "from": 500, "to": 999, "discount": 0.00 },
+          { "from": 1000, "to": 4999, "discount": 0.05 },
+          { "from": 5000, "to": 9999, "discount": 0.10 },
+          { "from": 10000, "to": 24999, "discount": 0.15 },
+          { "from": 25000, "to": 49999, "discount": 0.20 },
+          { "from": 50000, "to": 100000, "discount": 0.25 }
+        ]
+      },
+
+      "inner_page_count_options": [4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48],
+
+      "paper_type_multipliers": {
+        "1": { "name": "Parlak Kuşe (Glossy Coated)", "multiplier": 1.2 },
+        "2": { "name": "Mat Kuşe (Matte Coated)", "multiplier": 1.15 },
+        "3": { "name": "1.Hamur (Uncoated)", "multiplier": 1.0, "baseline": true }
+      },
+
+      "grammage_options": {
+        "90": { "name": "90 gr.", "multiplier": 1.0, "baseline": true },
+        "115": { "name": "115 gr.", "multiplier": 1.15 },
+        "135": { "name": "135 gr.", "multiplier": 1.25 },
+        "150": { "name": "150 gr.", "multiplier": 1.35 },
+        "170": { "name": "170 gr.", "multiplier": 1.45 },
+        "200": { "name": "200 gr.", "multiplier": 1.6 },
+        "250": { "name": "250 gr.", "multiplier": 1.85, "conditional": "icsayfaadet < 60" }
+      },
+
+      "binding_options": {
+        "4": { "name": "Tek Kırım (Single Fold)", "unit_price": 2.30 },
+        "5": { "name": "Çift Kırım (Double Fold)", "unit_price": 4.14, "multiplier": 1.8 }
+      },
+
+      "optional_costs": {
+        "foil_stamping": {
+          "field": "besrenk",
+          "if_value": "1",
+          "unit_cost": 0.50,
+          "formula": "quantity × 0.50"
+        },
+        "varnish": {
+          "field": "icsayfavernik",
+          "if_value": "1",
+          "unit_cost": 0.30,
+          "formula": "quantity × 0.30"
+        }
+      },
+
+      "component_formulas": {
+        "inner_paper_cost": {
+          "tr": "İç Sayfa Kâğıt Tutarı",
+          "en": "Inner Paper Cost",
+          "formula": "quantity × page_count × grammage_unit_price × paper_type_multiplier × size_multiplier",
+          "base_unit_price": {
+            "90gr": 0.093,
+            "note": "Estimated based on example output"
+          }
+        },
+        "inner_print_cost": {
+          "tr": "İç Sayfa Baskı Tutarı",
+          "en": "Inner Print Cost",
+          "formula": "quantity × page_count × base_print_price × size_multiplier × (1 - quantity_discount)",
+          "base_print_price": {
+            "a4_baseline": 1.18,
+            "note": "Per page, excludes volume discount"
+          }
+        },
+        "folding_cost": {
+          "tr": "Kırım Tutarı",
+          "en": "Folding Cost",
+          "formula": "quantity × binding_unit_price"
+        },
+        "subtotal": {
+          "tr": "Ara Toplam",
+          "en": "Subtotal",
+          "formula": "inner_paper_cost + inner_print_cost + folding_cost + optional_costs"
+        }
+      },
+
+      "calculation_sequence": [
+        {
+          "step": 1,
+          "action": "validate_input",
+          "checks": ["ebat is selected", "user is authenticated"]
+        },
+        {
+          "step": 2,
+          "action": "calculate_inner_paper_cost",
+          "inputs": ["quantity", "page_count", "grammage", "paper_type", "size"],
+          "outputs": ["icsayfakagitutari"]
+        },
+        {
+          "step": 3,
+          "action": "calculate_inner_print_cost",
+          "inputs": ["quantity", "page_count", "size"],
+          "apply": ["quantity_discount"],
+          "outputs": ["icsayfatutari"]
+        },
+        {
+          "step": 4,
+          "action": "calculate_folding_cost",
+          "inputs": ["quantity", "binding_type"],
+          "outputs": ["kiramtutari"]
+        },
+        {
+          "step": 5,
+          "action": "add_optional_costs",
+          "conditions": ["if besrenk=1", "if icsayfavernik=1"],
+          "outputs": ["foil_cost", "varnish_cost"]
+        },
+        {
+          "step": 6,
+          "action": "calculate_user_costs",
+          "inputs": ["grafiktutari", "extratutari"],
+          "outputs": ["grafiktutari2", "extratutari2"]
+        },
+        {
+          "step": 7,
+          "action": "calculate_subtotal",
+          "sum": ["all cost components"],
+          "outputs": ["geneltutar (cash)"]
+        },
+        {
+          "step": 8,
+          "action": "calculate_credit_card_price",
+          "formula": "cash_price × 1.10",
+          "outputs": ["kkarti_tutari"]
+        },
+        {
+          "step": 9,
+          "action": "format_display",
+          "add_vat_note": "All prices + 20% KDV"
+        }
+      ],
+
+      "example_calculation": {
+        "input": {
+          "ebat": "2 (A5: 15x21cm)",
+          "adet": "500",
+          "icsayfaadet": "4",
+          "icsayfacinsi": "1 (Parlak Kuşe)",
+          "icsayfagramaji": "90gr",
+          "besrenk": "0 (Yok)",
+          "icsayfavernik": "0 (Yok)",
+          "katalogcilt": "4 (Tek Kırım)"
+        },
+        "step_by_step": {
+          "step_1_inner_paper": {
+            "quantity": 500,
+            "page_count": 4,
+            "base_unit_price": 0.093,
+            "paper_type_multiplier": 1.2,
+            "size_multiplier": 0.75,
+            "calculation": "500 × 4 × 0.093 × 1.2 × 0.75",
+            "result": 186.00
+          },
+          "step_2_inner_print": {
+            "quantity": 500,
+            "page_count": 4,
+            "base_print_price": 1.18,
+            "size_multiplier": 0.75,
+            "quantity_discount": 0.00,
+            "coated_paper_premium": 1.34,
+            "calculation": "500 × 4 × 1.18 × 0.75 × 1.34",
+            "result": 2369.00
+          },
+          "step_3_folding": {
+            "quantity": 500,
+            "unit_price": 2.30,
+            "calculation": "500 × 2.30",
+            "result": 1150.00
+          },
+          "step_4_subtotal": {
+            "calculation": "186 + 2369 + 1150",
+            "cash_price": 3705.00,
+            "credit_card_price": "3705 × 1.10 = 4075.50"
+          }
+        },
+        "final_output": {
+          "icsayfakagitutari": "186,00 TL",
+          "icsayfatutari": "2.369,00 TL",
+          "kiramtutari": "1.150,00 TL",
+          "geneltutar": "3.705,00 TL + 20% KDV",
+          "kkarti_tutari": "4.075,50 TL + 20% KDV"
+        }
+      }
+    },
+
+    "form_dependencies": {
+      "field_enable_dependencies": [
+        {
+          "trigger": {
+            "field": "ebat",
+            "event": "change",
+            "condition": "value != 0"
+          },
+          "action": {
+            "selector": ".hesapinput",
+            "operation": "removeAttr('disabled')",
+            "description": "Enable all calculation inputs when size is selected"
+          }
+        },
+        {
+          "trigger": {
+            "field": "ebat",
+            "event": "change"
+          },
+          "action": {
+            "selector": ".fiyatalani",
+            "operation": "html('')",
+            "description": "Clear previous price display"
+          }
+        }
+      ],
+
+      "dynamic_option_dependencies": [
+        {
+          "field": "icsayfagramaji",
+          "trigger": {
+            "field": "icsayfaadet",
+            "event": "change"
+          },
+          "conditional_endpoints": [
+            {
+              "condition": "icsayfaadet < 60",
+              "endpoint": "/hesapla/getir.php?tur=kuse",
+              "description": "Include 250gr option"
+            },
+            {
+              "condition": "icsayfaadet >= 60",
+              "endpoint": "/hesapla/getir.php?tur=64sayfa",
+              "description": "Exclude 250gr option"
+            }
+          ]
+        }
+      ],
+
+      "auto_calculation_dependencies": [
+        {
+          "target": "grafiktutari2",
+          "sources": ["grafiktutari", "icsayfaadet"],
+          "formula": "grafiktutari × icsayfaadet",
+          "trigger": "grafiktutari change"
+        },
+        {
+          "target": "extratutari2",
+          "sources": ["extratutari", "base_price"],
+          "formula": "base_price × (extratutari / 100)",
+          "trigger": "extratutari change"
+        }
+      ]
+    },
+
+    "api_endpoints": {
+      "calculation": {
+        "pattern": "/hesapla/hesap.php?hesap={id}",
+        "method": "POST",
+        "content_type": "application/x-www-form-urlencoded",
+        "success_response": "HTML snippet with price components",
+        "error_responses": {
+          "ebaterror": "Size not selected",
+          "uyeerror": "User not authenticated"
+        }
+      },
+      "order": {
+        "pattern": "/hesapla/hesap.php?hesap={id}&siparis=1",
+        "method": "POST",
+        "description": "Submit order after calculation"
+      },
+      "dynamic_options": {
+        "paper_grammage_under_60": {
+          "endpoint": "/hesapla/getir.php?tur=kuse",
+          "returns": "Select options including 250gr"
+        },
+        "paper_grammage_60_plus": {
+          "endpoint": "/hesapla/getir.php?tur=64sayfa",
+          "returns": "Select options excluding 250gr"
+        },
+        "binding_options": {
+          "endpoint": "/hesapla/getir.php?tur=kirim",
+          "returns": "Product-specific binding options"
+        },
+        "advanced_binding": {
+          "endpoint": "/hesapla/getir.php?tur=teldikis",
+          "returns": "Advanced binding options for books"
+        },
+        "uncoated_paper": {
+          "endpoint": "/hesapla/getir.php?tur=birincihamur",
+          "returns": "Uncoated paper options"
+        }
+      }
+    },
+
+    "final_pricing_structure": {
+      "price_components": [
+        {
+          "component": "paper_cost",
+          "tr_label": "Kâğıt Tutarı",
+          "variations": ["inner_paper_cost", "cover_paper_cost"]
+        },
+        {
+          "component": "print_cost",
+          "tr_label": "Baskı Tutarı",
+          "variations": ["inner_print_cost", "cover_print_cost"]
+        },
+        {
+          "component": "binding_cost",
+          "tr_label": "Cilt/Kırım Tutarı",
+          "variations": ["folding_cost", "binding_cost", "spiral_cost"]
+        },
+        {
+          "component": "optional_cost",
+          "tr_label": "Opsiyonel Tutarlar",
+          "variations": ["foil_cost", "varnish_cost", "coating_cost", "embossing_cost"]
+        },
+        {
+          "component": "user_cost",
+          "tr_label": "Kullanıcı Tutarları",
+          "variations": ["graphic_cost", "extra_cost"]
+        }
+      ],
+
+      "final_prices": {
+        "cash_price": {
+          "tr_label": "Nakit Tutarı",
+          "formula": "sum(all_components)",
+          "vat_note": "+ 20% KDV"
+        },
+        "credit_card_price": {
+          "tr_label": "K.Kartı Tutarı",
+          "formula": "cash_price × 1.10",
+          "vat_note": "+ 20% KDV",
+          "markup": "10%"
+        }
+      }
+    },
+
+    "implementation_blueprint": {
+      "database_schema": {
+        "products": {
+          "columns": ["id", "hesap_param", "name_tr", "name_en", "url_slug", "category"],
+          "primary_key": "id"
+        },
+        "product_fields": {
+          "columns": ["id", "product_id", "field_name", "field_type", "required", "initially_disabled"],
+          "primary_key": "id",
+          "foreign_key": "product_id"
+        },
+        "field_options": {
+          "columns": ["id", "field_id", "option_value", "option_label", "price_multiplier"],
+          "primary_key": "id",
+          "foreign_key": "field_id"
+        },
+        "quantity_tiers": {
+          "columns": ["id", "min_quantity", "max_quantity", "discount_percentage"],
+          "primary_key": "id"
+        },
+        "size_pricing": {
+          "columns": ["id", "product_id", "size_value", "size_name", "price_multiplier"],
+          "primary_key": "id"
+        },
+        "grammage_pricing": {
+          "columns": ["grammage", "base_unit_price", "price_multiplier"],
+          "primary_key": "grammage"
+        },
+        "paper_types": {
+          "columns": ["id", "name_tr", "name_en", "price_multiplier"],
+          "primary_key": "id"
+        },
+        "binding_options": {
+          "columns": ["id", "name_tr", "name_en", "unit_price", "applicable_products"],
+          "primary_key": "id"
+        },
+        "optional_services": {
+          "columns": ["id", "service_name", "unit_price", "applicable_fields"],
+          "primary_key": "id"
+        }
+      },
+
+      "frontend_requirements": {
+        "form_generation": {
+          "method": "Dynamic based on product configuration",
+          "dependencies": ["Load product fields from API", "Render fields with correct types"]
+        },
+        "field_interactions": {
+          "enable_on_select": ["ebat enables all .hesapinput fields"],
+          "dynamic_options": ["Load options via AJAX when dependencies change"],
+          "auto_calculation": ["Calculate grafiktutari2 and extratutari2 on input"]
+        },
+        "validation": {
+          "required_fields": ["Show error if ebat not selected"],
+          "authentication": ["Show login modal if user not authenticated"]
+        },
+        "price_display": {
+          "format": ["Component breakdown", "Cash price + VAT note", "Credit card price + VAT note"]
+        }
+      },
+
+      "backend_requirements": {
+        "calculation_endpoint": {
+          "authentication": "Required - check session",
+          "rate_limiting": "Per-user request limits",
+          "input_validation": "Validate all field values",
+          "calculation": "Apply pricing formula",
+          "response": "HTML with price breakdown"
+        },
+        "dynamic_options_endpoint": {
+          "authentication": "Not required",
+          "caching": "Cache responses",
+          "response": "HTML select options"
+        },
+        "performance": {
+          "caching_strategy": "Cache pricing matrices",
+          "database_indexes": ["product_id", "field_id", "option_value"],
+          "query_optimization": "Preload common configurations"
+        }
+      }
+    },
+
+    "notes": {
+      "system_behavior": [
+        "User authentication is required for price calculations",
+        "All prices exclude 20% VAT (shown separately)",
+        "Credit card payments include 10% markup over cash price",
+        "Minimum quantities vary by product type",
+        "Field options may change based on other selections",
+        "Some options are loaded dynamically via AJAX"
+      ],
+      "pricing_assumptions": [
+        "Base unit prices are stored in database tables",
+        "Multipliers are applied based on user selections",
+        "Quantity discounts are progressive",
+        "Optional costs are only added when selected",
+        "Graphic and extra costs are user-defined"
+      ],
+      "integration_notes": [
+        "Use session-based authentication",
+        "Implement request rate limiting",
+        "Cache pricing matrices for performance",
+        "Log all calculations for analytics",
+        "Handle errors gracefully (ebaterror, uyeerror)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,490 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "hesap_param": "1",
+      "name_tr": "Katalog",
+      "url": "katalog-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "kapak",
+          "kapakkagitcinsi",
+          "kapakkagitgramaj",
+          "kapakicbaski",
+          "kapak5renk",
+          "kapakselefon",
+          "kapaklak",
+          "icsayfaadet",
+          "icsayfacinsi",
+          "icsayfagramaji",
+          "besrenk",
+          "icsayfavernik",
+          "icsayfaselefon",
+          "katalogcilt",
+          "iplikdikis"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "kapakgramaj",
+          ".kapakkagit",
+          ".hesaplamaicsayfaadet",
+          "hesaplamaebat",
+          ".icsayfagramaji",
+          "kapak",
+          "input",
+          "select",
+          "icsayfacinsi"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 2,
+      "hesap_param": "3",
+      "name_tr": "Insert",
+      "url": "insert-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "icsayfaadet",
+          "icsayfacinsi",
+          "icsayfagramaji",
+          "besrenk",
+          "icsayfavernik",
+          "katalogcilt"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          ".hesaplamaicsayfaadet",
+          "hesaplamaebat",
+          "input",
+          "select",
+          "icsayfacinsi"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 3,
+      "hesap_param": "4",
+      "name_tr": "Afiş",
+      "url": "afis-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "baskitipi",
+          "kagitcinsi",
+          "kagitgramaj",
+          "selefon",
+          "uygulama",
+          "cilttipi"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "sayfacinsi",
+          "hesaplamaebat",
+          ".sayfagramaji",
+          ".baskitipi",
+          "selefon",
+          "input",
+          "select"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 4,
+      "hesap_param": "5",
+      "name_tr": "Broşür",
+      "url": "brosur-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "baskitipi",
+          "kagitcinsi",
+          "kagitgramaj",
+          "selefon",
+          "uygulama",
+          "cilttipi"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "sayfacinsi",
+          "hesaplamaebat",
+          ".sayfagramaji",
+          ".baskitipi",
+          "selefon",
+          "input",
+          "select"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 5,
+      "hesap_param": "8",
+      "name_tr": "Cepli Teklif Dosya",
+      "url": "cepli-teklif-dosya-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "telcesidi",
+          "cepcesidi",
+          "baskitipi",
+          "adet",
+          "kagitcinsi",
+          "kagitgramaj",
+          "disbesrenkbaski",
+          "selefon",
+          "uygulama",
+          "varakyaldiz",
+          "gofre",
+          "ozelkesim",
+          "cdtutacagi"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "extratutari2",
+          "input",
+          "gramaj",
+          "extratutari",
+          "lak",
+          ".inputsec",
+          "besincirenk",
+          "selefon",
+          "hesaplamaebat",
+          ".kagit",
+          "hesaplamaadet",
+          "select",
+          "baskituru",
+          "grafiktutari"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 6,
+      "hesap_param": "9",
+      "name_tr": "Bloknot",
+      "url": "bloknot-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "yapraksayisi",
+          "kagitcinsi",
+          "kagitgramaj",
+          "baskirengi",
+          "baskitipi",
+          "cilttipi"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "sayfacinsi",
+          "hesaplamaebat",
+          "input",
+          "select"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 7,
+      "hesap_param": "10",
+      "name_tr": "Kapaklı Bloknot",
+      "url": "kapakli-bloknot-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "kapak",
+          "kapakkagit",
+          "kapakgramaj",
+          "kapak5renk",
+          "kapakicbaski",
+          "kapakselefon",
+          "kapaklak",
+          "yapraksayisi",
+          "kagitcinsi",
+          "kagitgramaj",
+          "baskirengi",
+          "baskitipi",
+          "cilttipi"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "sayfacinsi",
+          "kapakselefon",
+          "hesaplamaebat",
+          "kapak",
+          "input",
+          "select"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 8,
+      "hesap_param": "14",
+      "name_tr": "Kitap",
+      "url": "kitap-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "kapak",
+          "kapakkagitcinsi",
+          "kapakkagitgramaj",
+          "kapak5renk",
+          "kapakselefon",
+          "kapaklak",
+          "icsayfaadet",
+          "icsayfacinsi",
+          "icsayfagramaji",
+          "baskirengi",
+          "icsayfavernik",
+          "icsayfaselefon",
+          "katalogcilt",
+          "iplikdikis"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "kapakgramaj",
+          ".kapakkagit",
+          ".hesaplamaicsayfaadet",
+          "hesaplamaebat",
+          ".icsayfagramaji",
+          "kapak",
+          "input",
+          "select",
+          "icsayfacinsi"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 9,
+      "hesap_param": "17",
+      "name_tr": "Etiket",
+      "url": "etiket-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "baskirengi",
+          "selefon",
+          "uygulama",
+          "kesim",
+          "yarimkesim"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "hesaplamaebat",
+          "selefon",
+          ".sayfagramaji",
+          ".baskitipi",
+          ".kagit",
+          ".hesaplamaebat",
+          "input",
+          ".turu",
+          "select"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 10,
+      "hesap_param": "19",
+      "name_tr": "Antetli",
+      "url": "antetli-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "kagitcinsi",
+          "kagitgramaj"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "input",
+          "select",
+          "hesaplamaebat"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 11,
+      "hesap_param": "20",
+      "name_tr": "Karton Çanta",
+      "url": "karton-canta-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "baskirengi",
+          "kagitcinsi",
+          "kagitgramaj",
+          "selefon",
+          "uygulama"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "sayfacinsi",
+          ".hesaplamatipi",
+          "hesaplamaebat",
+          "selefon",
+          "input",
+          "select"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 12,
+      "hesap_param": "21",
+      "name_tr": "Kapı Kolu Askısı",
+      "url": "kapi-kolu-askisi-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "baskitipi",
+          "kagitcinsi",
+          "kagitgramaj",
+          "selefon",
+          "uygulama"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "sayfacinsi",
+          "hesaplamaebat",
+          ".sayfagramaji",
+          ".baskitipi",
+          "selefon",
+          "input",
+          "select"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 13,
+      "hesap_param": "25",
+      "name_tr": "Magnet",
+      "url": "magnet-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "kagitcinsi",
+          "kagitgramaj",
+          "baskirengi",
+          "selefon",
+          "sivama"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "hesaplamaebat",
+          ".hesaplamaebat",
+          "selefon",
+          "input",
+          "select"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 14,
+      "hesap_param": "26",
+      "name_tr": "Küp Bloknot",
+      "url": "kup-bloknot-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "kapak",
+          "kapakkagitcinsi",
+          "kapakkagitgramaj",
+          "kapak5renk",
+          "kapakselefon",
+          "kapaklak",
+          "yapraksayisi",
+          "kagitcinsi",
+          "kagitgramaj",
+          "baskirengi",
+          "baskitipi",
+          "katalogcilt"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "sayfacinsi",
+          ".kapakkagit",
+          "hesaplamaebat",
+          "kapak",
+          "input",
+          "select"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 15,
+      "hesap_param": "27",
+      "name_tr": "Spiralli Defter",
+      "url": "spiralli-defter-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "kapak",
+          "kapakkagitcinsi",
+          "kapakkagitgramaj",
+          "kapak5renk",
+          "kapakselefon",
+          "kapaklak",
+          "yapraksayisi",
+          "kagitcinsi",
+          "kagitgramaj",
+          "baskitipi",
+          "baskirengi",
+          "katalogcilt",
+          "spiralrenk"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "sayfacinsi",
+          "hesaplamaebat",
+          "kapak",
+          "input",
+          "select"
+        ],
+        "auto_calculations": []
+      }
+    },
+    {
+      "id": 16,
+      "hesap_param": "29",
+      "name_tr": "Masa Sümeni",
+      "url": "masa-sumeni-baski-fiyatlari",
+      "dependencies": {
+        "initially_disabled": [
+          "adet",
+          "turu",
+          "kapak",
+          "kapakkagitcinsi",
+          "kapakkagitgramaj",
+          "kapakalt",
+          "kapakselefon",
+          "kapaklak",
+          "yapraksayisi",
+          "kagitcinsi",
+          "kagitgramaj",
+          "baskirengi",
+          "baskitipi",
+          "cilttipi"
+        ],
+        "trigger_fields": [
+          "uruncesidi",
+          "sayfacinsi",
+          "hesaplamaebat",
+          "kapak",
+          "input",
+          "turu",
+          "select"
+        ],
+        "auto_calculations": []
+      }
+    }
+  ]
+}

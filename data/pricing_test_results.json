@@ -1,0 +1,153 @@
+{
+  "base_test_params": {
+    "ebat": "2",
+    "adet": "500",
+    "icsayfaadet": "4",
+    "icsayfacinsi": "1",
+    "icsayfagramaji": "90",
+    "besrenk": "0",
+    "icsayfavernik": "0",
+    "katalogcilt": "4",
+    "grafiktutari2": "",
+    "grafiktutari": "",
+    "extratutari2": "",
+    "extratutari": ""
+  },
+  "results": [
+    {
+      "genel_tutar": 3557.0,
+      "name": "Quantity: 100"
+    },
+    {
+      "genel_tutar": 3705.0,
+      "name": "Quantity: 500"
+    },
+    {
+      "genel_tutar": 4397.0,
+      "name": "Quantity: 1000"
+    },
+    {
+      "genel_tutar": 6701.0,
+      "name": "Quantity: 2000"
+    },
+    {
+      "genel_tutar": 13245.0,
+      "name": "Quantity: 5000"
+    },
+    {
+      "genel_tutar": 24016.0,
+      "name": "Quantity: 10000"
+    },
+    {
+      "genel_tutar": 3705.0,
+      "name": "Paper: Glossy"
+    },
+    {
+      "genel_tutar": 3705.0,
+      "name": "Paper: Matte"
+    },
+    {
+      "genel_tutar": 3734.0,
+      "name": "Paper: Uncoated"
+    },
+    {
+      "genel_tutar": 3705.0,
+      "name": "Grammage: 90gr"
+    },
+    {
+      "genel_tutar": 3757.0,
+      "name": "Grammage: 115gr"
+    },
+    {
+      "genel_tutar": 3798.0,
+      "name": "Grammage: 135gr"
+    },
+    {
+      "genel_tutar": 3829.0,
+      "name": "Grammage: 150gr"
+    },
+    {
+      "genel_tutar": 3871.0,
+      "name": "Grammage: 170gr"
+    },
+    {
+      "genel_tutar": 3933.0,
+      "name": "Grammage: 200gr"
+    },
+    {
+      "genel_tutar": 4047.0,
+      "name": "Grammage: 250gr"
+    },
+    {
+      "genel_tutar": 3705.0,
+      "name": "Pages: 4"
+    },
+    {
+      "genel_tutar": 3891.0,
+      "name": "Pages: 8"
+    },
+    {
+      "genel_tutar": 5262.0,
+      "name": "Pages: 12"
+    },
+    {
+      "genel_tutar": 6632.0,
+      "name": "Pages: 16"
+    },
+    {
+      "genel_tutar": 9373.0,
+      "name": "Pages: 24"
+    },
+    {
+      "genel_tutar": 12114.0,
+      "name": "Pages: 32"
+    },
+    {
+      "genel_tutar": 17596.0,
+      "name": "Pages: 48"
+    },
+    {
+      "genel_tutar": 3705.0,
+      "name": "Size: A5 (15x21)"
+    },
+    {
+      "genel_tutar": 3891.0,
+      "name": "Size: A4 (21x29.7)"
+    },
+    {
+      "genel_tutar": 6632.0,
+      "name": "Size: A3 (30x42)"
+    },
+    {
+      "genel_tutar": 3670.0,
+      "name": "Size: 13.5x19.5"
+    },
+    {
+      "genel_tutar": 3705.0,
+      "name": "Binding: Tek Kırım (Single)"
+    },
+    {
+      "genel_tutar": 3705.0,
+      "name": "Binding: Çift Kırım (Double)"
+    },
+    {
+      "genel_tutar": 3705.0,
+      "name": "Foil: No"
+    },
+    {
+      "genel_tutar": 4395.0,
+      "name": "Foil: Yes"
+    },
+    {
+      "genel_tutar": 3705.0,
+      "name": "Varnish: No"
+    },
+    {
+      "genel_tutar": 3835.0,
+      "name": "Varnish: Yes"
+    }
+  ],
+  "summary": {
+    "total_tests": 33
+  }
+}

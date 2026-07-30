@@ -1,0 +1,2703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen Advertising | The Central Hub for Print, Promo & Packaging</title>
+    <meta name="description" content="Pen Advertising unifies premium B2B printing, promotional products, and packaging solutions under one centralized brand.">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* ========================================
+           CSS CUSTOM PROPERTIES & THEME
+           ======================================== */
+        :root {
+            /* Colors */
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --primary-light: #818cf8;
+            --secondary: #0f172a;
+            --accent: #8b5cf6;
+            --accent-gradient: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+
+            /* Offer banner colors */
+            --offer-bg: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            --offer-accent: #fbbf24;
+
+            /* Neutrals */
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8fafc;
+            --bg-tertiary: #f1f5f9;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #94a3b8;
+            --border: #e2e8f0;
+            --border-light: #f1f5f9;
+
+            /* Product card colors */
+            --product-badge: #ef4444;
+            --product-price: #059669;
+
+            /* Dark mode overrides */
+            --dark-bg-primary: #0f172a;
+            --dark-bg-secondary: #1e293b;
+            --dark-text-primary: #f8fafc;
+
+            /* Spacing & Layout */
+            --container-max: 1280px;
+            --section-padding: 6rem;
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-xl: 24px;
+            --radius-full: 9999px;
+
+            /* Shadows */
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+
+            /* Transitions */
+            --transition-fast: 150ms ease;
+            --transition-base: 250ms ease;
+            --transition-slow: 350ms ease;
+        }
+
+        /* ========================================
+           RESET & BASE STYLES
+           ======================================== */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            background: none;
+        }
+
+        /* ========================================
+           UTILITIES & COMPONENTS
+           ======================================== */
+        .container {
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section {
+            padding: var(--section-padding) 0;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.875rem 1.75rem;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            border-radius: var(--radius-full);
+            transition: all var(--transition-base);
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        .btn-primary {
+            background: var(--accent-gradient);
+            color: white;
+            box-shadow: 0 4px 14px rgba(99, 102, 241, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.5);
+        }
+
+        .btn-secondary {
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            background: var(--bg-tertiary);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-white {
+            background: white;
+            color: var(--primary);
+        }
+
+        .btn-white:hover {
+            background: var(--bg-secondary);
+        }
+
+        .btn-lg {
+            padding: 1.125rem 2.5rem;
+            font-size: 1rem;
+        }
+
+        .btn-sm {
+            padding: 0.5rem 1rem;
+            font-size: 0.875rem;
+        }
+
+        /* Section Headers */
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4rem;
+        }
+
+        .section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+            color: var(--primary);
+            font-size: 0.8125rem;
+            font-weight: 600;
+            border-radius: var(--radius-full);
+            margin-bottom: 1.25rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .section-description {
+            font-size: 1.125rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ========================================
+           OFFER BANNER
+           ======================================== */
+        .offer-banner {
+            background: var(--offer-bg);
+            color: white;
+            padding: 1rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .offer-banner-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+        .offer-content {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex: 1;
+        }
+
+        .offer-badge {
+            background: var(--offer-accent);
+            color: #1e3a8a;
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--radius-full);
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .offer-text {
+            font-size: 0.9375rem;
+            font-weight: 500;
+        }
+
+        .offer-highlight {
+            font-weight: 700;
+            color: var(--offer-accent);
+        }
+
+        .offer-cta {
+            background: white;
+            color: #1e3a8a;
+            padding: 0.5rem 1.25rem;
+            border-radius: var(--radius-full);
+            font-size: 0.875rem;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: all var(--transition-base);
+        }
+
+        .offer-cta:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+        }
+
+        .offer-close {
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            transition: all var(--transition-fast);
+        }
+
+        .offer-close:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* ========================================
+           HEADER & NAVIGATION
+           ======================================== */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-light);
+            transition: all var(--transition-base);
+        }
+
+        .header.scrolled {
+            box-shadow: var(--shadow-md);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            letter-spacing: -0.02em;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--accent-gradient);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .nav-desktop {
+            display: flex;
+            align-items: center;
+            gap: 2.5rem;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            color: var(--text-secondary);
+            font-size: 0.9375rem;
+            transition: color var(--transition-fast);
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        .mobile-toggle {
+            display: none;
+            padding: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .nav-mobile {
+            display: none;
+            position: fixed;
+            top: 80px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--bg-primary);
+            padding: 2rem;
+            flex-direction: column;
+            gap: 1.5rem;
+            z-index: 999;
+        }
+
+        .nav-mobile.active {
+            display: flex;
+        }
+
+        .nav-mobile-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1rem;
+            font-size: 1.125rem;
+            font-weight: 600;
+            border-radius: var(--radius-md);
+            transition: background var(--transition-fast);
+        }
+
+        .nav-mobile-link:hover {
+            background: var(--bg-secondary);
+        }
+
+        /* ========================================
+           HERO SECTION (Split Layout)
+           ======================================== */
+        .hero {
+            padding: 80px 0;
+            background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(circle at 20% 20%, rgba(99, 102, 241, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(139, 92, 246, 0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-inner {
+            position: relative;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            border-radius: var(--radius-full);
+            font-size: 0.8125rem;
+            font-weight: 500;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-badge-dot {
+            width: 8px;
+            height: 8px;
+            background: #22c55e;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        .hero-title {
+            font-size: clamp(1.75rem, 5vw, 3.5rem);
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-title-text {
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-description {
+            font-size: 1.125rem;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image-wrapper {
+            background: var(--accent-gradient);
+            border-radius: var(--radius-xl);
+            padding: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-image-wrapper::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .hero-image-content {
+            position: relative;
+            z-index: 1;
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .hero-image-card {
+            background: var(--bg-secondary);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .hero-image-card-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 1rem;
+            background: var(--accent-gradient);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .hero-image-card:nth-child(2) .hero-image-card-icon {
+            background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+        }
+
+        .hero-image-card:nth-child(3) .hero-image-card-icon {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+
+        .hero-image-card:nth-child(4) .hero-image-card-icon {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        }
+
+        .hero-image-card-title {
+            font-weight: 600;
+            font-size: 0.875rem;
+            color: var(--text-primary);
+        }
+
+        /* ========================================
+           SERVICES HUB GRID
+           ======================================== */
+        .services {
+            padding: var(--section-padding) 0;
+            background: var(--bg-primary);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--bg-secondary);
+            border-radius: var(--radius-xl);
+            padding: 2.5rem;
+            transition: all var(--transition-base);
+            border: 1px solid var(--border-light);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--accent-gradient);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform var(--transition-base);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+            border-color: transparent;
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            width: 64px;
+            height: 64px;
+            background: var(--accent-gradient);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+
+        .service-card:nth-child(2) .service-icon {
+            background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+        }
+
+        .service-card:nth-child(3) .service-icon {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+
+        .service-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-description {
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .service-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .service-features li {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.5rem 0;
+            color: var(--text-secondary);
+            font-size: 0.9375rem;
+        }
+
+        .service-features li i {
+            color: var(--primary);
+            flex-shrink: 0;
+        }
+
+        .service-cta {
+            width: 100%;
+            justify-content: center;
+            white-space: normal;
+            text-align: center;
+        }
+
+        /* ========================================
+           BEST SELLING PRODUCTS
+           ======================================== */
+        .bestsellers {
+            padding: var(--section-padding) 0;
+            background: var(--bg-secondary);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--bg-primary);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-base);
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: var(--product-badge);
+            color: white;
+            padding: 0.375rem 0.75rem;
+            border-radius: var(--radius-full);
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            z-index: 10;
+        }
+
+        .product-badge.new {
+            background: var(--primary);
+        }
+
+        .product-image {
+            height: 200px;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .product-actions {
+            position: absolute;
+            bottom: 1rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            display: flex;
+            gap: 0.5rem;
+            opacity: 0;
+            transition: all var(--transition-base);
+        }
+
+        .product-card:hover .product-actions {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        .product-action-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: white;
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-primary);
+            transition: all var(--transition-fast);
+        }
+
+        .product-action-btn:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: white;
+        }
+
+        .product-content {
+            padding: 1.25rem;
+        }
+
+        .product-category {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-title {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .product-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .product-rating-stars {
+            display: flex;
+            color: #fbbf24;
+        }
+
+        .product-rating-count {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+
+        .product-price-row {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .product-price {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--product-price);
+        }
+
+        .product-price-original {
+            font-size: 0.9375rem;
+            color: var(--text-muted);
+            text-decoration: line-through;
+        }
+
+        .product-discount {
+            font-size: 0.875rem;
+            color: var(--product-badge);
+            font-weight: 600;
+        }
+
+        /* ========================================
+           FEATURES SECTION
+           ======================================== */
+        .features {
+            padding: var(--section-padding) 0;
+            background: var(--bg-primary);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 2rem;
+            border-radius: var(--radius-xl);
+            transition: all var(--transition-base);
+        }
+
+        .feature-card:hover {
+            background: var(--bg-secondary);
+        }
+
+        .feature-icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 1.5rem;
+            background: var(--accent-gradient);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .feature-card:nth-child(2) .feature-icon {
+            background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+        }
+
+        .feature-card:nth-child(3) .feature-icon {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+
+        .feature-card:nth-child(4) .feature-icon {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        }
+
+        .feature-title {
+            font-size: 1.125rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-description {
+            color: var(--text-secondary);
+            font-size: 0.9375rem;
+            line-height: 1.6;
+        }
+
+        /* ========================================
+           PORTFOLIO SHOWCASE
+           ======================================== */
+        .portfolio {
+            padding: var(--section-padding) 0;
+            background: var(--bg-secondary);
+        }
+
+        .portfolio-filter {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            font-size: 0.9375rem;
+            transition: all var(--transition-base);
+            border: 1px solid var(--border);
+            background: var(--bg-primary);
+            color: var(--text-secondary);
+        }
+
+        .filter-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .filter-btn.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: white;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .portfolio-card {
+            background: var(--bg-primary);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-base);
+        }
+
+        .portfolio-card.hidden {
+            display: none;
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .portfolio-image {
+            height: 240px;
+            background: var(--accent-gradient);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .portfolio-category {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius-full);
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .portfolio-content {
+            padding: 1.5rem;
+        }
+
+        .portfolio-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .portfolio-description {
+            color: var(--text-secondary);
+            font-size: 0.9375rem;
+        }
+
+        /* ========================================
+           TRUST / ABOUT SECTION
+           ======================================== */
+        .trust {
+            padding: var(--section-padding) 0;
+            background: var(--bg-primary);
+        }
+
+        .trust-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .trust-content {
+            max-width: 520px;
+        }
+
+        .trust-title {
+            font-size: 2.25rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.3;
+        }
+
+        .trust-description {
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .trust-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .trust-features li {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1rem 0;
+        }
+
+        .trust-features li i {
+            color: #22c55e;
+            flex-shrink: 0;
+            margin-top: 0.125rem;
+        }
+
+        .trust-features li span {
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .trust-logos {
+            background: var(--bg-secondary);
+            border-radius: var(--radius-xl);
+            padding: 3rem;
+        }
+
+        .trust-logos-title {
+            text-align: center;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 2rem;
+        }
+
+        .trust-logos-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .trust-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 48px;
+            opacity: 0.5;
+            transition: opacity var(--transition-base);
+            filter: grayscale(100%);
+        }
+
+        .trust-logo svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .trust-logo:hover {
+            opacity: 1;
+            filter: grayscale(0%);
+        }
+
+        /* ========================================
+           CONTACT SECTION
+           ======================================== */
+        .contact {
+            padding: var(--section-padding) 0;
+            background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info {
+            max-width: 480px;
+        }
+
+        .contact-title {
+            font-size: 2.25rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+
+        .contact-description {
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .contact-items {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+
+        .contact-item-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--bg-secondary);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+        }
+
+        .contact-item-text {
+            flex: 1;
+        }
+
+        .contact-item-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .contact-item-value {
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem 1.5rem;
+            background: #25D366;
+            color: white;
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            transition: all var(--transition-base);
+        }
+
+        .whatsapp-btn:hover {
+            background: #1ebc57;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 14px rgba(37, 211, 102, 0.4);
+        }
+
+        .contact-form-wrapper {
+            background: var(--bg-secondary);
+            border-radius: var(--radius-xl);
+            padding: 2.5rem;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .contact-form-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-input,
+        .form-select,
+        .form-textarea {
+            width: 100%;
+            padding: 0.875rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            font-family: inherit;
+            font-size: 0.9375rem;
+            color: var(--text-primary);
+            background: var(--bg-primary);
+            transition: all var(--transition-fast);
+        }
+
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            width: 100%;
+            justify-content: center;
+        }
+
+        /* ========================================
+           FOOTER
+           ======================================== */
+        .footer {
+            background: var(--secondary);
+            color: #cbd5e1;
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand {
+            max-width: 320px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .footer-logo-icon {
+            width: 36px;
+            height: 36px;
+            background: var(--accent-gradient);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .footer-description {
+            color: #94a3b8;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .footer-social-link {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: all var(--transition-base);
+        }
+
+        .footer-social-link:hover {
+            background: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .footer-column h4 {
+            color: white;
+            font-weight: 700;
+            margin-bottom: 1.25rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: #94a3b8;
+            transition: color var(--transition-fast);
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-copyright {
+            color: #94a3b8;
+            font-size: 0.875rem;
+        }
+
+        .footer-links-small {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-links-small a {
+            color: #94a3b8;
+            font-size: 0.875rem;
+        }
+
+        .footer-links-small a:hover {
+            color: white;
+        }
+
+        /* ========================================
+           RESPONSIVE DESIGN
+           ======================================== */
+        @media (max-width: 1200px) {
+            .products-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero-inner {
+                gap: 2rem;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .hero-inner {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+                text-align: center;
+            }
+
+            .hero-content {
+                max-width: 100%;
+            }
+
+            .hero-image {
+                order: 2;
+            }
+
+            .hero-image-wrapper {
+                padding: 2rem;
+            }
+
+            .hero-image-content {
+                padding: 1.5rem;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .portfolio-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .trust-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            :root {
+                --section-padding: 4rem;
+            }
+
+            .nav-desktop {
+                display: none;
+            }
+
+            .mobile-toggle {
+                display: flex;
+            }
+
+            .offer-banner-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .offer-content {
+                flex-direction: column;
+            }
+
+            .offer-close {
+                position: absolute;
+                top: 0.5rem;
+                right: 0.5rem;
+            }
+
+            .hero {
+                padding: 60px 0 40px;
+            }
+
+            .hero-inner {
+                gap: 2rem;
+            }
+
+            .hero-image-wrapper {
+                padding: 1.5rem;
+            }
+
+            .hero-image-content {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 0.75rem;
+                padding: 1rem;
+            }
+
+            .hero-image-card {
+                padding: 1rem;
+            }
+
+            .hero-image-card-icon {
+                width: 36px;
+                height: 36px;
+                margin-bottom: 0.75rem;
+            }
+
+            .hero-image-card-icon svg {
+                width: 20px;
+                height: 20px;
+            }
+
+            .hero-image-card-title {
+                font-size: 0.75rem;
+            }
+
+            .services-grid,
+            .products-grid,
+            .features-grid,
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .trust-logos {
+                padding: 1.5rem;
+            }
+
+            .trust-logos-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+
+            .contact-form-wrapper {
+                padding: 1.75rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 1rem;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 1rem;
+            }
+
+            .logo {
+                font-size: 1.25rem;
+            }
+
+            .logo-icon {
+                width: 32px;
+                height: 32px;
+            }
+
+            .logo-icon svg {
+                width: 16px;
+                height: 16px;
+            }
+
+            .btn {
+                padding: 0.75rem 1.25rem;
+                font-size: 0.875rem;
+            }
+
+            .hero {
+                padding: 40px 0 30px;
+            }
+
+            .hero-title {
+                font-size: 1.75rem;
+            }
+
+            .hero-description {
+                font-size: 1rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-image-content {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 0.5rem;
+                padding: 0.75rem;
+            }
+
+            .hero-image-card {
+                padding: 0.75rem;
+            }
+
+            .hero-image-card-icon {
+                width: 32px;
+                height: 32px;
+                margin-bottom: 0.5rem;
+            }
+
+            .hero-image-card-title {
+                font-size: 0.7rem;
+            }
+
+            .section-title {
+                font-size: 1.75rem;
+            }
+
+            .service-card,
+            .product-card,
+            .portfolio-card {
+                border-radius: var(--radius-lg);
+            }
+
+            .portfolio-filter {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .filter-btn {
+                text-align: center;
+            }
+
+            .feature-card {
+                padding: 1.5rem;
+            }
+
+            .feature-icon {
+                width: 48px;
+                height: 48px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ========================================
+         OFFER BANNER
+         ======================================== -->
+    <div class="offer-banner" id="offerBanner">
+        <div class="container">
+            <div class="offer-banner-inner">
+                <div class="offer-content">
+                    <span class="offer-badge">Limited Time</span>
+                    <span class="offer-text">
+                        Get <span class="offer-highlight">20% OFF</span> your first order across all services!
+                    </span>
+                </div>
+                <a href="#contact" class="offer-cta">Claim Offer</a>
+                <button class="offer-close" id="offerClose" aria-label="Close banner">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================
+         HEADER / NAVIGATION
+         ======================================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="#" class="logo">
+                    <div class="logo-icon">
+                        <i data-lucide="sparkles"></i>
+                    </div>
+                    Pen Advertising
+                </a>
+
+                <nav class="nav-desktop">
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#products" class="nav-link">Products</a>
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="btn btn-primary">Get a Quote</a>
+                </nav>
+
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <nav class="nav-mobile" id="navMobile">
+        <a href="#services" class="nav-mobile-link">
+            Services
+            <i data-lucide="chevron-right"></i>
+        </a>
+        <a href="#products" class="nav-mobile-link">
+            Products
+            <i data-lucide="chevron-right"></i>
+        </a>
+        <a href="#portfolio" class="nav-mobile-link">
+            Portfolio
+            <i data-lucide="chevron-right"></i>
+        </a>
+        <a href="#about" class="nav-mobile-link">
+            About
+            <i data-lucide="chevron-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-primary" style="width: 100%; justify-content: center;">
+            Get a Quote
+            <i data-lucide="arrow-right"></i>
+        </a>
+    </nav>
+
+    <!-- ========================================
+         HERO SECTION (Split Layout)
+         ======================================== -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="hero-badge-dot"></span>
+                        Now unifying three industry leaders
+                    </div>
+
+                    <h1 class="hero-title">
+                        The Central Hub for <br>
+                        <span class="hero-title-text">Print, Promo & Packaging</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Pen Advertising brings together world-class printing, promotional products, and custom packaging solutions. One partner, endless possibilities for your brand.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#products" class="btn btn-primary btn-lg">
+                            Shop Products
+                            <i data-lucide="shopping-bag"></i>
+                        </a>
+                        <a href="#services" class="btn btn-outline btn-lg">
+                            Explore Services
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-content">
+                            <div class="hero-image-card">
+                                <div class="hero-image-card-icon">
+                                    <i data-lucide="printer"></i>
+                                </div>
+                                <div class="hero-image-card-title">Printing</div>
+                            </div>
+                            <div class="hero-image-card">
+                                <div class="hero-image-card-icon">
+                                    <i data-lucide="gift"></i>
+                                </div>
+                                <div class="hero-image-card-title">Promo</div>
+                            </div>
+                            <div class="hero-image-card">
+                                <div class="hero-image-card-icon">
+                                    <i data-lucide="package"></i>
+                                </div>
+                                <div class="hero-image-card-title">Packaging</div>
+                            </div>
+                            <div class="hero-image-card">
+                                <div class="hero-image-card-icon">
+                                    <i data-lucide="star"></i>
+                                </div>
+                                <div class="hero-image-card-title">Premium</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICES HUB GRID
+         ======================================== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <i data-lucide="layers"></i>
+                    Our Services
+                </div>
+                <h2 class="section-title">Three Solutions. One Partnership.</h2>
+                <p class="section-description">
+                    From premium printing to branded merchandise and custom packaging — we deliver excellence across every touchpoint of your brand experience.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Printing Services -->
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="printer"></i>
+                    </div>
+                    <h3 class="service-title">Printing Services</h3>
+                    <p class="service-description">
+                        High-quality commercial printing for marketing materials, business stationery, and large-format displays that make your brand stand out.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check-circle"></i> Business Cards & Stationery</li>
+                        <li><i data-lucide="check-circle"></i> Marketing Collateral</li>
+                        <li><i data-lucide="check-circle"></i> Large Format & Signage</li>
+                        <li><i data-lucide="check-circle"></i> Custom Finishing Options</li>
+                    </ul>
+                    <a href="https://pen-print.com" class="btn btn-primary service-cta" data-track="printing-cta">
+                        Explore Printing Solutions
+                        <i data-lucide="external-link"></i>
+                    </a>
+                </article>
+
+                <!-- Promotional Products -->
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="gift"></i>
+                    </div>
+                    <h3 class="service-title">Promotional Products</h3>
+                    <p class="service-description">
+                        Branded merchandise and corporate gifts that leave lasting impressions. From tech accessories to apparel, we've got you covered.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check-circle"></i> Corporate Apparel</li>
+                        <li><i data-lucide="check-circle"></i> Tech Accessories</li>
+                        <li><i data-lucide="check-circle"></i> Drinkware & Lifestyle</li>
+                        <li><i data-lucide="check-circle"></i> Event Giveaways</li>
+                    </ul>
+                    <a href="https://pen-promo.com" class="btn btn-primary service-cta" data-track="promo-cta">
+                        Explore Promo Products
+                        <i data-lucide="external-link"></i>
+                    </a>
+                </article>
+
+                <!-- Packaging Solutions -->
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="package"></i>
+                    </div>
+                    <h3 class="service-title">Packaging Solutions</h3>
+                    <p class="service-description">
+                        Custom packaging that elevates your product presentation. From retail boxes to shipping solutions that wow your customers.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check-circle"></i> Custom Retail Boxes</li>
+                        <li><i data-lucide="check-circle"></i> Product Packaging</li>
+                        <li><i data-lucide="check-circle"></i> Shipping Solutions</li>
+                        <li><i data-lucide="check-circle"></i> Eco-Friendly Options</li>
+                    </ul>
+                    <a href="https://pen-pack.com" class="btn btn-primary service-cta" data-track="packaging-cta">
+                        Explore Packaging
+                        <i data-lucide="external-link"></i>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         BEST SELLING PRODUCTS
+         ======================================== -->
+    <section class="bestsellers" id="products">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <i data-lucide="trending-up"></i>
+                    Best Sellers
+                </div>
+                <h2 class="section-title">Trending Products</h2>
+                <p class="section-description">
+                    Discover our most popular items across all categories. These customer favorites are perfect for your next project.
+                </p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <span class="product-badge">Best Seller</span>
+                    <div class="product-image">
+                        <div class="product-image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        <div class="product-actions">
+                            <button class="product-action-btn" aria-label="Quick view">
+                                <i data-lucide="eye"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to cart">
+                                <i data-lucide="shopping-cart"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to wishlist">
+                                <i data-lucide="heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Promo Products</div>
+                        <h3 class="product-title">Premium Branded Notebook</h3>
+                        <div class="product-rating">
+                            <div class="product-rating-stars">
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                            </div>
+                            <span class="product-rating-count">(128)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">$4.99</span>
+                            <span class="product-price-original">$7.99</span>
+                            <span class="product-discount">-38%</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <span class="product-badge new">New</span>
+                    <div class="product-image">
+                        <div class="product-image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                        <div class="product-actions">
+                            <button class="product-action-btn" aria-label="Quick view">
+                                <i data-lucide="eye"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to cart">
+                                <i data-lucide="shopping-cart"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to wishlist">
+                                <i data-lucide="heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Print Services</div>
+                        <h3 class="product-title">1000 Business Cards Premium</h3>
+                        <div class="product-rating">
+                            <div class="product-rating-stars">
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star-half" fill="currentColor" size="14"></i>
+                            </div>
+                            <span class="product-rating-count">(89)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">$29.99</span>
+                            <span class="product-price-original">$39.99</span>
+                            <span class="product-discount">-25%</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <div class="product-image-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                        <div class="product-actions">
+                            <button class="product-action-btn" aria-label="Quick view">
+                                <i data-lucide="eye"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to cart">
+                                <i data-lucide="shopping-cart"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to wishlist">
+                                <i data-lucide="heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Promo Products</div>
+                        <h3 class="product-title">Custom Ceramic Mug Set</h3>
+                        <div class="product-rating">
+                            <div class="product-rating-stars">
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                            </div>
+                            <span class="product-rating-count">(256)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">$12.99</span>
+                            <span class="product-price-original">$18.99</span>
+                            <span class="product-discount">-32%</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="product-card">
+                    <span class="product-badge">Popular</span>
+                    <div class="product-image">
+                        <div class="product-image-placeholder" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);"></div>
+                        <div class="product-actions">
+                            <button class="product-action-btn" aria-label="Quick view">
+                                <i data-lucide="eye"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to cart">
+                                <i data-lucide="shopping-cart"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to wishlist">
+                                <i data-lucide="heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Packaging</div>
+                        <h3 class="product-title">Custom Retail Box (50 units)</h3>
+                        <div class="product-rating">
+                            <div class="product-rating-stars">
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                            </div>
+                            <span class="product-rating-count">(74)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">$89.99</span>
+                            <span class="product-price-original">$120.00</span>
+                            <span class="product-discount">-25%</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 5 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <div class="product-image-placeholder" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                        <div class="product-actions">
+                            <button class="product-action-btn" aria-label="Quick view">
+                                <i data-lucide="eye"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to cart">
+                                <i data-lucide="shopping-cart"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to wishlist">
+                                <i data-lucide="heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Promo Products</div>
+                        <h3 class="product-title">Branded Tote Bag</h3>
+                        <div class="product-rating">
+                            <div class="product-rating-stars">
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                            </div>
+                            <span class="product-rating-count">(312)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">$3.49</span>
+                            <span class="product-price-original">$5.99</span>
+                            <span class="product-discount">-42%</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 6 -->
+                <article class="product-card">
+                    <span class="product-badge new">New</span>
+                    <div class="product-image">
+                        <div class="product-image-placeholder" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);"></div>
+                        <div class="product-actions">
+                            <button class="product-action-btn" aria-label="Quick view">
+                                <i data-lucide="eye"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to cart">
+                                <i data-lucide="shopping-cart"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to wishlist">
+                                <i data-lucide="heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Promo Products</div>
+                        <h3 class="product-title">Wireless Charger with Logo</h3>
+                        <div class="product-rating">
+                            <div class="product-rating-stars">
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                            </div>
+                            <span class="product-rating-count">(45)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">$24.99</span>
+                            <span class="product-price-original">$35.00</span>
+                            <span class="product-discount">-29%</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 7 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <div class="product-image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        <div class="product-actions">
+                            <button class="product-action-btn" aria-label="Quick view">
+                                <i data-lucide="eye"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to cart">
+                                <i data-lucide="shopping-cart"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to wishlist">
+                                <i data-lucide="heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Print Services</div>
+                        <h3 class="product-title">Roll-up Banner Stand</h3>
+                        <div class="product-rating">
+                            <div class="product-rating-stars">
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                            </div>
+                            <span class="product-rating-count">(167)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">$49.99</span>
+                            <span class="product-price-original">$65.00</span>
+                            <span class="product-discount">-23%</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 8 -->
+                <article class="product-card">
+                    <span class="product-badge">Best Seller</span>
+                    <div class="product-image">
+                        <div class="product-image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                        <div class="product-actions">
+                            <button class="product-action-btn" aria-label="Quick view">
+                                <i data-lucide="eye"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to cart">
+                                <i data-lucide="shopping-cart"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Add to wishlist">
+                                <i data-lucide="heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Packaging</div>
+                        <h3 class="product-title">Custom Shipping Labels</h3>
+                        <div class="product-rating">
+                            <div class="product-rating-stars">
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star" fill="currentColor" size="14"></i>
+                                <i data-lucide="star-half" fill="currentColor" size="14"></i>
+                            </div>
+                            <span class="product-rating-count">(203)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">$19.99</span>
+                            <span class="product-price-original">$28.00</span>
+                            <span class="product-discount">-29%</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="#contact" class="btn btn-primary btn-lg">
+                    View All Products
+                    <i data-lucide="arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FEATURES SECTION
+         ======================================== -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <i data-lucide="check-circle"></i>
+                    Why Choose Us
+                </div>
+                <h2 class="section-title">The Pen Advertising Advantage</h2>
+                <p class="section-description">
+                    Experience the difference of working with a partner that truly understands your brand and delivers consistent quality across all touchpoints.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <h3 class="feature-title">Premium Quality</h3>
+                    <p class="feature-description">
+                        ISO-certified production facilities ensure every product meets the highest standards of excellence.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <h3 class="feature-title">Fast Turnaround</h3>
+                    <p class="feature-description">
+                        Rush production available when you need it. Get your order delivered on time, every time.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3 class="feature-title">Dedicated Support</h3>
+                    <p class="feature-description">
+                        Personal account managers guide you through every step of your project from concept to delivery.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3 class="feature-title">100% Satisfaction</h3>
+                    <p class="feature-description">
+                        Our guarantee means you can order with confidence. If it's not right, we'll make it right.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PORTFOLIO SHOWCASE
+         ======================================== -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <i data-lucide="briefcase"></i>
+                    Our Work
+                </div>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-description">
+                    Browse our collection of successful projects across all three service verticals. See how we've helped brands like yours shine.
+                </p>
+            </div>
+
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="print">Print</button>
+                <button class="filter-btn" data-filter="promo">Promo</button>
+                <button class="filter-btn" data-filter="packaging">Packaging</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Print Projects -->
+                <article class="portfolio-card" data-category="print">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="portfolio-category">Print</span>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">TechCorp Brand Stationery</h3>
+                        <p class="portfolio-description">Complete corporate identity package with foil-stamped business cards and letterhead.</p>
+                    </div>
+                </article>
+
+                <article class="portfolio-card" data-category="print">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="portfolio-category">Print</span>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Lifestyle Magazine</h3>
+                        <p class="portfolio-description">80-page premium magazine with spot UV coating and custom binding.</p>
+                    </div>
+                </article>
+
+                <!-- Promo Projects -->
+                <article class="portfolio-card" data-category="promo">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="portfolio-category">Promo</span>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Annual Conference Swag</h3>
+                        <p class="portfolio-description">Custom branded tote bags, water bottles, and notebooks for 500 attendees.</p>
+                    </div>
+                </article>
+
+                <article class="portfolio-card" data-category="promo">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <span class="portfolio-category">Promo</span>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Employee Welcome Kits</h3>
+                        <p class="portfolio-description">Curated onboarding packages with branded apparel and tech accessories.</p>
+                    </div>
+                </article>
+
+                <!-- Packaging Projects -->
+                <article class="portfolio-card" data-category="packaging">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <span class="portfolio-category">Packaging</span>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Luxury Cosmetics Box</h3>
+                        <p class="portfolio-description">Premium rigid box with embossing, gold foil, and custom insert tray.</p>
+                    </div>
+                </article>
+
+                <article class="portfolio-card" data-category="packaging">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <span class="portfolio-category">Packaging</span>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Eco-Friendly Shipping Box</h3>
+                        <p class="portfolio-description">Sustainable corrugated packaging with custom print for e-commerce brand.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         TRUST / ABOUT SECTION
+         ======================================== -->
+    <section class="trust" id="about">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-content">
+                    <h2 class="trust-title">One Partner You Can Trust for All Your Brand Needs</h2>
+                    <p class="trust-description">
+                        With decades of combined experience across printing, promotional products, and packaging, Pen Advertising has become the go-to partner for businesses that refuse to compromise on quality.
+                    </p>
+                    <ul class="trust-features">
+                        <li>
+                            <i data-lucide="shield-check"></i>
+                            <span>ISO-certified production facilities</span>
+                        </li>
+                        <li>
+                            <i data-lucide="users"></i>
+                            <span>Dedicated account managers for every client</span>
+                        </li>
+                        <li>
+                            <i data-lucide="clock"></i>
+                            <span>Rush turnaround available when you need it</span>
+                        </li>
+                        <li>
+                            <i data-lucide="award"></i>
+                            <span>100% satisfaction guarantee on all orders</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">
+                        Start a Conversation
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="trust-logos">
+                    <p class="trust-logos-title">Trusted by industry leaders</p>
+                    <div class="trust-logos-grid">
+                        <div class="trust-logo">
+                            <svg width="120" height="32" viewBox="0 0 120 32" fill="currentColor">
+                                <text x="50%" y="50%" text-anchor="middle" dy=".3em" font-weight="700" font-size="14">COMPANY</text>
+                            </svg>
+                        </div>
+                        <div class="trust-logo">
+                            <svg width="120" height="32" viewBox="0 0 120 32" fill="currentColor">
+                                <text x="50%" y="50%" text-anchor="middle" dy=".3em" font-weight="700" font-size="14">BRAND</text>
+                            </svg>
+                        </div>
+                        <div class="trust-logo">
+                            <svg width="120" height="32" viewBox="0 0 120 32" fill="currentColor">
+                                <text x="50%" y="50%" text-anchor="middle" dy=".3em" font-weight="700" font-size="14">ENTERPRISE</text>
+                            </svg>
+                        </div>
+                        <div class="trust-logo">
+                            <svg width="120" height="32" viewBox="0 0 120 32" fill="currentColor">
+                                <text x="50%" y="50%" text-anchor="middle" dy=".3em" font-weight="700" font-size="14">CORP</text>
+                            </svg>
+                        </div>
+                        <div class="trust-logo">
+                            <svg width="120" height="32" viewBox="0 0 120 32" fill="currentColor">
+                                <text x="50%" y="50%" text-anchor="middle" dy=".3em" font-weight="700" font-size="14">GROUP</text>
+                            </svg>
+                        </div>
+                        <div class="trust-logo">
+                            <svg width="120" height="32" viewBox="0 0 120 32" fill="currentColor">
+                                <text x="50%" y="50%" text-anchor="middle" dy=".3em" font-weight="700" font-size="14">PARTNERS</text>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         CONTACT / LEAD GEN SECTION
+         ======================================== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="contact-title">Let's Create Something Amazing Together</h2>
+                    <p class="contact-description">
+                        Ready to elevate your brand with premium printing, promotional products, or custom packaging? Get in touch and let's discuss your project.
+                    </p>
+
+                    <ul class="contact-items">
+                        <li class="contact-item">
+                            <div class="contact-item-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="contact-item-text">
+                                <div class="contact-item-label">Email Us</div>
+                                <div class="contact-item-value">hello@antigravity.com</div>
+                            </div>
+                        </li>
+                        <li class="contact-item">
+                            <div class="contact-item-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-item-text">
+                                <div class="contact-item-label">Call Us</div>
+                                <div class="contact-item-value">+1 (555) 123-4567</div>
+                            </div>
+                        </li>
+                        <li class="contact-item">
+                            <div class="contact-item-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="contact-item-text">
+                                <div class="contact-item-label">Visit Us</div>
+                                <div class="contact-item-value">123 Innovation Drive, Suite 400</div>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <a href="https://wa.me/15551234567" class="whatsapp-btn">
+                        <i data-lucide="message-circle"></i>
+                        Chat on WhatsApp
+                    </a>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h3 class="contact-form-title">Request a Quote</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="John Smith" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Corporate Email</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="john@company.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service" class="form-label">Service Needed</label>
+                            <select id="service" name="service" class="form-select" required>
+                                <option value="">Select a service...</option>
+                                <option value="printing">Printing Services</option>
+                                <option value="promo">Promotional Products</option>
+                                <option value="packaging">Packaging Solutions</option>
+                                <option value="multiple">Multiple Services</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Project Details</label>
+                            <textarea id="message" name="message" class="form-textarea" placeholder="Tell us about your project..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit">
+                            Submit Request
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">
+                            <i data-lucide="sparkles"></i>
+                        </div>
+                        Pen Advertising
+                    </div>
+                    <p class="footer-description">
+                        Your central hub for premium printing, promotional products, and custom packaging solutions. Elevating brands since 2010.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link" aria-label="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="#" class="footer-social-link" aria-label="Twitter">
+                            <i data-lucide="twitter"></i>
+                        </a>
+                        <a href="#" class="footer-social-link" aria-label="Instagram">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://pen-print.com">Printing Services</a></li>
+                        <li><a href="https://pen-promo.com">Promotional Products</a></li>
+                        <li><a href="https://pen-pack.com">Packaging Solutions</a></li>
+                        <li><a href="#contact">Request a Quote</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © 2026 Pen Advertising. All rights reserved.
+                </p>
+                <div class="footer-links-small">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================
+         JAVASCRIPT
+         ======================================== -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // ========================================
+        // OFFER BANNER
+        // ========================================
+        const offerBanner = document.getElementById('offerBanner');
+        const offerClose = document.getElementById('offerClose');
+
+        offerClose.addEventListener('click', () => {
+            offerBanner.style.display = 'none';
+            document.getElementById('header').style.top = '0';
+        });
+
+        // ========================================
+        // HEADER SCROLL EFFECT
+        // ========================================
+        const header = document.getElementById('header');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // ========================================
+        // MOBILE NAVIGATION
+        // ========================================
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMobile = document.getElementById('navMobile');
+
+        mobileToggle.addEventListener('click', () => {
+            navMobile.classList.toggle('active');
+
+            const icon = navMobile.classList.contains('active') ? 'x' : 'menu';
+            mobileToggle.innerHTML = `<i data-lucide="${icon}"></i>`;
+            lucide.createIcons();
+        });
+
+        navMobile.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMobile.classList.remove('active');
+                mobileToggle.innerHTML = '<i data-lucide="menu"></i>';
+                lucide.createIcons();
+            });
+        });
+
+        // ========================================
+        // PORTFOLIO FILTER
+        // ========================================
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioCards = document.querySelectorAll('.portfolio-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+
+                portfolioCards.forEach(card => {
+                    const category = card.dataset.category;
+
+                    if (filter === 'all' || category === filter) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // ========================================
+        // PRODUCT ACTIONS
+        // ========================================
+        document.querySelectorAll('.product-action-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                const action = btn.getAttribute('aria-label');
+                console.log(`[Product Action] ${action} clicked`);
+
+                btn.style.background = 'var(--primary)';
+                btn.style.color = 'white';
+                btn.style.borderColor = 'var(--primary)';
+
+                setTimeout(() => {
+                    btn.style.background = '';
+                    btn.style.color = '';
+                    btn.style.borderColor = '';
+                }, 1000);
+            });
+        });
+
+        // ========================================
+        // OUTBOUND LINK TRACKING
+        // ========================================
+        document.querySelectorAll('[data-track]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                const trackId = link.dataset.track;
+                console.log(`[Analytics] Outbound click tracked: ${trackId}`);
+                console.log(`[Analytics] Destination: ${link.href}`);
+                console.log(`[Analytics] Timestamp: ${new Date().toISOString()}`);
+            });
+        });
+
+        // ========================================
+        // CONTACT FORM
+        // ========================================
+        const contactForm = document.getElementById('contactForm');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const formData = new FormData(contactForm);
+            const data = Object.fromEntries(formData);
+
+            console.log('[Form Submission] Lead data captured:', data);
+            console.log('[Form Submission] Timestamp:', new Date().toISOString());
+
+            const submitBtn = contactForm.querySelector('.form-submit');
+            const originalText = submitBtn.innerHTML;
+
+            submitBtn.innerHTML = '<i data-lucide="check"></i> Request Sent!';
+            submitBtn.style.background = '#22c55e';
+            lucide.createIcons();
+
+            contactForm.reset();
+
+            setTimeout(() => {
+                submitBtn.innerHTML = originalText;
+                submitBtn.style.background = '';
+                lucide.createIcons();
+            }, 3000);
+        });
+
+        // ========================================
+        // SMOOTH SCROLL
+        // ========================================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    const headerHeight = header.offsetHeight;
+                    const bannerHeight = offerBanner.offsetHeight;
+
+                    window.scrollTo({
+                        top: target.offsetTop - headerHeight - bannerHeight - 20,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

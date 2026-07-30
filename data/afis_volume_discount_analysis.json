@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "description": "Afis volume discount analysis",
+    "base_config": {
+      "ebat": 9,
+      "baskitipi": 2,
+      "kagitcinsi": 2,
+      "kagitgramaj": 135,
+      "selefon": 0,
+      "uygulama": 0,
+      "cilttipi": 1
+    },
+    "verified_unit_prices": {
+      "kagit": 1.1156,
+      "baski": 1.196,
+      "tiraj": 0.4416,
+      "mucellit": 0.5405
+    },
+    "volume_discount_tiers": [
+      {
+        "min_qty": 500,
+        "max_qty": 999,
+        "discount": 0.0
+      },
+      {
+        "min_qty": 1000,
+        "max_qty": 2499,
+        "discount": 0.0
+      },
+      {
+        "min_qty": 2500,
+        "max_qty": 4999,
+        "discount": 0.0
+      },
+      {
+        "min_qty": 5000,
+        "max_qty": 9999,
+        "discount": 0.05
+      },
+      {
+        "min_qty": 10000,
+        "max_qty": 24999,
+        "discount": 0.1
+      },
+      {
+        "min_qty": 25000,
+        "max_qty": 49999,
+        "discount": 0.15
+      },
+      {
+        "min_qty": 50000,
+        "max_qty": 999999,
+        "discount": 0.2
+      }
+    ]
+  },
+  "results": [
+    {
+      "quantity": 500,
+      "discount_pct": 0.0,
+      "kagit_total": 557.8,
+      "baski_total": 598.0,
+      "tiraj_total": 220.79999999999998,
+      "mucellit_total": 270.25,
+      "nakit_total": 1646.85,
+      "kkarti_total": 1811.535,
+      "kagit_unit": 1.1156,
+      "baski_unit": 1.196,
+      "tiraj_unit": 0.4416,
+      "mucellit_unit": 0.5405,
+      "nakit_unit": 3.2937,
+      "kkarti_unit": 3.6230700000000002
+    },
+    {
+      "quantity": 1000,
+      "discount_pct": 0.0,
+      "kagit_total": 1115.6,
+      "baski_total": 1196.0,
+      "tiraj_total": 441.59999999999997,
+      "mucellit_total": 540.5,
+      "nakit_total": 3293.7,
+      "kkarti_total": 3623.07,
+      "kagit_unit": 1.1156,
+      "baski_unit": 1.196,
+      "tiraj_unit": 0.4416,
+      "mucellit_unit": 0.5405,
+      "nakit_unit": 3.2937,
+      "kkarti_unit": 3.6230700000000002
+    },
+    {
+      "quantity": 2500,
+      "discount_pct": 0.0,
+      "kagit_total": 2789.0,
+      "baski_total": 2990.0,
+      "tiraj_total": 1104.0,
+      "mucellit_total": 1351.25,
+      "nakit_total": 8234.25,
+      "kkarti_total": 9057.675000000001,
+      "kagit_unit": 1.1156,
+      "baski_unit": 1.196,
+      "tiraj_unit": 0.4416,
+      "mucellit_unit": 0.5405,
+      "nakit_unit": 3.2937,
+      "kkarti_unit": 3.6230700000000002
+    },
+    {
+      "quantity": 5000,
+      "discount_pct": 5.0,
+      "kagit_total": 5578.0,
+      "baski_total": 5681.0,
+      "tiraj_total": 2097.6,
+      "mucellit_total": 2702.5,
+      "nakit_total": 16059.1,
+      "kkarti_total": 17665.010000000002,
+      "kagit_unit": 1.1156,
+      "baski_unit": 1.1362,
+      "tiraj_unit": 0.41952,
+      "mucellit_unit": 0.5405,
+      "nakit_unit": 3.21182,
+      "kkarti_unit": 3.533002
+    },
+    {
+      "quantity": 10000,
+      "discount_pct": 10.0,
+      "kagit_total": 11156.0,
+      "baski_total": 10764.0,
+      "tiraj_total": 3974.4,
+      "mucellit_total": 5405.0,
+      "nakit_total": 31299.4,
+      "kkarti_total": 34429.340000000004,
+      "kagit_unit": 1.1156,
+      "baski_unit": 1.0764,
+      "tiraj_unit": 0.39744,
+      "mucellit_unit": 0.5405,
+      "nakit_unit": 3.12994,
+      "kkarti_unit": 3.442934
+    },
+    {
+      "quantity": 50000,
+      "discount_pct": 20.0,
+      "kagit_total": 55779.99999999999,
+      "baski_total": 47840.0,
+      "tiraj_total": 17664.0,
+      "mucellit_total": 27025.0,
+      "nakit_total": 148309.0,
+      "kkarti_total": 163139.90000000002,
+      "kagit_unit": 1.1156,
+      "baski_unit": 0.9568,
+      "tiraj_unit": 0.35328,
+      "mucellit_unit": 0.5405,
+      "nakit_unit": 2.96618,
+      "kkarti_unit": 3.2627980000000005
+    }
+  ]
+}

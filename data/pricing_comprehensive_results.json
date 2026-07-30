@@ -1,0 +1,521 @@
+{
+  "timestamp": "2025-07-21",
+  "product": "Insert (hesap=3)",
+  "base_params": {
+    "ebat": "2 (A5)",
+    "adet": "500",
+    "icsayfaadet": "4",
+    "icsayfacinsi": "1 (Glossy)",
+    "icsayfagramaji": "90",
+    "besrenk": "0",
+    "icsayfavernik": "0",
+    "katalogcilt": "4 (Single Fold)"
+  },
+  "results": {
+    "quantity": [
+      {
+        "kagit_tutari": 38.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3557.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 3912.7000000000003,
+        "quantity": 100
+      },
+      {
+        "kagit_tutari": 93.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3612.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 3973.2000000000003,
+        "quantity": 250
+      },
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4075.5000000000005,
+        "quantity": 500
+      },
+      {
+        "kagit_tutari": 372.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 4397.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4836.700000000001,
+        "quantity": 1000
+      },
+      {
+        "kagit_tutari": 744.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 6701.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 7371.1,
+        "quantity": 2000
+      },
+      {
+        "kagit_tutari": 1116.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 8913.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 9804.300000000001,
+        "quantity": 3000
+      },
+      {
+        "kagit_tutari": 1860.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 13245.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 14569.500000000002,
+        "quantity": 5000
+      },
+      {
+        "kagit_tutari": 3719.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 24016.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 26417.600000000002,
+        "quantity": 10000
+      },
+      {
+        "kagit_tutari": 7437.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 44881.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 49369.100000000006,
+        "quantity": 20000
+      },
+      {
+        "kagit_tutari": 18592.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 108603.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 119463.3,
+        "quantity": 50000
+      }
+    ],
+    "pages": [
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4075.5000000000005,
+        "pages": 4
+      },
+      {
+        "kagit_tutari": 372.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3891.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4280.1,
+        "pages": 8
+      },
+      {
+        "kagit_tutari": 558.0,
+        "baski_tutari": 3553.5,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 5262.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 5788.200000000001,
+        "pages": 12
+      },
+      {
+        "kagit_tutari": 744.0,
+        "baski_tutari": 4738.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 6632.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 7295.200000000001,
+        "pages": 16
+      },
+      {
+        "kagit_tutari": 930.0,
+        "baski_tutari": 5922.5,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 8003.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 8803.300000000001,
+        "pages": 20
+      },
+      {
+        "kagit_tutari": 1116.0,
+        "baski_tutari": 7107.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 9373.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 10310.300000000001,
+        "pages": 24
+      },
+      {
+        "kagit_tutari": 1302.0,
+        "baski_tutari": 8291.5,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 10743.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 11817.300000000001,
+        "pages": 28
+      },
+      {
+        "kagit_tutari": 1488.0,
+        "baski_tutari": 9476.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 12114.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 13325.400000000001,
+        "pages": 32
+      },
+      {
+        "kagit_tutari": 1860.0,
+        "baski_tutari": 11845.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 14855.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 16340.500000000002,
+        "pages": 40
+      },
+      {
+        "kagit_tutari": 2232.0,
+        "baski_tutari": 14214.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 17596.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 19355.600000000002,
+        "pages": 48
+      },
+      {
+        "kagit_tutari": 2603.0,
+        "baski_tutari": 16422.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 20175.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 22192.5,
+        "pages": 56
+      },
+      {
+        "kagit_tutari": 2975.0,
+        "baski_tutari": 18768.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 22893.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 25182.300000000003,
+        "pages": 64
+      }
+    ],
+    "grammage": [
+      {
+        "kagit_tutari": 166.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3685.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4053.5000000000005,
+        "grammage": 80
+      },
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4075.5000000000005,
+        "grammage": 90
+      },
+      {
+        "kagit_tutari": 238.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3757.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4132.700000000001,
+        "grammage": 115
+      },
+      {
+        "kagit_tutari": 279.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3798.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4177.8,
+        "grammage": 135
+      },
+      {
+        "kagit_tutari": 310.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3829.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4211.900000000001,
+        "grammage": 150
+      },
+      {
+        "kagit_tutari": 352.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3871.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4258.1,
+        "grammage": 170
+      },
+      {
+        "kagit_tutari": 414.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3933.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4326.3,
+        "grammage": 200
+      },
+      {
+        "kagit_tutari": 528.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 4047.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4451.700000000001,
+        "grammage": 250
+      },
+      {
+        "kagit_tutari": 634.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 4153.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4568.3,
+        "grammage": 300
+      }
+    ],
+    "paper_type": [
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4075.5000000000005,
+        "paper_type": "Glossy"
+      },
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4075.5000000000005,
+        "paper_type": "Matte"
+      },
+      {
+        "kagit_tutari": 215.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3734.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4107.400000000001,
+        "paper_type": "Uncoated"
+      }
+    ],
+    "sizes": [
+      {
+        "kagit_tutari": 151.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3670.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4037.0000000000005,
+        "size_code": "1",
+        "size_name": "13.5x19.5"
+      },
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4075.5000000000005,
+        "size_code": "2",
+        "size_name": "15x21 (A5)"
+      },
+      {
+        "kagit_tutari": 226.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3745.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4119.5,
+        "size_code": "3",
+        "size_name": "16x23"
+      },
+      {
+        "kagit_tutari": 302.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3821.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4203.1,
+        "size_code": "4",
+        "size_name": "19x27"
+      },
+      {
+        "kagit_tutari": 372.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3891.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4280.1,
+        "size_code": "5",
+        "size_name": "21x29.7 (A4)"
+      },
+      {
+        "kagit_tutari": 372.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3891.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4280.1,
+        "size_code": "6",
+        "size_name": "23x33"
+      },
+      {
+        "kagit_tutari": 372.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3891.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4280.1,
+        "size_code": "7",
+        "size_name": "25x35"
+      },
+      {
+        "kagit_tutari": 403.0,
+        "baski_tutari": 4738.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 6291.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 6920.1,
+        "size_code": "8",
+        "size_name": "28x40"
+      },
+      {
+        "kagit_tutari": 496.0,
+        "baski_tutari": 4738.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 6384.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 7022.400000000001,
+        "size_code": "9",
+        "size_name": "30x42"
+      },
+      {
+        "kagit_tutari": 603.0,
+        "baski_tutari": 4738.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 6491.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 7140.1,
+        "size_code": "10",
+        "size_name": "31x44"
+      },
+      {
+        "kagit_tutari": 744.0,
+        "baski_tutari": 4738.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 6632.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 7295.200000000001,
+        "size_code": "11",
+        "size_name": "32x45 (A3)"
+      },
+      {
+        "kagit_tutari": 452.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3971.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4368.1,
+        "size_code": "12",
+        "size_name": "35x50"
+      }
+    ],
+    "folding": [
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4075.5000000000005,
+        "folding": "Single Fold"
+      },
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4075.5000000000005,
+        "folding": "Double Fold"
+      }
+    ],
+    "foil": [
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4075.5000000000005,
+        "foil": false
+      },
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 4395.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4834.5,
+        "foil": true
+      }
+    ],
+    "varnish": [
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4075.5000000000005,
+        "varnish": "None"
+      },
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3835.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4218.5,
+        "varnish": "Matte"
+      },
+      {
+        "kagit_tutari": 186.0,
+        "baski_tutari": 2369.0,
+        "kirim_tutari": 5.0,
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 6.0,
+        "kkarti_tutari": 4075.5000000000005,
+        "varnish": "Glossy"
+      }
+    ]
+  }
+}

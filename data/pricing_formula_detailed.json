@@ -1,0 +1,228 @@
+{
+  "timestamp": "2025-07-21",
+  "product": "Insert (hesap=3)",
+  "base_params": {
+    "ebat": "2 (A5)",
+    "adet": "500",
+    "icsayfaadet": "4",
+    "icsayfacinsi": "1 (Glossy)",
+    "icsayfagramaji": "90",
+    "besrenk": "0",
+    "icsayfavernik": "0",
+    "katalogcilt": "4 (Single Fold)"
+  },
+  "data": {
+    "quantity": [
+      {
+        "genel_tutar": 3557.0,
+        "nakit_tutar": 3557.0,
+        "quantity": 100
+      },
+      {
+        "genel_tutar": 3612.0,
+        "nakit_tutar": 3612.0,
+        "quantity": 250
+      },
+      {
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 3705.0,
+        "quantity": 500
+      },
+      {
+        "genel_tutar": 4397.0,
+        "nakit_tutar": 4397.0,
+        "quantity": 1000
+      },
+      {
+        "genel_tutar": 6701.0,
+        "nakit_tutar": 6701.0,
+        "quantity": 2000
+      },
+      {
+        "genel_tutar": 13245.0,
+        "nakit_tutar": 13245.0,
+        "quantity": 5000
+      },
+      {
+        "genel_tutar": 24016.0,
+        "nakit_tutar": 24016.0,
+        "quantity": 10000
+      },
+      {
+        "genel_tutar": 44881.0,
+        "nakit_tutar": 44881.0,
+        "quantity": 20000
+      }
+    ],
+    "paper_type": [
+      {
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 3705.0,
+        "paper_type": "Glossy"
+      },
+      {
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 3705.0,
+        "paper_type": "Matte"
+      },
+      {
+        "genel_tutar": 3734.0,
+        "nakit_tutar": 3734.0,
+        "paper_type": "Uncoated"
+      }
+    ],
+    "grammage": [
+      {
+        "genel_tutar": 3685.0,
+        "nakit_tutar": 3685.0,
+        "grammage": 80
+      },
+      {
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 3705.0,
+        "grammage": 90
+      },
+      {
+        "genel_tutar": 3757.0,
+        "nakit_tutar": 3757.0,
+        "grammage": 115
+      },
+      {
+        "genel_tutar": 3798.0,
+        "nakit_tutar": 3798.0,
+        "grammage": 135
+      },
+      {
+        "genel_tutar": 3829.0,
+        "nakit_tutar": 3829.0,
+        "grammage": 150
+      },
+      {
+        "genel_tutar": 3871.0,
+        "nakit_tutar": 3871.0,
+        "grammage": 170
+      },
+      {
+        "genel_tutar": 3933.0,
+        "nakit_tutar": 3933.0,
+        "grammage": 200
+      },
+      {
+        "genel_tutar": 4047.0,
+        "nakit_tutar": 4047.0,
+        "grammage": 250
+      },
+      {
+        "genel_tutar": 4153.0,
+        "nakit_tutar": 4153.0,
+        "grammage": 300
+      }
+    ],
+    "pages": [
+      {
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 3705.0,
+        "pages": 4
+      },
+      {
+        "genel_tutar": 3891.0,
+        "nakit_tutar": 3891.0,
+        "pages": 8
+      },
+      {
+        "genel_tutar": 5262.0,
+        "nakit_tutar": 5262.0,
+        "pages": 12
+      },
+      {
+        "genel_tutar": 6632.0,
+        "nakit_tutar": 6632.0,
+        "pages": 16
+      },
+      {
+        "genel_tutar": 8003.0,
+        "nakit_tutar": 8003.0,
+        "pages": 20
+      },
+      {
+        "genel_tutar": 9373.0,
+        "nakit_tutar": 9373.0,
+        "pages": 24
+      },
+      {
+        "genel_tutar": 10743.0,
+        "nakit_tutar": 10743.0,
+        "pages": 28
+      },
+      {
+        "genel_tutar": 12114.0,
+        "nakit_tutar": 12114.0,
+        "pages": 32
+      },
+      {
+        "genel_tutar": 14855.0,
+        "nakit_tutar": 14855.0,
+        "pages": 40
+      },
+      {
+        "genel_tutar": 17596.0,
+        "nakit_tutar": 17596.0,
+        "pages": 48
+      }
+    ],
+    "size": [
+      {
+        "genel_tutar": 3670.0,
+        "nakit_tutar": 3670.0,
+        "size": "13.5x19.5"
+      },
+      {
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 3705.0,
+        "size": "15x21 (A5)"
+      },
+      {
+        "genel_tutar": 3891.0,
+        "nakit_tutar": 3891.0,
+        "size": "21x29.7 (A4)"
+      },
+      {
+        "genel_tutar": 6384.0,
+        "nakit_tutar": 6384.0,
+        "size": "30x42"
+      },
+      {
+        "genel_tutar": 6632.0,
+        "nakit_tutar": 6632.0,
+        "size": "32x45 (A3)"
+      }
+    ],
+    "options": [
+      {
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 3705.0,
+        "option": "Foil_No"
+      },
+      {
+        "genel_tutar": 4395.0,
+        "nakit_tutar": 4395.0,
+        "option": "Foil_Yes"
+      },
+      {
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 3705.0,
+        "option": "Varnish_None"
+      },
+      {
+        "genel_tutar": 3835.0,
+        "nakit_tutar": 3835.0,
+        "option": "Varnish_Matte"
+      },
+      {
+        "genel_tutar": 3705.0,
+        "nakit_tutar": 3705.0,
+        "option": "Varnish_Glossy"
+      }
+    ]
+  }
+}

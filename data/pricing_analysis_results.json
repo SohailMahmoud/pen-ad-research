@@ -1,0 +1,142 @@
+{
+  "base": {
+    "error": "uyeerror",
+    "katalogcilt": "5 (\u00c7ift K\u0131r\u0131m)"
+  },
+  "quantity_tests": [
+    {
+      "error": "uyeerror",
+      "adet": "500"
+    },
+    {
+      "error": "uyeerror",
+      "adet": "1000"
+    },
+    {
+      "error": "uyeerror",
+      "adet": "2000"
+    },
+    {
+      "error": "uyeerror",
+      "adet": "5000"
+    },
+    {
+      "error": "uyeerror",
+      "adet": "10000"
+    }
+  ],
+  "page_count_tests": [
+    {
+      "error": "uyeerror",
+      "icsayfaadet": "4"
+    },
+    {
+      "error": "uyeerror",
+      "icsayfaadet": "8"
+    },
+    {
+      "error": "uyeerror",
+      "icsayfaadet": "12"
+    },
+    {
+      "error": "uyeerror",
+      "icsayfaadet": "16"
+    },
+    {
+      "error": "uyeerror",
+      "icsayfaadet": "20"
+    },
+    {
+      "error": "uyeerror",
+      "icsayfaadet": "24"
+    }
+  ],
+  "paper_type_tests": [
+    {
+      "error": "uyeerror",
+      "icsayfacinsi": "1 (Parlak Ku\u015fe)"
+    },
+    {
+      "error": "uyeerror",
+      "icsayfacinsi": "2 (Mat Ku\u015fe)"
+    },
+    {
+      "error": "uyeerror",
+      "icsayfacinsi": "3 (1.Hamur)"
+    }
+  ],
+  "grammage_tests": [
+    {
+      "error": "uyeerror",
+      "grammaj": "90"
+    },
+    {
+      "error": "uyeerror",
+      "grammaj": "115"
+    },
+    {
+      "error": "uyeerror",
+      "grammaj": "135"
+    },
+    {
+      "error": "uyeerror",
+      "grammaj": "150"
+    },
+    {
+      "error": "uyeerror",
+      "grammaj": "170"
+    },
+    {
+      "error": "uyeerror",
+      "grammaj": "200"
+    },
+    {
+      "error": "uyeerror",
+      "grammaj": "250"
+    }
+  ],
+  "size_tests": [
+    {
+      "error": "uyeerror",
+      "ebat": "1 (13,5 x 19,5 (cm))"
+    },
+    {
+      "error": "uyeerror",
+      "ebat": "2 (15 x 21 (cm) - (A5))"
+    },
+    {
+      "error": "uyeerror",
+      "ebat": "3 (17 x 24 (cm))"
+    },
+    {
+      "error": "uyeerror",
+      "ebat": "4 (19,5 x 27 (cm))"
+    },
+    {
+      "error": "uyeerror",
+      "ebat": "5 (21 x 29,7 (cm) - (A4))"
+    },
+    {
+      "error": "uyeerror",
+      "ebat": "7 (21,5 x 31 (cm))"
+    },
+    {
+      "error": "uyeerror",
+      "ebat": "11 (30 x 42 (cm) - (A3))"
+    },
+    {
+      "error": "uyeerror",
+      "ebat": "12 (24 x 34 (cm))"
+    }
+  ],
+  "binding_tests": [
+    {
+      "error": "uyeerror",
+      "katalogcilt": "4 (Tek K\u0131r\u0131m)"
+    },
+    {
+      "error": "uyeerror",
+      "katalogcilt": "5 (\u00c7ift K\u0131r\u0131m)"
+    }
+  ]
+}

@@ -1,0 +1,1421 @@
+{
+  "pricing_model": {
+    "version": "1.0",
+    "currency": "TRY",
+    "vat_rate": 0.20,
+    "credit_card_markup": 0.10,
+    "api_base_url": "https://www.matbafix.com/hesapla",
+
+    "products": [
+      {
+        "id": 1,
+        "hesap_param": "1",
+        "name_tr": "Katalog Baskı",
+        "name_en": "Catalog Printing",
+        "url_slug": "katalog-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=1",
+        "category": "multi_page",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "13,5 x 19,5 (cm)",
+              "2": "15 x 21 (cm) - (A5)",
+              "3": "17 x 24 (cm)",
+              "4": "19,5 x 27 (cm)",
+              "5": "21 x 29,7 (cm) - (A4)",
+              "7": "21,5 x 31 (cm)",
+              "11": "30 x 42 (cm) - (A3)",
+              "12": "24 x 34 (cm)"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 500, "max": 100000, "step": 500 }
+          },
+          "icsayfaadet": {
+            "type": "select",
+            "label": "İç Sayfa Sayısı (Inner Page Count)",
+            "options": ["4", "8", "12", "16", "20", "24", "28", "32", "36", "40", "44", "48"]
+          },
+          "icsayfacinsi": {
+            "type": "select",
+            "label": "İç Kağıt Cinsi (Inner Paper Type)",
+            "options": {
+              "1": "Parlak Kuşe (Glossy Coated)",
+              "2": "Mat Kuşe (Matte Coated)",
+              "3": "1.Hamur (Uncoated)"
+            }
+          },
+          "icsayfagramaji": {
+            "type": "select",
+            "label": "İç Kağıt Gramajı (Inner Paper Grammage)",
+            "dynamic_options": true,
+            "depends_on": "icsayfaadet",
+            "endpoint": "/hesapla/getir.php?tur=kuse",
+            "options": {
+              "90": "90 gr.",
+              "115": "115 gr.",
+              "135": "135 gr.",
+              "150": "150 gr.",
+              "170": "170 gr.",
+              "200": "200 gr.",
+              "250": "250 gr."
+            }
+          },
+          "kapakcinsi": {
+            "type": "select",
+            "label": "Kapak Kağıt Cinsi (Cover Paper Type)",
+            "options": {
+              "1": "Parlak Kuşe",
+              "2": "Mat Kuşe",
+              "3": "1.Hamur"
+            }
+          },
+          "kapakgramaj": {
+            "type": "select",
+            "label": "Kapak Kağıt Gramajı (Cover Paper Grammage)",
+            "options": {
+              "250": "250 gr.",
+              "300": "300 gr.",
+              "350": "350 gr."
+            }
+          },
+          "kapak5renk": {
+            "type": "select",
+            "label": "5. Renk - Altın/Gümüş Yaldız (5th Color - Gold/Silver Foil)",
+            "options": {
+              "0": "Yok (None)",
+              "1": "Var (Yes)"
+            }
+          },
+          "kapakicbaski": {
+            "type": "select",
+            "label": "Kapak İçi Baskı (Inside Cover Print)",
+            "options": {
+              "0": "Yok (None)",
+              "1": "Var (Yes)"
+            }
+          },
+          "katalogcilt": {
+            "type": "select",
+            "label": "Cilt Tipi (Binding Type)",
+            "dynamic_options": true,
+            "endpoint": "/hesapla/getir.php?tur=kirim",
+            "options": {
+              "1": "Tel Dikişli (Saddle Stitched)",
+              "2": "Amerikan Cilt (Perfect Bound)",
+              "3": "Zımbalı (Stapled)",
+              "4": "Tel Dikişsiz (Wireless)",
+              "5": "Hardcover Ciltlı (Case Bound)",
+              "6": "Spiral (Spiral Bound)"
+            }
+          },
+          "grafiktutari": {
+            "type": "text",
+            "label": "Grafik Tutarı (Graphic Design Cost)"
+          },
+          "grafiktutari2": {
+            "type": "text",
+            "label": "Toplam Grafik Tutarı (Total Graphic Cost)",
+            "auto_calculated": true
+          },
+          "extratutari": {
+            "type": "text",
+            "label": "Extra Tutar (%) (Extra Cost Percentage)"
+          },
+          "extratutari2": {
+            "type": "text",
+            "label": "Extra Tutar Toplam (Total Extra Cost)",
+            "auto_calculated": true
+          }
+        },
+        "price_components": {
+          "icsayfakagitutari": {
+            "label": "İç Sayfa Kâğıt Tutarı",
+            "label_en": "Inner Page Paper Cost",
+            "calculation": "quantity × page_count × grammage_price × paper_type_multiplier"
+          },
+          "icsayfatutari": {
+            "label": "İç Sayfa Baskı Tutarı",
+            "label_en": "Inner Page Print Cost",
+            "calculation": "quantity × page_count × base_print_price × color_multiplier"
+          },
+          "kapakkagitutari": {
+            "label": "Kapak Kâğıt Tutarı",
+            "label_en": "Cover Paper Cost",
+            "calculation": "quantity × grammage_price × paper_type_multiplier × 2"
+          },
+          "kapakbaskitutari": {
+            "label": "Kapak Baskı Tutarı",
+            "label_en": "Cover Print Cost",
+            "calculation": "quantity × base_print_price × color_multiplier × 2"
+          },
+          "cilttutari": {
+            "label": "Cilt Tutarı",
+            "label_en": "Binding Cost",
+            "calculation": "quantity × binding_type_price"
+          },
+          "geneltutar": {
+            "label": "Nakit Tutarı",
+            "label_en": "Cash Price",
+            "calculation": "sum of all components"
+          }
+        }
+      },
+      {
+        "id": 2,
+        "hesap_param": "3",
+        "name_tr": "Insert Baskı",
+        "name_en": "Insert Printing",
+        "url_slug": "insert-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=3",
+        "category": "multi_page",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "triggers": ["enable_all_fields"],
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "13,5 x 19,5 (cm)",
+              "2": "15 x 21 (cm) - (A5)",
+              "3": "17 x 24 (cm)",
+              "4": "19,5 x 27 (cm)",
+              "5": "21 x 29,7 (cm) - (A4)",
+              "7": "21,5 x 31 (cm)",
+              "12": "24 x 34 (cm)",
+              "11": "30 x 42 (cm) - (A3)"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "initially_disabled": true,
+            "range": { "min": 500, "max": 100000, "step": 500 }
+          },
+          "icsayfaadet": {
+            "type": "select",
+            "initially_disabled": true,
+            "label": "İç Sayfa Sayısı (Inner Page Count)",
+            "options": ["4", "8", "12", "16", "20", "24", "28", "32", "36", "40", "44", "48"]
+          },
+          "icsayfacinsi": {
+            "type": "select",
+            "initially_disabled": true,
+            "label": "İç Kağıt Cinsi (Inner Paper Type)",
+            "options": {
+              "1": "Parlak Kuşe (Glossy Coated)",
+              "2": "Mat Kuşe (Matte Coated)",
+              "3": "1.Hamur (Uncoated)"
+            }
+          },
+          "icsayfagramaji": {
+            "type": "select",
+            "initially_disabled": true,
+            "label": "İç Kağıt Gramajı (Inner Paper Grammage)",
+            "depends_on": "icsayfaadet",
+            "high_page_limit": 60,
+            "endpoint_lt_60": "/hesapla/getir.php?tur=kuse",
+            "endpoint_gte_60": "/hesapla/getir.php?tur=64sayfa",
+            "options": {
+              "90": "90 gr.",
+              "115": "115 gr.",
+              "135": "135 gr.",
+              "150": "150 gr.",
+              "170": "170 gr.",
+              "200": "200 gr.",
+              "250": "250 gr."
+            }
+          },
+          "besrenk": {
+            "type": "select",
+            "initially_disabled": true,
+            "label": "5. Renk (Altın ve Gümüş Yaldız) - 5th Color (Gold/Silver Foil)",
+            "options": {
+              "0": "Yok (None)",
+              "1": "Var (Yes)"
+            }
+          },
+          "icsayfavernik": {
+            "type": "select",
+            "initially_disabled": true,
+            "label": "İç Sayfa Vernik (Inner Page Varnish)",
+            "options": {
+              "0": "Yok (None)",
+              "1": "Var (Yes)"
+            }
+          },
+          "katalogcilt": {
+            "type": "select",
+            "initially_disabled": true,
+            "label": "Cilt Tipi (Binding Type)",
+            "dynamic_options": true,
+            "endpoint": "/hesapla/getir.php?tur=kirim",
+            "options": {
+              "4": "Tek Kırım (Single Fold)",
+              "5": "Çift Kırım (Double Fold)"
+            }
+          },
+          "grafiktutari": {
+            "type": "text",
+            "initially_disabled": true,
+            "label": "Sayfa Grafik Ücreti (Graphic Cost Per Page)",
+            "placeholder": "Sayfa ₺"
+          },
+          "grafiktutari2": {
+            "type": "text",
+            "initially_disabled": true,
+            "label": "Toplam Grafik Ücreti (Total Graphic Cost)",
+            "placeholder": "Toplam ₺",
+            "auto_calculated": true,
+            "formula": "grafiktutari × icsayfaadet"
+          },
+          "extratutari": {
+            "type": "text",
+            "initially_disabled": true,
+            "label": "Yüzde Kar Ücreti (Profit Percentage)",
+            "placeholder": "% ₺"
+          },
+          "extratutari2": {
+            "type": "text",
+            "initially_disabled": true,
+            "label": "Toplam Kar Ücreti (Total Profit Amount)",
+            "placeholder": "Toplam ₺",
+            "auto_calculated": true,
+            "formula": "base_price × (extratutari / 100)"
+          }
+        },
+        "pricing_logic": {
+          "base_formula": {
+            "paper_cost": "quantity × page_count × grammage_unit_price × paper_type_multiplier",
+            "print_cost": "quantity × page_count × base_print_price × size_multiplier",
+            "folding_cost": "quantity × folding_type_price",
+            "foil_cost": "quantity × foil_price (if besrenk=1)",
+            "varnish_cost": "quantity × varnish_price (if icsayfavernik=1)"
+          },
+          "quantity_tiers": {
+            "description": "Progressive discounts based on quantity",
+            "tiers": [
+              { "range": [500, 999], "discount": 0.00 },
+              { "range": [1000, 4999], "discount": 0.05 },
+              { "range": [5000, 9999], "discount": 0.10 },
+              { "range": [10000, 24999], "discount": 0.15 },
+              { "range": [25000, 49999], "discount": 0.20 },
+              { "range": [50000, 100000], "discount": 0.25 }
+            ]
+          },
+          "paper_type_multipliers": {
+            "1": 1.2,
+            "2": 1.15,
+            "3": 1.0
+          },
+          "grammage_pricing": {
+            "90": 1.0,
+            "115": 1.15,
+            "135": 1.25,
+            "150": 1.35,
+            "170": 1.45,
+            "200": 1.6,
+            "250": 1.85
+          },
+          "size_pricing": {
+            "1": 0.7,
+            "2": 0.75,
+            "3": 0.85,
+            "4": 0.95,
+            "5": 1.0,
+            "7": 1.15,
+            "11": 1.6,
+            "12": 1.35
+          },
+          "binding_options": {
+            "4": { "name": "Tek Kırım", "price_multiplier": 1.0 },
+            "5": { "name": "Çift Kırım", "price_multiplier": 1.8 }
+          },
+          "optional_costs": {
+            "besrenk": {
+              "0": 0,
+              "1": "quantity × 0.50"
+            },
+            "icsayfavernik": {
+              "0": 0,
+              "1": "quantity × 0.30"
+            }
+          }
+        },
+        "calculation_steps": {
+          "step_1": "Calculate paper cost: quantity × page_count × grammage_price × paper_type_multiplier",
+          "step_2": "Calculate print cost: quantity × page_count × base_print_price × size_multiplier",
+          "step_3": "Apply quantity discount to print cost",
+          "step_4": "Calculate folding/binding cost: quantity × binding_price",
+          "step_5": "Add optional costs (foil, varnish) if selected",
+          "step_6": "Add graphic design cost if provided",
+          "step_7": "Calculate extra cost: base_price × (extratutari / 100)",
+          "step_8": "Sum all components for cash price",
+          "step_9": "Calculate credit card price: cash_price × 1.10",
+          "step_10": "Add 20% VAT to all prices"
+        },
+        "example_calculation": {
+          "input": {
+            "ebat": "2 (A5: 15x21cm)",
+            "adet": "500",
+            "icsayfaadet": "4",
+            "icsayfacinsi": "1 (Parlak Kuşe)",
+            "icsayfagramaji": "90gr",
+            "besrenk": "0 (Yok)",
+            "icsayfavernik": "0 (Yok)",
+            "katalogcilt": "4 (Tek Kırım)"
+          },
+          "price_breakdown": {
+            "icsayfakagitutari": "186,00 TL",
+            "icsayfatutari": "2.369,00 TL",
+            "kiramtutari": "1.150,00 TL",
+            "subtotal": "3.705,00 TL",
+            "geneltutar": "3.705,00 TL + 20% KDV",
+            "kkarti_tutari": "4.075,50 TL + 20% KDV"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "hesap_param": "4",
+        "name_tr": "Afiş Baskı",
+        "name_en": "Poster Printing",
+        "url_slug": "afis-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=4",
+        "category": "single_sheet",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "A5 - 15x21cm",
+              "2": "A4 - 21x29.7cm",
+              "3": "A3 - 29.7x42cm",
+              "4": "35x50cm",
+              "5": "50x70cm",
+              "6": "70x100cm"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 50, "max": 5000, "step": 50 }
+          },
+          "kagitcinsi": {
+            "type": "select",
+            "label": "Kağıt Cinsi (Paper Type)",
+            "options": {
+              "1": "Parlak Kuşe",
+              "2": "Mat Kuşe",
+              "3": "1.Hamur"
+            }
+          },
+          "kagitgramaj": {
+            "type": "select",
+            "label": "Kağıt Gramajı (Paper Grammage)",
+            "options": {
+              "90": "90 gr.",
+              "115": "115 gr.",
+              "135": "135 gr.",
+              "150": "150 gr.",
+              "170": "170 gr."
+            }
+          },
+          "baskirengi": {
+            "type": "select",
+            "label": "Baskı Renk (Print Color)",
+            "options": {
+              "1": "Tek Renk (Single Color)",
+              "2": "İki Renk (Two Colors)",
+              "4": "Dört Renk (Full Color)"
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "quantity × size_price × grammage_multiplier × color_multiplier"
+        }
+      },
+      {
+        "id": 4,
+        "hesap_param": "5",
+        "name_tr": "Broşür Baskı",
+        "name_en": "Brochure Printing",
+        "url_slug": "brosur-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=5",
+        "category": "folded_sheet",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "A5 - 15x21cm",
+              "2": "A4 - 21x29.7cm",
+              "3": "A3 - 29.7x42cm"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 100, "max": 50000, "step": 100 }
+          },
+          "sayfaadet": {
+            "type": "select",
+            "label": "Sayfa Adedi (Page Count)",
+            "options": ["2", "4", "6", "8", "12", "16"]
+          },
+          "kagitcinsi": {
+            "type": "select",
+            "label": "Kağıt Cinsi (Paper Type)",
+            "options": {
+              "1": "Parlak Kuşe",
+              "2": "Mat Kuşe",
+              "3": "1.Hamur"
+            }
+          },
+          "kagitgramaj": {
+            "type": "select",
+            "label": "Kağıt Gramajı (Paper Grammage)",
+            "options": {
+              "80": "80 gr.",
+              "90": "90 gr.",
+              "115": "115 gr.",
+              "135": "135 gr.",
+              "150": "150 gr."
+            }
+          },
+          "baskikirimi": {
+            "type": "select",
+            "label": "Baskı/Kırım (Print/Fold)",
+            "options": {
+              "1": "Tek Kırım (Single Fold)",
+              "2": "İki Kırım (Double Fold)",
+              "3": "Z Kırım (Z Fold)"
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "quantity × page_count × grammage_price × fold_multiplier"
+        }
+      },
+      {
+        "id": 5,
+        "hesap_param": "8",
+        "name_tr": "Cepli Teklif Dosya Baskı",
+        "name_en": "Pocket Proposal Folder Printing",
+        "url_slug": "cepli-teklif-dosya-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=8",
+        "category": "specialty",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "A4 - 21x29.7cm",
+              "2": "A3 - 29.7x42cm"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 100, "max": 10000, "step": 100 }
+          },
+          "kagitcinsi": {
+            "type": "select",
+            "label": "Kağıt Cinsi (Paper Type)",
+            "options": {
+              "1": "Parlak Kuşe",
+              "2": "Mat Kuşe",
+              "3": "1.Hamur"
+            }
+          },
+          "kagitgramaj": {
+            "type": "select",
+            "label": "Kağıt Gramajı (Paper Grammage)",
+            "options": {
+              "250": "250 gr.",
+              "300": "300 gr.",
+              "350": "350 gr."
+            }
+          },
+          "cepcesidi": {
+            "type": "select",
+            "label": "Cep Çeşidi (Pocket Type)",
+            "options": {
+              "1": "Tek Cep (Single Pocket)",
+              "2": "Çift Cep (Double Pocket)",
+              "3": "Cepsiz (No Pocket)"
+            }
+          },
+          "gofre": {
+            "type": "select",
+            "label": "Gofre (Embossing)",
+            "options": {
+              "0": "Yok (None)",
+              "1": "Var (Yes)"
+            }
+          },
+          "varakyaldiz": {
+            "type": "select",
+            "label": "Varak Yaldız (Foil Stamping)",
+            "options": {
+              "0": "Yok (None)",
+              "1": "Var (Yes)"
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "quantity × grammage_price × pocket_multiplier + (gofre_cost if gofre=1) + (foil_cost if varakyaldiz=1)"
+        }
+      },
+      {
+        "id": 6,
+        "hesap_param": "9",
+        "name_tr": "Bloknot Baskı",
+        "name_en": "Notepad Printing",
+        "url_slug": "bloknot-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=9",
+        "category": "notepad",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "10x21cm",
+              "2": "14.8x21cm (A5)",
+              "3": "21x29.7cm (A4)"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 50, "max": 5000, "step": 50 }
+          },
+          "yapraksayisi": {
+            "type": "select",
+            "label": "Yaprak Sayısı (Leaf Count)",
+            "options": {
+              "25": "25 Yaprak",
+              "50": "50 Yaprak",
+              "100": "100 Yaprak"
+            }
+          },
+          "kagitcinsi": {
+            "type": "select",
+            "label": "Kağıt Cinsi (Paper Type)",
+            "options": {
+              "1": "1.Hamur",
+              "2": "2.Hamur"
+            }
+          },
+          "kagitgramaj": {
+            "type": "select",
+            "label": "Kağıt Gramajı (Paper Grammage)",
+            "options": {
+              "60": "60 gr.",
+              "70": "70 gr.",
+              "80": "80 gr."
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "quantity × leaf_count × grammage_price"
+        }
+      },
+      {
+        "id": 7,
+        "hesap_param": "10",
+        "name_tr": "Kapaklı Bloknot Baskı",
+        "name_en": "Covered Notepad Printing",
+        "url_slug": "kapakli-bloknot-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=10",
+        "category": "notepad",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "A5 - 14.8x21cm",
+              "2": "A4 - 21x29.7cm"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 50, "max": 5000, "step": 50 }
+          },
+          "yapraksayisi": {
+            "type": "select",
+            "label": "Yaprak Sayısı (Leaf Count)",
+            "options": {
+              "50": "50 Yaprak",
+              "100": "100 Yaprak",
+              "200": "200 Yaprak"
+            }
+          },
+          "kagitcinsi": {
+            "type": "select",
+            "label": "İç Kağıt Cinsi (Inner Paper Type)",
+            "options": {
+              "1": "1.Hamur",
+              "2": "2.Hamur"
+            }
+          },
+          "kagitgramaj": {
+            "type": "select",
+            "label": "İç Kağıt Gramajı (Inner Paper Grammage)",
+            "options": {
+              "60": "60 gr.",
+              "70": "70 gr.",
+              "80": "80 gr."
+            }
+          },
+          "kapakcinsi": {
+            "type": "select",
+            "label": "Kapak Cinsi (Cover Type)",
+            "options": {
+              "1": "Kuşe",
+              "2": "1.Hamur"
+            }
+          },
+          "kapakgramaj": {
+            "type": "select",
+            "label": "Kapak Gramajı (Cover Grammage)",
+            "options": {
+              "250": "250 gr.",
+              "300": "300 gr.",
+              "350": "350 gr."
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "inner_paper_cost + cover_cost"
+        }
+      },
+      {
+        "id": 8,
+        "hesap_param": "14",
+        "name_tr": "Kitap Baskı",
+        "name_en": "Book Printing",
+        "url_slug": "kitap-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=14",
+        "category": "multi_page",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "11.5x18.5cm",
+              "2": "13.5x19.5cm",
+              "3": "14.8x21cm (A5)",
+              "4": "16x23cm",
+              "5": "21x29.7cm (A4)"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 100, "max": 10000, "step": 100 }
+          },
+          "icsayfaadet": {
+            "type": "select",
+            "label": "İç Sayfa Sayısı (Inner Page Count)",
+            "options": ["32", "48", "64", "96", "128", "192", "256", "384", "512"]
+          },
+          "icsayfacinsi": {
+            "type": "select",
+            "label": "İç Kağıt Cinsi (Inner Paper Type)",
+            "options": {
+              "1": "1.Hamur",
+              "2": "2.Hamur"
+            }
+          },
+          "icsayfagramaji": {
+            "type": "select",
+            "label": "İç Kağıt Gramajı (Inner Paper Grammage)",
+            "options": {
+              "70": "70 gr.",
+              "80": "80 gr.",
+              "90": "90 gr."
+            }
+          },
+          "kapakcinsi": {
+            "type": "select",
+            "label": "Kapak Kağıt Cinsi (Cover Paper Type)",
+            "options": {
+              "1": "Kuşe",
+              "2": "1.Hamur",
+              "3": "Karton"
+            }
+          },
+          "kapakgramaj": {
+            "type": "select",
+            "label": "Kapak Kağıt Gramajı (Cover Paper Grammage)",
+            "options": {
+              "250": "250 gr.",
+              "300": "300 gr.",
+              "350": "350 gr."
+            }
+          },
+          "cilttipi": {
+            "type": "select",
+            "label": "Cilt Tipi (Binding Type)",
+            "dynamic_options": true,
+            "endpoint": "/hesapla/getir.php?tur=teldikis",
+            "options": {
+              "1": "Tel Dikişli (Saddle Stitched)",
+              "2": "Amerikan Cilt (Perfect Bound)",
+              "3": "Hardcover Ciltlı (Case Bound)"
+            }
+          },
+          "iplikdikis": {
+            "type": "select",
+            "label": "İplik Dikiş (Thread Stitching)",
+            "options": {
+              "0": "Yok (None)",
+              "1": "Var (Yes)"
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "inner_paper_cost + inner_print_cost + cover_paper_cost + cover_print_cost + binding_cost"
+        }
+      },
+      {
+        "id": 9,
+        "hesap_param": "17",
+        "name_tr": "Etiket Baskı",
+        "name_en": "Label/Sticker Printing",
+        "url_slug": "etiket-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=17",
+        "category": "specialty",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "5x5cm",
+              "2": "10x10cm",
+              "3": "10x15cm",
+              "4": "15x20cm",
+              "5": "A4 - 21x29.7cm"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 100, "max": 10000, "step": 100 }
+          },
+          "kagitcinsi": {
+            "type": "select",
+            "label": "Etiket Cinsi (Label Type)",
+            "options": {
+              "1": "Kuşe Etiket",
+              "2": "Folyo Etiket",
+              "3": "Sticker"
+            }
+          },
+          "kesim": {
+            "type": "select",
+            "label": "Kesim (Cutting)",
+            "options": {
+              "1": "Tam Kesim (Full Cut)",
+              "2": "Yarım Kesim (Half Cut/Kiss Cut)"
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "quantity × size_price × material_multiplier + cutting_cost"
+        }
+      },
+      {
+        "id": 10,
+        "hesap_param": "19",
+        "name_tr": "Antetli Baskı",
+        "name_en": "Letterhead Printing",
+        "url_slug": "antetli-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=19",
+        "category": "single_sheet",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "A4 - 21x29.7cm",
+              "2": "A5 - 14.8x21cm"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 100, "max": 10000, "step": 100 }
+          },
+          "kagitcinsi": {
+            "type": "select",
+            "label": "Kağıt Cinsi (Paper Type)",
+            "options": {
+              "1": "1.Hamur",
+              "2": "2.Hamur",
+              "3": "Kuşe"
+            }
+          },
+          "kagitgramaj": {
+            "type": "select",
+            "label": "Kağıt Gramajı (Paper Grammage)",
+            "options": {
+              "60": "60 gr.",
+              "70": "70 gr.",
+              "80": "80 gr.",
+              "90": "90 gr."
+            }
+          },
+          "baskirengi": {
+            "type": "select",
+            "label": "Baskı Renk (Print Color)",
+            "options": {
+              "1": "Tek Renk (Single Color)",
+              "4": "Dört Renk (Full Color)"
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "quantity × grammage_price × color_multiplier"
+        }
+      },
+      {
+        "id": 11,
+        "hesap_param": "20",
+        "name_tr": "Karton Çanta Baskı",
+        "name_en": "Paper Bag Printing",
+        "url_slug": "karton-canta-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=20",
+        "category": "specialty",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "Small",
+              "2": "Medium",
+              "3": "Large"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 500, "max": 10000, "step": 500 }
+          },
+          "kagitgramaj": {
+            "type": "select",
+            "label": "Kağıt Gramajı (Paper Grammage)",
+            "options": {
+              "90": "90 gr.",
+              "120": "120 gr.",
+              "150": "150 gr.",
+              "200": "200 gr."
+            }
+          },
+          "baskirengi": {
+            "type": "select",
+            "label": "1. Baskı Renk (First Print Color)",
+            "options": {
+              "1": "Tek Renk (Single Color)",
+              "4": "Dört Renk (Full Color)"
+            }
+          },
+          "baskirengi2": {
+            "type": "select",
+            "label": "2. Baskı Renk (Second Print Color)",
+            "options": {
+              "0": "Yok (None)",
+              "1": "Tek Renk (Single Color)",
+              "4": "Dört Renk (Full Color)"
+            }
+          },
+          "kulpu": {
+            "type": "select",
+            "label": "Kulpu (Handle)",
+            "options": {
+              "0": "Yok (None)",
+              "1": "Var (Yes)"
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "quantity × grammage_price × (color1_cost + color2_cost if baskirengi2!=0) + (handle_cost if kulpu=1)"
+        }
+      },
+      {
+        "id": 12,
+        "hesap_param": "21",
+        "name_tr": "Kapı Kolu Askısı Baskı",
+        "name_en": "Door Hanger Printing",
+        "url_slug": "kapi-kolu-askisi-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=21",
+        "category": "single_sheet",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "15x30cm",
+              "2": "20x35cm"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 500, "max": 10000, "step": 500 }
+          },
+          "kagitcinsi": {
+            "type": "select",
+            "label": "Kağıt Cinsi (Paper Type)",
+            "options": {
+              "1": "Parlak Kuşe",
+              "2": "Mat Kuşe",
+              "3": "1.Hamur"
+            }
+          },
+          "kagitgramaj": {
+            "type": "select",
+            "label": "Kağıt Gramajı (Paper Grammage)",
+            "options": {
+              "135": "135 gr.",
+              "150": "150 gr.",
+              "200": "200 gr."
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "quantity × size_price × grammage_multiplier"
+        }
+      },
+      {
+        "id": 13,
+        "hesap_param": "25",
+        "name_tr": "Magnet Baskı",
+        "name_en": "Magnet Printing",
+        "url_slug": "magnet-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=25",
+        "category": "specialty",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "5x8cm",
+              "2": "8x12cm",
+              "3": "10x15cm",
+              "4": "A5 - 14.8x21cm"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 100, "max": 5000, "step": 100 }
+          },
+          "magnetkalınlık": {
+            "type": "select",
+            "label": "Magnet Kalınlık (Magnet Thickness)",
+            "options": {
+              "1": "0.5mm",
+              "2": "0.7mm"
+            }
+          },
+          "sivama": {
+            "type": "select",
+            "label": "Sıvama (Coating)",
+            "options": {
+              "0": "Yok (None)",
+              "1": "Var (Yes)"
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "quantity × size_price × thickness_multiplier + (coating_cost if sivama=1)"
+        }
+      },
+      {
+        "id": 14,
+        "hesap_param": "26",
+        "name_tr": "Küp Bloknot Baskı",
+        "name_en": "Cube Notepad Printing",
+        "url_slug": "kup-bloknot-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=26",
+        "category": "notepad",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "7x7cm",
+              "2": "8x8cm",
+              "3": "10x10cm"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 50, "max": 2000, "step": 50 }
+          },
+          "yapraksayisi": {
+            "type": "select",
+            "label": "Yaprak Sayısı (Leaf Count)",
+            "options": {
+              "700": "700 Yaprak",
+              "800": "800 Yaprak",
+              "900": "900 Yaprak",
+              "1000": "1000 Yaprak"
+            }
+          },
+          "kagitcinsi": {
+            "type": "select",
+            "label": "Kağıt Cinsi (Paper Type)",
+            "options": {
+              "1": "1.Hamur",
+              "2": "2.Hamur"
+            }
+          },
+          "kagitgramaj": {
+            "type": "select",
+            "label": "Kağıt Gramajı (Paper Grammage)",
+            "options": {
+              "60": "60 gr.",
+              "70": "70 gr."
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "quantity × leaf_count × grammage_price"
+        }
+      },
+      {
+        "id": 15,
+        "hesap_param": "27",
+        "name_tr": "Spiralli Defter Baskı",
+        "name_en": "Spiral Notebook Printing",
+        "url_slug": "spiralli-defter-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=27",
+        "category": "notepad",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "A5 - 14.8x21cm",
+              "2": "A4 - 21x29.7cm"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 50, "max": 5000, "step": 50 }
+          },
+          "yapraksayisi": {
+            "type": "select",
+            "label": "Yaprak Sayısı (Leaf Count)",
+            "options": {
+              "50": "50 Yaprak",
+              "70": "70 Yaprak",
+              "100": "100 Yaprak"
+            }
+          },
+          "kagitcinsi": {
+            "type": "select",
+            "label": "İç Kağıt Cinsi (Inner Paper Type)",
+            "options": {
+              "1": "1.Hamur",
+              "2": "2.Hamur"
+            }
+          },
+          "kagitgramaj": {
+            "type": "select",
+            "label": "İç Kağıt Gramajı (Inner Paper Grammage)",
+            "options": {
+              "60": "60 gr.",
+              "70": "70 gr.",
+              "80": "80 gr."
+            }
+          },
+          "kapakcinsi": {
+            "type": "select",
+            "label": "Kapak Cinsi (Cover Type)",
+            "options": {
+              "1": "Karton",
+              "2": "Kuşe"
+            }
+          },
+          "kapakgramaj": {
+            "type": "select",
+            "label": "Kapak Gramajı (Cover Grammage)",
+            "options": {
+              "250": "250 gr.",
+              "300": "300 gr.",
+              "350": "350 gr."
+            }
+          },
+          "spiralrenk": {
+            "type": "select",
+            "label": "Spiral Rengi (Spiral Color)",
+            "options": {
+              "1": "Siyah (Black)",
+              "2": "Beyaz (White)",
+              "3": "Gümüş (Silver)",
+              "4": "Altın (Gold)"
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "inner_paper_cost + cover_cost + spiral_cost"
+        }
+      },
+      {
+        "id": 16,
+        "hesap_param": "29",
+        "name_tr": "Masa Sümeni Baskı",
+        "name_en": "Coaster Printing",
+        "url_slug": "masa-sumeni-baski-fiyatlari",
+        "endpoint": "/hesapla/hesap.php?hesap=29",
+        "category": "specialty",
+        "form_fields": {
+          "ebat": {
+            "type": "select",
+            "required": true,
+            "label": "Ebat (Size)",
+            "options": {
+              "0": "SEÇİNİZ",
+              "1": "9cm Çap (Round)",
+              "2": "10cm Çap (Round)",
+              "3": "12cm Çap (Round)",
+              "4": "9x9cm (Square)",
+              "5": "10x10cm (Square)"
+            }
+          },
+          "adet": {
+            "type": "select",
+            "required": true,
+            "label": "Adet (Quantity)",
+            "range": { "min": 100, "max": 5000, "step": 100 }
+          },
+          "kagitcinsi": {
+            "type": "select",
+            "label": "Kağıt Cinsi (Paper Type)",
+            "options": {
+              "1": "Kuşe",
+              "2": "1.Hamur"
+            }
+          },
+          "kagitgramaj": {
+            "type": "select",
+            "label": "Kağıt Gramajı (Paper Grammage)",
+            "options": {
+              "250": "250 gr.",
+              "300": "300 gr.",
+              "350": "350 gr."
+            }
+          },
+          "yagmurluk": {
+            "type": "select",
+            "label": "Yağmurluk (Protective Coating)",
+            "options": {
+              "0": "Yok (None)",
+              "1": "Var (Yes)"
+            }
+          }
+        },
+        "pricing_logic": {
+          "base_formula": "quantity × size_price × grammage_multiplier + (coating_cost if yagmurluk=1)"
+        }
+      }
+    ],
+
+    "common_form_dependencies": {
+      "field_enable_triggers": [
+        {
+          "trigger_field": "ebat",
+          "trigger_event": "change",
+          "action": "enable_all_hesapinput_fields",
+          "description": "When size is selected, all other fields become enabled"
+        }
+      ],
+      "dynamic_option_loaders": [
+        {
+          "field": "icsayfagramaji",
+          "depends_on": "icsayfaadet",
+          "endpoint_lt_60": "/hesapla/getir.php?tur=kuse",
+          "endpoint_gte_60": "/hesapla/getir.php?tur=64sayfa",
+          "description": "Paper grammage options change based on page count (250gr only available below 60 pages)"
+        },
+        {
+          "field": "katalogcilt",
+          "depends_on": "product_type",
+          "endpoint": "/hesapla/getir.php?tur=kirim",
+          "description": "Binding options vary by product type"
+        },
+        {
+          "field": "cilttipi",
+          "depends_on": "product_type",
+          "endpoint": "/hesapla/getir.php?tur=teldikis",
+          "description": "Advanced binding options for books"
+        }
+      ],
+      "auto_calculated_fields": [
+        {
+          "field": "grafiktutari2",
+          "formula": "grafiktutari × icsayfaadet",
+          "description": "Total graphic design cost"
+        },
+        {
+          "field": "extratutari2",
+          "formula": "base_price × (extratutari / 100)",
+          "description": "Extra cost calculated as percentage of base price"
+        }
+      ],
+      "validation_rules": [
+        {
+          "field": "ebat",
+          "error": "ebaterror",
+          "message": "Lütfen Ebat Seçiniz (Please select a size)"
+        },
+        {
+          "condition": "not_logged_in",
+          "error": "uyeerror",
+          "message": "Daha Fazla Hesaplama İçin Üye Girişi Yapmanız Gerekmektedir (You must login for more calculations)"
+        }
+      ]
+    },
+
+    "common_pricing_components": {
+      "paper_cost": {
+        "description": "Based on paper type, grammage, quantity",
+        "formula": "quantity × grammage_unit_price × paper_type_multiplier"
+      },
+      "print_cost": {
+        "description": "Based on print type, colors, quantity",
+        "formula": "quantity × base_print_price × color_multiplier × size_multiplier"
+      },
+      "binding_cost": {
+        "description": "Based on binding type, quantity",
+        "formula": "quantity × binding_unit_price"
+      },
+      "graphic_cost": {
+        "description": "User-entered design fees",
+        "optional": true
+      },
+      "extra_cost": {
+        "description": "User-entered extras as percentage",
+        "optional": true,
+        "formula": "base_price × (percentage / 100)"
+      }
+    },
+
+    "final_pricing_calculation": {
+      "cash_price": {
+        "formula": "paper_cost + print_cost + binding_cost + graphic_cost + extra_cost"
+      },
+      "credit_card_price": {
+        "formula": "cash_price × 1.10",
+        "markup": "10%"
+      },
+      "vat": {
+        "rate": "20%",
+        "applied_to": "all_prices",
+        "formula": "price × 1.20"
+      },
+      "display_format": {
+        "cash": "cash_price + 20% KDV",
+        "credit_card": "credit_card_price + 20% KDV"
+      }
+    },
+
+    "api_endpoints": {
+      "calculation": "/hesapla/hesap.php?hesap={id}",
+      "order": "/hesapla/hesap.php?hesap={id}&siparis=1",
+      "dynamic_options_kuse": "/hesapla/getir.php?tur=kuse",
+      "dynamic_options_64sayfa": "/hesapla/getir.php?tur=64sayfa",
+      "dynamic_options_kirim": "/hesapla/getir.php?tur=kirim",
+      "dynamic_options_teldikis": "/hesapla/getir.php?tur=teldikis",
+      "dynamic_options_birincihamur": "/hesapla/getir.php?tur=birincihamur"
+    },
+
+    "implementation_guidelines": {
+      "database_structure": {
+        "products_table": "id, hesap_param, name_tr, name_en, url_slug, category",
+        "paper_types": "id, name_tr, name_en, cost_multiplier",
+        "grammage_tiers": "grammage, base_cost_per_unit",
+        "size_pricing": "product_id, size_id, price_multiplier",
+        "binding_options": "id, name_tr, name_en, cost_per_unit",
+        "quantity_tiers": "min_qty, max_qty, discount_percentage"
+      },
+      "frontend_implementation": {
+        "form_generation": "Dynamic based on product configuration",
+        "field_dependencies": "Enable/disable based on user selections",
+        "real_time_validation": "Show errors for missing required fields",
+        "price_display": "Show component breakdown with VAT separate"
+      },
+      "backend_implementation": {
+        "calculation_endpoint": "Secure POST with session validation",
+        "rate_limiting": "Implement per-user request limits",
+        "caching": "Cache pricing matrices for performance",
+        "logging": "Log all calculations for analytics"
+      }
+    },
+
+    "notes": {
+      "authentication": "User login required for price calculations",
+      "currency": "All prices in Turkish Lira (TL)",
+      "vat": "20% VAT added to all prices (shown separately)",
+      "payment_methods": "Cash (Nakit) and Credit Card (K.Kartı) with 10% markup",
+      "minimum_quantities": "Varies by product type (50-500 units)",
+      "field_validation": "Some fields enable others conditionally",
+      "dynamic_options": "Some field options load dynamically via AJAX"
+    }
+  }
+}
